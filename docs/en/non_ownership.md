@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-01
 title: "Institutionalizing Non-Ownership"
 description: "Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies."
 permalink: /en/non_ownership.html
@@ -24,6 +24,19 @@ Private life, homes, memories, everyday belongings, and the personal dimension o
 ## What is opened
 
 Educational resources, cultural archives, public infrastructure, natural resources, and foundational technologies are moved away from monopoly and opened to paths of use and inheritance.
+
+## Separate ownership, inheritance, guaranteed access, and operational authority
+
+Institutional design should not collapse the following questions into one:
+
+- Who may hold something as private property?
+- Who may designate the next recipient?
+- Whose access must be guaranteed?
+- Who may operate and maintain it?
+
+Personal belongings and the personal dimension of creative work may be privately owned and passed to a chosen recipient when doing so does not impair others' basic access. Shared reserves, allocation authority, and public infrastructure may have stewards, but they should not become personal property or be inherited at private discretion. Water, food, housing, healthcare, and other foundations of life require stable access for individuals independently of who maintains them. Operations with high public impact or specialized requirements may require qualification and authorization, but that authorization does not become ownership or a private right to appoint the next operator.
+
+> Whether something may be owned, inherited, guaranteed for use, or entrusted for operation are separate questions.
 
 ## Roles
 
