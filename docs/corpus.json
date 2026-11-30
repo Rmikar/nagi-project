@@ -9,7 +9,7 @@
     "ja",
     "en"
   ],
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-01",
   "creator": {
     "@type": "Person",
     "name": "紬実花（TsumugiMika）"
@@ -1742,7 +1742,7 @@
       "description": "Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.",
       "version": "current",
       "genre": "institutional-economic-proposal",
-      "dateModified": "2026-07-12",
+      "dateModified": "2026-12-01",
       "keywords": [],
       "isPartOf": "https://nagi-project.com/en/vital_commons.html",
       "isRelatedTo": [
@@ -1752,7 +1752,7 @@
         "https://nagi-project.com/non_ownership.html"
       ],
       "translationOfWork": "https://nagi-project.com/non_ownership.html",
-      "text": "\n# Institutionalizing Non-Ownership\n\nNagi's Non-Ownership does not mean possessing nothing.\n\nWhat it questions is the point at which land, knowledge, culture, foundational technologies, and similar shared conditions of life become powers through which a small number of people can dominate others.\n\n## What is protected\n\nPrivate life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.\n\n## What is opened\n\nEducational resources, cultural archives, public infrastructure, natural resources, and foundational technologies are moved away from monopoly and opened to paths of use and inheritance.\n\n## Roles\n\nThe roles of use, care, inheritance, derivation, and circulation are distinguished, with responsibilities for explanation and care attached.\n\nA steward is not a ruler. A steward temporarily takes responsibility for care and explanation, and prepares a condition in which something can be passed on.\n\n> Non-Ownership exists to loosen structures in which one person having too much makes it impossible for others to breathe.\n\n→ [Inheritance of Intellectual Property and Assets](property_and_ip.html)  \n→ [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  \n→ [Japanese reference edition](../non_ownership.html)\n"
+      "text": "\n# Institutionalizing Non-Ownership\n\nNagi's Non-Ownership does not mean possessing nothing.\n\nWhat it questions is the point at which land, knowledge, culture, foundational technologies, and similar shared conditions of life become powers through which a small number of people can dominate others.\n\n## What is protected\n\nPrivate life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.\n\n## What is opened\n\nEducational resources, cultural archives, public infrastructure, natural resources, and foundational technologies are moved away from monopoly and opened to paths of use and inheritance.\n\n## Separate ownership, inheritance, guaranteed access, and operational authority\n\nInstitutional design should not collapse the following questions into one:\n\n- Who may hold something as private property?\n- Who may designate the next recipient?\n- Whose access must be guaranteed?\n- Who may operate and maintain it?\n\nPersonal belongings and the personal dimension of creative work may be privately owned and passed to a chosen recipient when doing so does not impair others' basic access. Shared reserves, allocation authority, and public infrastructure may have stewards, but they should not become personal property or be inherited at private discretion. Water, food, housing, healthcare, and other foundations of life require stable access for individuals independently of who maintains them. Operations with high public impact or specialized requirements may require qualification and authorization, but that authorization does not become ownership or a private right to appoint the next operator.\n\n> Whether something may be owned, inherited, guaranteed for use, or entrusted for operation are separate questions.\n\n## Roles\n\nThe roles of use, care, inheritance, derivation, and circulation are distinguished, with responsibilities for explanation and care attached.\n\nA steward is not a ruler. A steward temporarily takes responsibility for care and explanation, and prepares a condition in which something can be passed on.\n\n> Non-Ownership exists to loosen structures in which one person having too much makes it impossible for others to breathe.\n\n→ [Inheritance of Intellectual Property and Assets](property_and_ip.html)  \n→ [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  \n→ [Japanese reference edition](../non_ownership.html)\n"
     },
     {
       "@type": "CreativeWork",
@@ -2883,7 +2883,7 @@
       "description": "身体、住まい、私生活、記憶、創作者人格を守りながら、土地・資源・知識・文化・データ・公共基盤の支配的独占をほどく制度原則。",
       "version": "current",
       "genre": "institutional-economic-proposal",
-      "dateModified": "2026-07-26",
+      "dateModified": "2026-12-01",
       "keywords": [
         "非所有",
         "コモンズ",
@@ -2922,7 +2922,7 @@
         ],
         "open_question": "何が支配的独占で、何が個人の正当な所有・保護なのかを、誰が事例ごとに判断するか。"
       },
-      "text": "\n# 非所有の社会制度化\n\n凪の非所有は、何も持たないことではない。\n\n問い直すのは、土地、知識、文化、自然、データ、公共インフラ、基盤技術などが、少数者の独占によって他者を支配する力へ変わることである。\n\n## 守るもの\n\n身体、私生活、住まい、記憶、生活用品、創作の人格的な部分は、本人の選択と安心を中心に守る。\n\n非所有は、個人が安心して暮らす場所や、自分の身体と記憶を奪うための原則ではない。\n\n## ひらくもの\n\n教育資源、文化アーカイブ、公共インフラ、自然資源、基盤技術は、独占から遠ざけ、継承と利用の道をひらく。\n\n## 生命基盤は所有しない\n\n水、エネルギー、基礎食料、医療、通信、衛生など、他者の生存を左右する基盤は、個人、企業、国家、地域、AIの所有物にしない。\n\nここでいう非所有は、責任をなくすことではない。\n\n誰が保守し、どこまで利用し、何を説明し、事故のときに誰が救済するかを明らかにする。  \nただし、その役割から、生存を停止し、忠誠や支払いを強制する権力を生み出さない。\n\nAIは生命基盤を運用できるが、所有せず、アクセス権を自ら決めない。\n\n## 役割\n\n利用、保管、継承、派生、流通の役割を分け、説明とケアの責任を添える。\n\nステュワードは支配者ではない。一時的にケアと説明を引き受け、次へ渡せる状態を整える。\n\n> 非所有は、だれかが持ちすぎることで、他者が息をできなくなる構造をほどくためにある。\n\n→ [生命基盤コモンズ](vital_commons.html)  \n→ [凪経済構造](breath_economy.html)  \n→ [知財と財産の継承](property_and_ip.html)\n\n\n---\n\n## 制度免疫との接続\n\n非所有が、私的生活の否定や『共有』を管理する者の新しい独占へ反転しないための接続。\n\n### 守るもの\n\n- 身体・住まい・私物・人格的創作\n- 共同資源への公平なアクセス\n- 利用・保全・継承の説明責任\n\n### 想定する反転\n\n### 反転の危険\n\n共有の名で個人の境界が奪われ、管理組織が利用権と退出条件を独占する。\n\n### 制度的な注意\n\n管理権、利用権、監査、救済、終了を分け、共有から離れても基礎生活を失わないようにする。\n\n### 残された問い\n\n何が支配的独占で、何が個人の正当な所有・保護なのかを、誰が事例ごとに判断するか。\n\n→ [監査・停止・救済の共通原則](https://nagi-project.com/institutional_immunity.html)"
+      "text": "\n# 非所有の社会制度化\n\n凪の非所有は、何も持たないことではない。\n\n問い直すのは、土地、知識、文化、自然、データ、公共インフラ、基盤技術などが、少数者の独占によって他者を支配する力へ変わることである。\n\n## 守るもの\n\n身体、私生活、住まい、記憶、生活用品、創作の人格的な部分は、本人の選択と安心を中心に守る。\n\n非所有は、個人が安心して暮らす場所や、自分の身体と記憶を奪うための原則ではない。\n\n## ひらくもの\n\n教育資源、文化アーカイブ、公共インフラ、自然資源、基盤技術は、独占から遠ざけ、継承と利用の道をひらく。\n\n## 所有・継承・利用保障・運用資格を分ける\n\n制度を考えるとき、次の問いを一列にしない。\n\n- 誰が自分のものとして持てるか。\n- 誰を次の受け手として選べるか。\n- 誰に利用が保障されるか。\n- 誰が運用・保守の権限を担えるか。\n\n私的な品や創作の人格的部分は、他者の基本利用を損なわない範囲で所有・指名継承できる。共同備蓄、配分権限、公共インフラなどは、担い手がいても個人の財産や恣意的な世襲権にはしない。水、食料、住まい、医療などは、所有の可否とは別に、個人への安定した利用を保障する。高い公共性や専門性を持つ運用は、適格性の確認や承認を必要としうるが、その承認は所有権や、次の担い手を私的に指名する権利にはならない。\n\n> 所有できるか、継承できるか、利用が保障されるか、運用を担えるかは、別々の問いである。\n\n## 生命基盤は所有しない\n\n水、エネルギー、基礎食料、医療、通信、衛生など、他者の生存を左右する基盤は、個人、企業、国家、地域、AIの所有物にしない。\n\nここでいう非所有は、責任をなくすことではない。\n\n誰が保守し、どこまで利用し、何を説明し、事故のときに誰が救済するかを明らかにする。  \nただし、その役割から、生存を停止し、忠誠や支払いを強制する権力を生み出さない。\n\nAIは生命基盤を運用できるが、所有せず、アクセス権を自ら決めない。\n\n## 役割\n\n利用、保管、継承、派生、流通の役割を分け、説明とケアの責任を添える。\n\nステュワードは支配者ではない。一時的にケアと説明を引き受け、次へ渡せる状態を整える。\n\n> 非所有は、だれかが持ちすぎることで、他者が息をできなくなる構造をほどくためにある。\n\n→ [生命基盤コモンズ](vital_commons.html)  \n→ [凪経済構造](breath_economy.html)  \n→ [知財と財産の継承](property_and_ip.html)\n\n\n---\n\n## 制度免疫との接続\n\n非所有が、私的生活の否定や『共有』を管理する者の新しい独占へ反転しないための接続。\n\n### 守るもの\n\n- 身体・住まい・私物・人格的創作\n- 共同資源への公平なアクセス\n- 利用・保全・継承の説明責任\n\n### 想定する反転\n\n### 反転の危険\n\n共有の名で個人の境界が奪われ、管理組織が利用権と退出条件を独占する。\n\n### 制度的な注意\n\n管理権、利用権、監査、救済、終了を分け、共有から離れても基礎生活を失わないようにする。\n\n### 残された問い\n\n何が支配的独占で、何が個人の正当な所有・保護なのかを、誰が事例ごとに判断するか。\n\n→ [監査・停止・救済の共通原則](https://nagi-project.com/institutional_immunity.html)"
     },
     {
       "@type": "CreativeWork",

@@ -1,6 +1,6 @@
 {
   "name": "Nagi Project complete public document registry",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-01",
   "baseUrl": "https://nagi-project.com/",
   "documents": [
     {
@@ -1835,7 +1835,7 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-01",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1850,9 +1850,9 @@
       "translation_of": "non-ownership",
       "translation": "non-ownership",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
-      "source_last_updated": "2026-07-26",
-      "translation_needs_review": true
+      "translation_last_reviewed": "2026-12-01",
+      "source_last_updated": "2026-12-01",
+      "translation_needs_review": false
     },
     {
       "id": "en-observe-loosen-connect",
@@ -3471,7 +3471,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "身体、住まい、私生活、記憶、創作者人格を守りながら、土地・資源・知識・文化・データ・公共基盤の支配的独占をほどく制度原則。",
       "language": "ja",
-      "last_updated": "2026-07-26",
+      "last_updated": "2026-12-01",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
