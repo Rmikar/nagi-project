@@ -3993,9 +3993,9 @@
       "status": "current",
       "type": "governance-and-safeguards",
       "role": "統治・権利・安全設計",
-      "summary": "国家の存続や消滅を目的化せず、生存、権利、管理、文化、安全、広域調整を分け、それぞれに適した公共圏を考える凪の国家論。",
+      "summary": "国家の存続や消滅を目的化せず、生存、権利、管理、文化、安全、広域調整、公共報道を分け、それぞれに適した公共圏を考える凪の国家論。",
       "language": "ja",
-      "last_updated": "2026-07-18",
+      "last_updated": "2026-12-05",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -4003,7 +4003,9 @@
         "公共圏",
         "生存保障",
         "多中心統治",
-        "文化継承"
+        "文化継承",
+        "公共報道",
+        "情報基盤"
       ],
       "related": [
         "governance-and-safety",
