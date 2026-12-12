@@ -420,6 +420,12 @@ if (faqData.length !== faqHeadings.length || faqData.some((item) => !item.questi
   errors.push(`docs/_data/faq.json: expected ${faqHeadings.length} complete FAQ entries, found ${faqData.length}`);
 }
 
+const enFaqData = parsedJson.get("docs/_data/faq.json")?.en_items ?? [];
+const enFaqHeadings = sourceByPath.get("en/faq.md")?.body.match(/^##\s+.+$/gm) ?? [];
+if (!enFaqHeadings.length || enFaqData.length !== enFaqHeadings.length || enFaqData.length !== faqData.length || enFaqData.some((item) => !item.question || !item.answer)) {
+  errors.push("English FAQ must have complete entries corresponding to the Japanese FAQ.");
+}
+
 const glossaryData = parsedJson.get("docs/glossary.json");
 const glossaryUpdated = String(sourceByPath.get("glossary.md")?.fields.get("last_updated") ?? "");
 if (String(glossaryData?.dateModified ?? "") !== glossaryUpdated) {

@@ -2,7 +2,7 @@
 layout: default
 title: "共鳴メトリクス — Resonance Metrics for Institutional Breath"
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 author: "紬実花（TsumugiMika）"
 project: "Nagi Project"
 lang: ja
@@ -129,7 +129,7 @@ IBIは、制度の状態を確かめるための問いの束である。
 - 独立した再審と見直し  
 
 AIやメトリクスは、偏りや不足を見つける材料になれる。  
-けれども、生活保障、権利制限、制裁、救命に関わる配分を最終決定しない。
+けれども、生活保障、権利制限、制裁、救命に関わる配分をAIや指標だけで最終確定しない。
 
 ---
 

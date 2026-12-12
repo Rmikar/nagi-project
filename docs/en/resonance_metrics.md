@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Resonance Metrics — Finding Institutional Suffocation Without Scoring People"
 description: "Nagi's Resonance Metrics redefine measurement as a voluntary, contestable public diagnosis of whether institutions allow people to breathe, never as a score of personal worth or contribution."
 permalink: /en/resonance_metrics.html
 source_language: ja
 source_url: /resonance_metrics.html
 translation_status: "working translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 ai_index:
   type: "metrics, governance, safeguards"
   theme: "institutional metrics, public accountability, non-scoring, participation, access, dissent, AI governance"
@@ -120,7 +120,7 @@ Decisions involving resources combine at least:
 - long-term ecological and cultural effects; and
 - independent review and reconsideration.
 
-AI and metrics may help find bias or shortage. They do not make final decisions about basic life protections, rights restrictions, sanctions, or life-saving allocation.
+AI and metrics may help find bias or shortage. Neither AI alone nor metrics alone settle final decisions about basic life protections, rights restrictions, sanctions, or life-saving allocation.
 
 ---
 

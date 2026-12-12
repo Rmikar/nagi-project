@@ -2,7 +2,7 @@
 layout: default
 title: "記憶・同意・忘却の憲章 — Memory, Consent, and the Right to Forget"
 status: canonical
-last_updated: 2026-07-12
+last_updated: 2026-12-13
 author: "紬実花（TsumugiMika）"
 project: "Nagi Project"
 lang: ja
@@ -84,6 +84,8 @@ permalink: /memory_and_consent.html
 
 専門用語や長い規約で選択を隠さない。  
 同意しないことが不利益にならないよう、代替経路を用意する。
+
+日常的な観測や個人記憶の利用は、明示的で撤回可能な同意を原則とする。生命・安全・他者の権利を守るために法に基づき同意によらない例外的な観測が必要な場合は、[自由・不協和・離脱の原則](freedom_and_dissent.html)に従い、必要性、相当性、最小範囲、期限、独立審査、異議と救済を求める。これは日常的な監視やAIへの長期記憶の無制限な保存を認めるものではない。
 
 ---
 

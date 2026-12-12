@@ -590,7 +590,7 @@ async function main() {
 
   await writeOrCheck(resolve(docsDir, "_data/canonical_documents.json"), renderRegistry(documents));
   await writeOrCheck(resolve(docsDir, "_data/translations.yml"), renderTranslations(documents));
-  await writeOrCheck(resolve(docsDir, "_data/faq.json"), `${JSON.stringify({ items: parseFaq(await readUtf8(resolve(docsDir, "faq.md"))) }, null, 2)}\n`);
+  await writeOrCheck(resolve(docsDir, "_data/faq.json"), `${JSON.stringify({ items: parseFaq(await readUtf8(resolve(docsDir, "faq.md"))), en_items: parseFaq(await readUtf8(resolve(docsDir, "en/faq.md"))) }, null, 2)}\n`);
   await writeOrCheck(resolve(docsDir, "llms.txt"), addConstitutionalRefusal(renderLlmsIndex(documents, "ja", dateModified), "ja"));
   await writeOrCheck(resolve(docsDir, "en/llms.txt"), addConstitutionalRefusal(renderLlmsIndex(documents, "en", dateModified), "en"));
   await writeOrCheck(resolve(root, "llms.txt"), addConstitutionalRefusal(renderRepositoryGuide(documents, dateModified), "repository"));

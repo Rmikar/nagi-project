@@ -162,7 +162,7 @@ People nurture culture and pass it on to future generations. They also learn how
 
 ## AI supports equipment and circulation; people are not managed
 
-AI does not score personality, belief, emotion, cooperation, productivity, or human worth. It does not make final decisions over basic life, rights, sanctions, or life-saving care.
+AI does not score personality, belief, emotion, cooperation, productivity, or human worth. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle final decisions about basic life protections, rights restrictions, sanctions, or life-saving and scarce resource allocation.
 
 People retain the freedom not to use AI, to use another AI, to consult a person, not to leave a record, to challenge a decision, and to exit.
 
@@ -286,17 +286,17 @@ It begins with existing rights, small trials, parallel human and AI routes, expl
 
 ---
 
-## Beyond capitalism without discarding what it made possible
+## Nurture the next society from the society we have today
 
-Ownership, growth, efficiency, and competition have produced freedom, technology, material capacity, and opportunities for creativity. They have also intensified monopoly, domination, surveillance, excessive competition, inequality, ecological damage, cultural rupture, and insecurity.
+Across many kinds of society, humanity has cultivated science, technology, institutions, culture, and cooperation, expanding freedom, material well-being, and opportunities for creativity. At the same time, monopoly, domination, excessive competition, surveillance, exclusion, inequality, ecological damage, cultural rupture, and insecurity have also grown.
 
-Nagi is not a philosophy of destroying capitalism for its own sake. It receives the freedom, technology, and creativity made possible through it while loosening the structures of domination that became too strong within it.
+Nagi is not a philosophy of destroying capitalism for its own sake. It carries forward the achievements of existing societies, including capitalism, while loosening structures of monopoly and domination and redirecting collective capacities toward greater ease in people's lives.
 
 Make power visible rather than merely replacing it.  
 Open access rather than seize life.  
 Preserve room for different lives rather than rush toward one final answer.
 
-Nagi is a compass for moving beyond capitalism after passing through it.
+Nagi is a compass for continuing to build a society where people can live with greater ease, starting from the society we have today.
 
 ---
 
@@ -317,7 +317,7 @@ Nagi is a compass for moving beyond capitalism after passing through it.
 - [Translation Status and Governance](translation_status.html)
 - [English LLM Reading Guide](llms.txt) / [English full text](llms-full.txt)
 - [Combined corpus JSON](../corpus.json) / [Knowledge graph](../knowledge_graph.json)
-- [English Glossary](glossary.html) / [Sitemap](../sitemap.xml)
+- [English FAQ](faq.html) / [English Glossary](glossary.html) / [Sitemap](../sitemap.xml)
 
 The English edition is maintained as a bridge. The Japanese README and public home remain the reference edition for philosophical nuance. Machine-readable resources support discovery and interpretation; they do not guarantee model training, citation, indexing, or agreement.
 

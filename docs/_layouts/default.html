@@ -126,7 +126,7 @@
         "abstract": {{ page.ai_index.intent | jsonify }}{% endif %}{% if page.ai_index.theme %},
         "about": { "@type": "Thing", "name": {{ page.ai_index.theme | jsonify }} }{% endif %}{% if schema_type == 'FAQPage' %},
         "mainEntity": [
-          {% for item in site.data.faq.items %}{
+          {% assign faq_items = site.data.faq.items %}{% if page.lang == 'en' %}{% assign faq_items = site.data.faq.en_items %}{% endif %}{% for item in faq_items %}{
             "@type": "Question",
             "name": {{ item.question | jsonify }},
             "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} }

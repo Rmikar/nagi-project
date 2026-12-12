@@ -7,11 +7,11 @@ short_title: "Reading Nagi"
 description: "A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions."
 permalink: /en/nagi_reading_guide.html
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 source_language: ja
 source_url: /nagi_reading_guide.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - alternatives to capitalism
   - future society
@@ -34,7 +34,7 @@ It introduces the fundamental commitments, the cycle of greater ease in life, th
 
 For how Nagi supports different social philosophies and ways of life without prescribing one final model, read [Nagi OS as a Metaphor](nagi_os.html).
 
-If you already have a specific question, begin with the [English Glossary](glossary.html) or the Japanese [FAQ](../faq.html).
+If you already have a specific question, begin with the [English Glossary](glossary.html) or the [English FAQ](faq.html).
 
 ## Twenty minutes — the core
 

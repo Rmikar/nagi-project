@@ -30,7 +30,7 @@ It is a democracy in which dissent, silence, refusal, and exit are protected so 
 - Opposition is not treated as an obstacle to be processed away.
 - Leaving does not threaten a person's livelihood or dignity.
 - Decisions include reasons, explanations, opportunities for review, and a way to challenge them.
-- AI may help translate, explain, and support objections, but it does not make final decisions about life or rights.
+- AI may help translate, explain, and support objections, but AI alone does not settle final decisions about basic life or rights. Delegation of routine decisions and actions follows [The Nagi AI Charter](nagi_ai_charter.html).
 
 The Ethics of Social Systems extends these democratic conditions into the design of institutions, platforms, markets, media, organizations, and AI.
 

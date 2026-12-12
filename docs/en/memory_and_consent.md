@@ -2,13 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-13
 title: "Memory, Consent, and the Right to Forget"
 description: "Nagi's principles for preserving, using, inheriting, deleting, and consenting to memory while protecting dignity and the freedom to begin again."
 permalink: /en/memory_and_consent.html
 source_language: ja
 source_url: /memory_and_consent.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-13
 ---
 
 # Memory, Consent, and the Right to Forget
@@ -72,6 +73,8 @@ Valid consent requires at least:
 6. How consent can be withdrawn, corrected, or deleted.
 
 Choice must not be hidden behind specialist language or long terms. Alternative routes must remain available so that refusal does not create disadvantage.
+
+Routine observation and the use of personal memory are governed by explicit, revocable consent. Where exceptional observation without consent is necessary on a legal basis to protect life, safety, or others' rights, [Freedom, Dissent, and Exit](freedom_and_dissent.html) requires necessity, proportionality, minimal scope, time limits, independent review, challenge, and remedy. This does not authorize routine surveillance or unrestricted long-term AI memory.
 
 ---
 

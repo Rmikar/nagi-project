@@ -69,7 +69,9 @@ The storage custodian is therefore not fixed. Compare designs including recovery
 
 AI may help translate and summarize materials, support accessibility, organize issues, offer counter-hypotheses, and draft explanations.
 
-AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources. AI does not create long-term memory or infer emotions without consent.
+AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
+
+AI does not create long-term memory or infer emotions without consent as routine practice. Exceptional observation on a legal basis follows the strict conditions in [Freedom, Dissent, and Exit](../freedom_and_dissent.html) and is not general permission for long-term memory or continuous surveillance.
 
 AI design follows [The Nagi AI Charter](../nagi_ai_charter.html), [Freedom, Dissent, and Exit](../freedom_and_dissent.html), [Memory, Consent, and the Right to Forget](../memory_and_consent.html), and [The Ethics of Social Systems](../ethics_of_social_infrastructure.html).
 

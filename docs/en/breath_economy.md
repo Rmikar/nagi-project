@@ -72,6 +72,8 @@ Merely shifting burdens onto other people, nature, or future generations does no
 
 Nagi seeks to use the collective capacity thus made available to cultivate the ethics that sustain the world's cycles, as well as culture and creativity, so that people can live with greater ease in turn.
 
+Reducing burdens and making the benefits of that reduction genuinely available as individual or collective capacity are distinct. Examine whether time and resources freed up are absorbed by additional burdens, excessive consumption, or concentrated benefits and powers. Cultivate ways for those benefits to support people's freely chosen time and energy, public maintenance and guarantees, and learning, culture, and creativity. Do not fix allocation methods or proportions; reconsider them in light of changing conditions and actual effects.
+
 ## Resource allocation in light of changing conditions
 
 The resources, human capacities, time, technology, and state of the natural environment available to society change over time.
