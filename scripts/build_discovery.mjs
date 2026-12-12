@@ -490,7 +490,15 @@ function renderCorpus(documents, dateModified) {
 
 function renderKnowledgeGraph(documents, dateModified) {
   const indexed = documents.filter((document) => document.indexable).sort(byReadingOrder);
-  const topicNames = [...new Set(indexed.flatMap((document) => document.topics))].sort();
+  // Curated bilingual concepts and explicitly hypothetical relationships.
+  const conceptPairs = [
+    ["生命基盤コモンズ", "Vital Commons"],
+    ["社会的な余力", "collective capacity"],
+    ["倫理教育", "ethical education"],
+    ["生きやすさの循環", "cycle of greater ease in life"],
+    ["制度の自己修正", "institutional self-correction"]
+  ];
+  const topicNames = [...new Set([...indexed.flatMap((document) => document.topics), ...conceptPairs.flat()])].sort();
   const nodes = [
     ...indexed.map((document) => ({ id: `document:${document.id}`, kind: "document", label: document.title, url: publicUrl(document), status: document.status, language: document.language, documentType: document.type, centralProposal: document.central_proposal })),
     ...topicNames.map((topic) => ({ id: `concept:${topic}`, kind: "concept", label: topic }))
@@ -504,7 +512,31 @@ function renderKnowledgeGraph(documents, dateModified) {
     ...(document.translation && indexedIds.has(document.translation) ? [{ source: `document:${document.id}`, target: `document:${document.translation}`, relation: "translationPair" }] : []),
     ...(document.immunityProfile ? [{ source: `document:${document.id}`, target: `document:${document.language === "en" ? "en-institutional-immunity" : "institutional-immunity"}`, relation: "subjectToInstitutionalImmunity", profileLevel: document.immunityProfile.level }] : [])
   ]);
-  return `${JSON.stringify({ name: "Nagi Project complete public knowledge graph", description: "Documents, concepts, parent collections, translations, and institutional-immunity relationships in Nagi.", dateModified, baseUrl, nodes, edges }, null, 2)}\n`;
+  for (const [ja, en] of conceptPairs) {
+    edges.push({ source: "concept:" + ja, target: "concept:" + en, relation: "conceptTranslationPair" });
+    edges.push({ source: "concept:" + en, target: "concept:" + ja, relation: "conceptTranslationPair" });
+  }
+  const hypotheses = [
+    [0, 1, "mayFreeCapacity", "vital-commons"],
+    [1, 2, "proposedResourcePriority", "breath-economy"],
+    [2, 3, "maySupportCycle", "education"],
+    [3, 4, "maySupportSelfCorrection", "nagi-core"],
+    [4, 3, "maySupportCycle", "resonance-metrics"]
+  ];
+  for (const [from, to, relation, sourceDocument] of hypotheses) {
+    for (const language of [0, 1]) {
+      const source = (language === 1 ? "en-" : "") + sourceDocument;
+      if (!indexedIds.has(source)) throw new Error("Missing concept relationship source: " + source);
+      edges.push({
+        source: "concept:" + conceptPairs[from][language],
+        target: "concept:" + conceptPairs[to][language],
+        relation,
+        status: relation === "proposedResourcePriority" ? "normativeProposal" : "unverifiedHypothesis",
+        sourceDocument: "document:" + source
+      });
+    }
+  }
+  return `${JSON.stringify({ name: "Nagi Project complete public knowledge graph", description: "Documents, concepts, parent collections, translations, proposed concept relationships, and institutional-immunity relationships in Nagi.", dateModified, baseUrl, nodes, edges }, null, 2)}\n`;
 }
 
 function renderSitemap(documents) {
