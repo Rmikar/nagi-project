@@ -7,11 +7,11 @@ short_title: "Nagi in Five Minutes"
 description: "A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions."
 permalink: /en/future_social_philosophy.html
 status: current
-last_updated: 2026-11-16
+last_updated: 2026-12-12
 source_language: ja
 source_url: /future_social_philosophy.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-11-16
+translation_last_reviewed: 2026-12-12
 keywords:
   - ethical education
   - resource priorities
@@ -30,6 +30,8 @@ keywords:
 
 **Nagi is a compass for continuing to build a society where people can live with greater ease.**
 
+Rather than fixing the shape of an ideal society, Nagi seeks a system that can keep improving society as times change.
+
 Having to obey an unjust demand in order to survive. A role in sustaining society turning into power over others. Nagi asks how we can change these conditions.
 
 Its purpose is to protect human dignity and kindness and enable everyone to take part in culture and creativity. To that end, it proposes priorities for social systems and education.
@@ -40,6 +42,8 @@ Its purpose is to protect human dignity and kindness and enable everyone to take
 2. **Make the ethics that sustain the world’s cycles the highest priority in education**
 
 Nagi prioritizes non-owned foundations of life in social systems and ethical development in education. It directs funding, people, technology, and time for learning toward these two priorities.
+
+These are Nagi’s central proposals for realizing its fundamental commitments today, and remain open to revision as times change.
 
 ### Proposal 1 | Free survival from ownership
 

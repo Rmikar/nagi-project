@@ -7,7 +7,7 @@ short_title: "Future Social Design Principles"
 description: "Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning."
 permalink: /en/future_social_design_principles.html
 status: canonical
-last_updated: 2026-09-24
+last_updated: 2026-12-12
 source_language: ja
 source_url: /future_social_design_principles.html
 translation_status: "maintained translation"
@@ -186,6 +186,22 @@ A good society needs not only the ability to update answers, but also **room to 
 - New communities and cultures can enter public reasoning.
 - If new forms of intelligence or subjecthood appear, institutions can change in response.
 - Nagi itself can be criticized, corrected, and reinterpreted.
+
+### What is right evolves over time
+
+Nagi does not treat social or ethical rightness as a once-and-for-all answer independent of time and experience. The standards for what counts as fair, whose voices should be considered, and what should be protected can change with culture, generations, knowledge, and social conditions. This does not mean that verifiable facts may be changed at will.
+
+Even a human or AI capable of making the best judgment at a given moment does not thereby become a perfect intelligence for all time. **Rather than concentrating power in pursuit of perfect intelligence, preserve structures in which imperfect intelligences can complement one another, discover errors, and reconsider what is right.**
+
+Provisional judgments and a shared floor are necessary. Institutions must nevertheless protect the ability to criticize those judgments and enable affected people and future generations to revise the criteria themselves.
+
+### Collective intelligence arising from individuals, and centerless cooperation
+
+In the centerless structure that Nagi likens to a mandala, an individual is not a point disconnected from the whole. **Structures exist to connect individuals to the whole; they are not ends standing above individuals.**
+
+Individuals also cultivate collective intelligence and rebuild structures. When a problem arises, those concerned gather as needed and create a small space for decision-making. Its composition and authority change with the problem rather than becoming a fixed center of domination. People affected from outside the group must also be able to make their voices and objections heard.
+
+With appropriate consent and information boundaries, AI can help identify connections among distributed problems, knowledge, abilities, and experiences, and connect individuals to one another and to the whole. In addition to discovering problems, making proposals, and organizing discussion, it may make decisions or carry out actions within the relevant domain and delegated authority. **It is a collaborating intelligence, not the center that decides everything.** Its operational authority and responsibility are governed by the [Nagi AI Charter](nagi_ai_charter.html).
 
 It is not enough for one enormous AI, one state, one ideology, or one majority to “keep answering.”
 

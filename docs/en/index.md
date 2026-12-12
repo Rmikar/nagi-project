@@ -67,6 +67,8 @@ Nagi is not a finished system that simply rejects capitalism. It is one social p
 
 Nagi gives the highest priority to making the foundations of life non-owned in its social systems, and to cultivating the ethics that sustain the world’s cycles in its education systems. It directs funding, human resources, technology, and time for learning toward these two priorities, continually strengthening the foundations of a society where people can live with greater ease.
 
+These are Nagi’s central proposals for realizing its fundamental commitments today, and remain open to revision as times change.
+
 ### Proposal 1 | Free survival from ownership
 {: #free-survival-from-ownership .central-proposal-heading }
 

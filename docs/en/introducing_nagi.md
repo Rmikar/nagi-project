@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-08-12
+last_updated: 2026-12-12
 title: "Introducing Nagi Across Languages and Contexts"
 description: "A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions."
 permalink: /en/introducing_nagi.html
@@ -29,7 +29,7 @@ Nagi is not a finished political program or a claim that AI should govern societ
 - **Resonance is not agreement, popularity, compliance, or a score.** It includes dissent, silence, refusal, and exit.
 - **Breathing is not passive calm.** It restores room for recovery, care, culture, and time across generations.
 - **AI is optional and accountable.** AI may translate, explain, organize, and support objections; it does not score people or make final decisions about rights and life conditions.
-- **Nagi is open to critique.** It distinguishes facts, interpretations, norms, proposals, metaphors, and unresolved questions.
+- **Nagi is open to critique and ongoing revision.** Institutions and judgments of fairness can change with knowledge, technology, values, and social conditions. Its aim is to keep improving people's lives, not to preserve a fixed system. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
 
 ## For different readers
 

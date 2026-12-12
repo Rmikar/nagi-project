@@ -395,7 +395,7 @@ function renderOrientation(language) {
   return language === "en"
     ? `## Purpose and priorities
 
-Nagi is a compass for continuing to build a society where people can live with greater ease.
+Nagi is a compass for continuing to build a society where people can live with greater ease. Its aim is an evolving society, not a fixed ideal. The following are current proposals serving its fundamental commitments, not permanent ends.
 
 1. **Free survival from ownership:** organize the foundations of life as non-owned Vital Commons.
 2. **Make the ethics that sustain the world’s cycles the highest priority in education.**
@@ -410,7 +410,7 @@ ${readingOrder.map((path) => `- ${baseUrl}en/${path === "index.md" ? "" : path.r
 `
     : `## 目的と優先順位
 
-凪は、人が生きやすい社会を、つくり続けるための羅針盤です。
+凪は、人が生きやすい社会を、つくり続けるための羅針盤です。理想社会の形を固定せず、時代とともに社会を見直し続けます。以下は根本理念を実現するための現時点での提案です。
 
 1. **生存を、所有から解放する：** 生命基盤を非所有のコモンズへ移す。
 2. **世界の循環を支える倫理を、教育で最重視する。**

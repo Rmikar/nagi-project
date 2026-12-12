@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Transition and Crisis Design"
 description: "Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change."
 permalink: /en/transition_and_crisis.html
@@ -67,6 +67,22 @@ This requires operational transparency, independent audit, local autonomy, parti
 Different regions, cultures, and institutions do not submit to one center. They learn from one another and connect only the parts that need to connect.
 
 Nagi's destination is not one world system. It is a **federated commons** in which diverse societies can help one another without being dominated.
+
+### Ensure that those building the transition do not become its casualties
+
+When creating systems that many people will later use, the costs and responsibilities of planning, prototyping, running old and new systems in parallel, coordination, and responding to failures tend to concentrate among the few who begin the work. **Benefits dispersed in the future are paid for in advance by some people in the present.** This is an asymmetry specific to transitions.
+
+Some people voluntarily undertake difficult work because they enjoy creating or taking on challenges. But choosing to begin does not imply consent to indefinite work, unpaid maintenance, or obligations they cannot leave. Future benefits alone do not justify the burdens of building the system.
+
+Consider the following from the trial stage:
+
+- **Make burdens visible** — Record not only planning and production but also parallel operations, review, coordination, failure response, and less visible care and maintenance.
+- **Provide supporting resources in advance** — Plan for time, compensation, substitutes, equipment, rest, consultation, and handover from the outset, not only after results appear.
+- **Distinguish taking on a role from losing the right to leave** — Respect voluntary challenges while retaining practical options to change conditions, share roles, refuse, or exit.
+- **Check for displaced costs** — A reduction in users' burdens is not an overall improvement if those burdens are merely shifted to builders, maintainers, other regions, or future generations.
+- **Test at small scale and measure sustainability** — Examine effort, concentrated responsibility, funding, health, safety, and reversibility during the transition as well as eventual benefits.
+
+Not all transition costs can necessarily be eliminated. Clarify who bears them, for what purpose, for how long, and under what conditions; keep designing against entrenched benefits and burdens. This remains an unresolved question requiring empirical and institutional work.
 
 ---
 

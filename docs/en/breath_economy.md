@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Nagi Economic Structure"
 description: "Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations."
 permalink: /en/breath_economy.html
@@ -15,9 +15,69 @@ translation_status: "working translation"
 
 Nagi's economy values circulation that supports life, culture, and nature rather than competition for ownership.
 
+The economy is not a system for deciding who qualifies to live. First support the foundations of life, then make room for diverse creation, exchange, technology, and culture.
+
 ## Basic Breath
 
-Access to food, housing, health care, education, communication, and culture is not a reward for participation or evaluation. It is protected as the foundation from which people can live with security.
+Access to food, housing, health care, education, communication, and culture is not a reward for participation or evaluation. It is protected as the foundation from which people can live securely, leave, rest, and return.
+
+Basic Breath does not mean cash transfers alone. Water, energy, staple food, health care, shelter, sanitation, and communication can be guaranteed through public services and goods reaching those who need them regardless of changes in prices or employment.
+
+## Two layers
+
+### Foundations of life
+
+Production, equipment, reserves, and logistics that sustain life and basic living must not become assets through which someone can control survival.
+
+People and local institutions are responsible for purposes, minimum guarantees, allocation rules, accountability, and objections. If used, public-interest AI is optional assistance for forecasting demand, production, maintenance, distribution, and managing environmental impacts. It is neither an owner nor the final authority over rights.
+
+### Culture and creativity
+
+Above the foundations of life, people can produce, exchange, compete, give, and share for taste, skill, stories, local character, beauty, play, and discovery.
+
+Farming, fishing, cooking, craftsmanship, research, and art can deepen as culture when freed from the obligation to earn a living.
+
+These layers must not harden into a poor basic tier and a wealthy cultural tier. Access to culture, learning, and opportunities to create is also protected as part of Basic Breath.
+
+## Freedom from capital
+
+Capital's power arises not only from concentrated money, but from conditions in which refusal means losing food, housing, health care, or safety.
+
+Separating the foundations of life from markets and employment removes the ability of firms and capital to cut off people's survival.
+
+Markets and money may remain, but must not confer the right to monopolize essential resources, halt supply, or determine the survival conditions of those who lose.
+
+## Remove capital from the center of value judgments
+
+Capital and money can serve exchange, comparison, investment, and coordination. They must not become the central authority deciding what to protect, what to cultivate, or whose suffering to address first.
+
+> **Harmful conduct can be reduced by removing its advantages.**
+
+Advantages here include not only profit but also domination, priority access, concealment, reputation, and other institutional benefits gained by harming others.
+
+This does not mean all ill intent or harm disappears through calculations of costs and benefits. Designs that ignore human desires, competition, the inclination to own, and the wish for recognition lose touch with reality.
+
+Nagi does not aim to score people by goodness. It seeks to make harm and exploitation less convertible into profit, power, or advantages in survival, while expanding ways to meet the same desires through coexistence, creation, and cooperation.
+
+## Two channels for public budgets
+
+Do not entrust all public resources solely to popularity votes or crowdfunding-style choices. At the same time, conventional administrative budgets alone should not close the door to experiments whose value has not yet been demonstrated.
+
+Nagi's current proposal is a hybrid of two channels.
+
+### Public budgets as a shared responsibility
+
+Foundations of life, basic services, equipment maintenance, disaster response, rights protection, and basic environmental conservation are collective responsibilities regardless of popularity.
+
+Environmental conservation is kept outside the citizen allocation channel not because it matters less, but because long-term recovery, future generations, and nonhuman life must not depend on momentary popularity.
+
+### A citizen-directed allocation channel
+
+Part of the public budget could allow each person to choose where resources go, in a manner similar to crowdfunding. People could direct public resources toward art, culture, research, inventions, new ventures, and local activities that established administrative plans may overlook.
+
+Votes must not become a measure of the worth of people or activities. Failure to be selected must not reduce basic rights, foundations of life, environmental protection, or safety.
+
+The proportions, funding sources, allocations per person, support for those who face barriers to participation, safeguards against coordinated voting and fraud, the relationship between expertise and public judgment, and the ownership and public return of benefits generated by selected projects remain open design questions.
 
 ## Three circulations
 
@@ -33,6 +93,10 @@ A community may record gratitude and circulation. But these records must not bec
 
 Try on a small scale while preserving explanation, challenge, exit, and review. Do not retreat from existing rights or social protections.
 
+→ [Vital Commons](vital_commons.html)  
+→ [Non-Ownership as a Social Institution](non_ownership.html)  
+→ [Free Competition Beyond Capitalism](free_competition.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
+→ [Resonance Metrics](resonance_metrics.html)  
 → [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  
 → [Japanese reference edition](../breath_economy.html)
