@@ -2,7 +2,7 @@
 layout: default
 title: "凪の核 — 中心なき構造としての世界"
 status: canonical
-last_updated: 2026-07-18
+last_updated: 2026-12-12
 author: "紬実花（TsumugiMika）"
 project: "Nagi Project"
 lang: ja
@@ -40,6 +40,8 @@ permalink: /nagi_core.html
 > **誰もが創造する機会をもち、文化と創造を受け継ぎ、新たにつむいでいく社会を育む。**
 >
 > **経済をそのための手段とし、成長や利益を自己目的化しない。**
+>
+> **社会のあり方を固定せず、時代とともに見直し、持続的に人が生きやすい社会をつくり続ける。**
 
 **この理念は、凪における制度、経済、技術、導入、制度免疫のすべてに優先する。**
 

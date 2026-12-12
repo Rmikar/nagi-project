@@ -4,7 +4,7 @@ lang: en
 status: current
 title: "Nagi Core — A World of Centerless Structures"
 description: "Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures."
-last_updated: 2026-07-13
+last_updated: 2026-12-12
 permalink: /en/nagi_core.html
 source_language: ja
 source_url: /nagi_core.html
@@ -21,6 +21,8 @@ translation_status: "working translation"
 > **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**
 >
 > **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**
+>
+> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**
 
 **These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**
 

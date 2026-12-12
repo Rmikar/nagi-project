@@ -6,12 +6,12 @@ title: "Nagi Project — Rethinking Capitalism, Religion, and Social Systems"
 seo_title: "Rethinking Capitalism, Religion, and Social Systems"
 short_title: "Nagi Project"
 description: "A philosophy for those questioning capitalism, religion, and today's social systems. Nagi rethinks survival, coexistence, concentrated power, and shared responsibility."
-last_updated: 2026-11-16
+last_updated: 2026-12-12
 permalink: /en/
 source_language: ja
 source_url: /
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-11-16
+translation_last_reviewed: 2026-12-12
 keywords:
   - ethical education
   - resource priorities
@@ -53,6 +53,8 @@ Nagi is not a finished system that simply rejects capitalism. It is one social p
 > **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**
 >
 > **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**
+>
+> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**
 
 **These commitments take precedence over Nagi's institutions, economy, technology, implementation, and Institutional Immunity.**
 
