@@ -46,7 +46,7 @@ Use the collective capacity made available by securing the foundations of life t
 
 The cycle of greater ease in life does not assume that collective capacity will continually increase.
 
-When capacity grows, nurture possibilities. When it declines, protect dignity and freedom, share burdens, and preserve possibilities for the future.
+Even as the conditions facing society change, protect human dignity and freedom, and continue to nurture ease in people's lives and possibilities for the future through the means available at the time.
 
 **Cultivate a society that can continue to live without having to keep growing.**
 

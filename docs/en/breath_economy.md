@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Nagi Economic Structure"
 description: "Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations."
 permalink: /en/breath_economy.html
 source_language: ja
 source_url: /breath_economy.html
 translation_status: "working translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 ---
 
 # Nagi Economic Structure
@@ -71,6 +71,16 @@ Reducing burdens frees up collective capacity through science, technology, wisdo
 Merely shifting burdens onto other people, nature, or future generations does not count as reducing burdens.
 
 Nagi seeks to use the collective capacity thus made available to cultivate the ethics that sustain the world's cycles, as well as culture and creativity, so that people can live with greater ease in turn.
+
+## Resource allocation in light of changing conditions
+
+The resources, human capacities, time, technology, and state of the natural environment available to society change over time.
+
+Within these limits, consider what to prioritize and protect, what to nurture, and how to share burdens.
+
+Not everything desirable can necessarily be achieved at once. Without disregarding human dignity and freedom, seek compromises among different needs and values that are appropriate to the conditions of the time.
+
+Do not fix these judgments permanently; continue to reconsider them in light of ease in people's lives and the world's cycles.
 
 ## Two channels for public budgets
 

@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Education for a Future in Nagi"
 description: "Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments."
 permalink: /en/education.html
 source_language: ja
 source_url: /education.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - ethical education
   - resource priorities
@@ -28,6 +28,14 @@ Nagi is a compass for continuing to build a society where people can live with g
 Ethics is not about inheriting fixed notions of good and evil, but about continually cultivating the wisdom that enables people with different values to live together.
 
 Give priority to ethical education when allocating the collective capacity that [Vital Commons](vital_commons.html) seek to free up by securing survival and reducing maintenance burdens. By cultivating the ability to understand the world’s cycles and reconsider how society works, this capacity can help people live with greater ease in turn. This does not compel individuals to learn or contribute to society.
+
+Nagi prioritizes ethical education in order to connect knowledge of how the world works and the ability to act upon it with judgments about how people can live together.
+
+Understand the use of limited resources, relationships and structures of domination among people, humanity's relationship with nature, and the maintenance and continuity of society. Consider what matters within the conditions of the time.
+
+Connect learning in science, technology, economics, history, culture, and other fields with these questions.
+
+Ethical education cultivates the foundations of judgment needed to consider and reconsider how society works and to nurture a world where people can live with greater ease.
 
 ## What learning centers on
 
