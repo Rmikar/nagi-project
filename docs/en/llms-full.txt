@@ -3146,6 +3146,10 @@ Summary: Nagi's philosophical core: dignity and kindness, cultural and creative 
 
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
 
+**A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
+
+Nagi's three principles and its philosophical framework may themselves be reconsidered through criticism and new knowledge. Future people may choose a path other than Nagi without needing the consent of its founders or stewards. If Nagi contributes even a little to a choice that moves beyond it, that too is a success for Nagi.
+
 ---
 
 Nagi does not see the world as a machine moved by one person's will or directed from a single center.
@@ -3832,7 +3836,7 @@ Source: https://nagi-project.com/en/rebreathing_and_public_continuity.html
 Status: current
 Type: practice-and-stewardship
 Role: Practice and stewardship
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: A public companion to Nagi's annual re-breathing practice: how a living philosophy can be renewed, corrected, and handed on without turning personal memory into public evidence.
 
 
@@ -3858,6 +3862,10 @@ It asks:
 - Can the next reader understand where a change came from and challenge it?
 
 Re-breathing is not an excuse to weaken freedom, consent, dissent, exit, privacy, or Basic Breath. It is a process for strengthening them.
+
+## Carrying Nagi forward is not a duty to preserve it
+
+In keeping with [Nagi Core](nagi_core.html), protect the freedom of future people to criticize Nagi, develop different philosophies, and move beyond it. Judge the success of stewardship by its contribution to better future choices, not by the survival of Nagi's name or framework.
 
 ## Public continuity requires boundaries
 
