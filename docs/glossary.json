@@ -22,6 +22,16 @@
     },
     {
       "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#生きやすさの循環",
+      "name": "生きやすさの循環",
+      "alternateName": [
+        "Cycle of Greater Ease in Life"
+      ],
+      "description": "生存保障と維持負担の軽減で生まれる社会的な余力を、倫理教育や文化と創造に活かし、そこから育つ知恵を再び人の生きやすさへつなげる循環。個人の余力の使い方は自由であり、循環の成立は検証を必要とする。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
       "@id": "https://nagi-project.com/glossary.html#非所有",
       "name": "非所有",
       "alternateName": [

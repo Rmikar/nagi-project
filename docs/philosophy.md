@@ -4,7 +4,7 @@ lang: ja
 title: "凪の哲学的背景"
 status: current
 description: "国家、市場、企業、AIの一つを中心に置かず、生活・記憶・土地・文化・関係・自然の積層から社会を捉える凪の哲学的背景。"
-last_updated: 2026-07-18
+last_updated: 2026-12-12
 permalink: /philosophy.html
 ---
 
@@ -16,7 +16,7 @@ permalink: /philosophy.html
 
 非所有は独占をほどくために、共鳴は違いを消さずに関わるために、呼吸は回復と循環を社会に戻すためにある。
 
-凪は、完成した答えではなく、未来を急いで固定しないための羅針盤である。
+凪は、人が生きやすい社会をつくり続けるための羅針盤である。善悪も変化もそれ自体を目的とせず、生きやすさに照らして考え直す。社会が自らを育てる循環と、凪自身を乗り越える自由は[凪の核](nagi_core.html)に示す。
 
 → [凪の核](nagi_core.html)  
 → [国家は目的ではなく、必要な機能へほどく](state_and_public_spheres.html)

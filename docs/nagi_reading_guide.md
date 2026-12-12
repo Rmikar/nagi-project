@@ -6,7 +6,7 @@ seo_title: "資本主義の代替案と未来社会を考えるための読書�
 description: "資本主義の代替案や未来の社会を考える人に向け、生命基盤、非所有、共鳴民主主義、制度免疫、AI倫理を時間と関心別に案内する。"
 permalink: /nagi_reading_guide.html
 status: current
-last_updated: 2026-08-31
+last_updated: 2026-12-12
 keywords:
   - 資本主義の代替案
   - 未来の社会
@@ -25,28 +25,31 @@ keywords:
 
 資本主義の代替案や未来の社会を考える入口として、まず [未来の社会思想としての凪](future_social_philosophy.html) を読む。
 
-ここで、非所有・共鳴・呼吸、価値と構造を分ける判断原則、共鳴民主主義、AIの位置づけ、近接する思想との違い、主要な反論と未解決課題を一度に確認できる。そこから制度や技術へ進むときの上位判断は、[未来社会の設計原則 — 強い床と、開いた天井](future_social_design_principles.html) にまとめている。疑問が決まっている場合は [FAQ](faq.html) と [用語集](glossary.html) から入ってもよい。
+ここで、根本理念、生きやすさの循環、生命基盤コモンズと倫理教育という二つの中心提案、三原則、共鳴民主主義、制度免疫、AIの位置づけ、未解決課題を一度に確認できる。そこから制度や技術へ進むときの上位判断は、[未来社会の設計原則 — 強い床と、開いた天井](future_social_design_principles.html) にまとめている。疑問が決まっている場合は [FAQ](faq.html) と [用語集](glossary.html) から入ってもよい。
 
 凪が一つの社会像を強制せず、異なる思想や暮らしの共存条件をどうつくるかは、[凪OSという比喩](nagi_os.html)で確認できる。
 
 ## 20分で中心をつかむ
 
-1. [凪の核](nagi_core.html) — 世界観と中心なき構造
-2. [未来社会の設計原則](future_social_design_principles.html) — 強い床と開いた天井、境界・予測・主体・権力・更新の上位判断
-3. [凪の宣言文](declaration.html) — 社会へ向けた短い宣言
-4. [羅針盤と共鳴民主主義](compass_and_resonant_democracy.html) — 政治的な方向
-5. [自由・不協和・離脱の原則](freedom_and_dissent.html) — 同調と支配を避ける安全原則
-6. [記憶・同意・忘却の憲章](memory_and_consent.html) — 記録とプライバシーの境界
+1. [凪の核](nagi_core.html) — 根本理念と生きやすさの循環
+2. [生命基盤コモンズ](vital_commons.html) — 生存を保障し、社会的な余力を育てる
+3. [未来の教育](education.html) — 余力を世界の循環を支える倫理へ活かす
+4. [未来社会の設計原則](future_social_design_principles.html) — 強い床と開いた天井、更新の上位判断
+5. [羅針盤と共鳴民主主義](compass_and_resonant_democracy.html) — 公共の判断
+6. [自由・不協和・離脱の原則](freedom_and_dissent.html) — 同調と支配を避ける安全原則
+7. [制度免疫](institutional_immunity.html) — 検証、救済、修正、終了
+
+時間の目安は要点を拾う場合。全文は関心に合わせて読み進める。短い宣言は[凪の宣言文](declaration.html)へ。
 
 ## 1時間で制度まで読む
 
 20分の経路に、次を加える。
 
-1. [制度設計と実践](institutional_design.html) — 価値と構造を分け、勝ちや継承の固定化を防ぐ
-2. [統治と安全](governance_and_safety.html) — 民主主義、異議、制度免疫、危機、AI境界をつなぐ
+1. [統治と安全](governance_and_safety.html) — 民主主義、異議、制度免疫、危機、AI境界をつなぐ
+2. [制度設計と実践](institutional_design.html) — 価値と構造を分け、勝ちや継承の固定化を防ぐ
 3. [社会的装置の倫理](ethics_of_social_infrastructure.html) — 人を束ねる力を支配へ変えない
-4. [制度免疫](institutional_immunity.html) — 壊れ方を感知し、止め、救済し、終了できるようにする
-5. [生命基盤コモンズ](vital_commons.html) — 生存を資本・所有・戦争から切り離し、人と地域の責任、AIの任意支援、文化的生産の関係を整理する
+4. [記憶・同意・忘却の憲章](memory_and_consent.html) — 記録とプライバシーの境界
+5. [国家と公共圏](state_and_public_spheres.html) — 国家を見直し可能な公共機能へほどく
 6. [移行と危機の設計](transition_and_crisis.html) — 権利を後退させず、小さく試し、危機権限を恒久化しない
 
 ## 関心別に読む

@@ -15,13 +15,15 @@ related_source: /share_guide.html
 
 Nagi is a compass for continuing to build a society where people can live with greater ease. It reconsiders social arrangements as times change, rather than fixing one ideal society.
 
-Its three principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
+Its two current central proposals are [Vital Commons](vital_commons.html), freeing survival from ownership, and [ethical education](education.html), giving priority to the ethics that sustain the world's cycles. By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
+
+Its three supporting principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
 
 Nagi is not a finished political program or a claim that AI should govern society. It is a public framework for thinking about safeguards, institutions, culture, and technical systems that protect dignity, dissent, consent, exit, care, and the conditions of everyday life.
 
 ## A short introduction
 
-> Nagi is a philosophy for building social systems that can coordinate without dominating. It protects the freedom to dissent, leave, rest, and live without being scored or forced into AI-mediated participation. It treats culture, memory, public infrastructure, and technology as responsibilities to care for and pass on, rather than resources to monopolize.
+> Nagi is a compass for continuing to build a society where people can live with greater ease. Its current proposals secure basic life and prioritize ethical education so that collective capacity can nurture wisdom and creativity, and help people live with greater ease in turn. It protects dissent, exit, rest, and the freedom not to use AI. Its proposals, and Nagi itself, remain open to reconsideration.
 
 ## What to communicate clearly
 
@@ -29,13 +31,13 @@ Nagi is not a finished political program or a claim that AI should govern societ
 - **Resonance is not agreement, popularity, compliance, or a score.** It includes dissent, silence, refusal, and exit.
 - **Breathing is not passive calm.** It restores room for recovery, care, culture, and time across generations.
 - **AI is optional and accountable.** AI may translate, explain, organize, and support objections; it does not score people or make final decisions about rights and life conditions.
-- **Nagi is open to critique and ongoing revision.** Institutions and judgments of fairness can change with knowledge, technology, values, and social conditions. Its aim is to keep improving people's lives, not to preserve a fixed system. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
+- **Nagi is open to critique and ongoing revision.** Change is not inherently good; retaining or reversing arrangements may better serve people. Future people may move beyond Nagi without its founders' consent. Education does not require agreement with Nagi. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
 
 ## For different readers
 
 ### Researchers and students
 
-Begin with [Nagi as a Future Social Philosophy](future_social_philosophy.html), [Vital Commons](vital_commons.html), and [Nagi Core](nagi_core.html). Read the [English Glossary](glossary.html) before treating Japanese terms as simple equivalents.
+Begin with [Nagi as a Future Social Philosophy](future_social_philosophy.html), [Vital Commons](vital_commons.html), [Education for a Future in Nagi](education.html), and [Nagi Core](nagi_core.html). Read the [English Glossary](glossary.html) before treating Japanese terms as simple equivalents.
 
 ### Technologists and AI practitioners
 

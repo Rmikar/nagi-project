@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Nagi Declaration"
 description: "A concise declaration of Nagi's principles of Non-Ownership, Resonance, Breathing, and accountable optional AI."
 permalink: /en/declaration.html
@@ -12,6 +12,8 @@ translation_status: "working translation"
 ---
 
 # Nagi Declaration
+
+**Nagi is a compass for continuing to build a society where people can live with greater ease.** Living with greater ease helps others live with greater ease. To sustain that cycle, both social arrangements and Nagi itself remain open to reconsideration.
 
 Nagi does not see the world as an apparatus moving from a single center. The world emerges from layers of life, memory, land, culture, relationships, nature, and time.
 

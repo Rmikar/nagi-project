@@ -7,11 +7,11 @@ short_title: "Reading Nagi"
 description: "A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions."
 permalink: /en/nagi_reading_guide.html
 status: current
-last_updated: 2026-08-31
+last_updated: 2026-12-12
 source_language: ja
 source_url: /nagi_reading_guide.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-08-31
+translation_last_reviewed: 2026-12-12
 keywords:
   - alternatives to capitalism
   - future society
@@ -30,7 +30,7 @@ The Japanese README and public home are the philosophical source of truth. The E
 
 As an entry point for exploring alternatives to capitalism and future society, read [Nagi as a Future Social Philosophy](future_social_philosophy.html).
 
-It introduces the highest commitments, Non-Ownership, Resonance, Breathing, Vital Commons, Resonant Democracy, Institutional Immunity, AI boundaries, nearby fields, strong objections, and unresolved questions. For the higher-level judgments that connect those commitments to institutions and technology, continue with [Future Social Design Principles — A Strong Floor and an Open Ceiling](future_social_design_principles.html).
+It introduces the fundamental commitments, the cycle of greater ease in life, the two central proposals of Vital Commons and ethical education, the three principles, Resonant Democracy, Institutional Immunity, AI boundaries, and unresolved questions. For the higher-level judgments that connect those commitments to institutions and technology, continue with [Future Social Design Principles — A Strong Floor and an Open Ceiling](future_social_design_principles.html).
 
 For how Nagi supports different social philosophies and ways of life without prescribing one final model, read [Nagi OS as a Metaphor](nagi_os.html).
 
@@ -38,13 +38,15 @@ If you already have a specific question, begin with the [English Glossary](gloss
 
 ## Twenty minutes — the core
 
-1. [Nagi Core](nagi_core.html) — highest commitments and centerless structures
-2. [Future Social Design Principles](future_social_design_principles.html) — strong floor and open ceiling; boundaries, prediction, subjecthood, power, and revisability
-3. [Nagi Declaration](declaration.html) — a short public declaration
-4. [Vital Commons](vital_commons.html) — the central institutional proposal
-5. [Compass and Resonant Democracy](compass_and_resonant_democracy.html) — political direction
-6. [Freedom, Dissent, and Exit](freedom_and_dissent.html) — the floor against conformity and domination
-7. [Memory, Consent, and the Right to Forget](memory_and_consent.html) — boundaries around records and personal memory
+1. [Nagi Core](nagi_core.html) — fundamental commitments and the cycle of greater ease in life
+2. [Vital Commons](vital_commons.html) — secure survival and free up collective capacity
+3. [Education for a Future in Nagi](education.html) — use collective capacity to cultivate the ethics that sustain the world's cycles
+4. [Future Social Design Principles](future_social_design_principles.html) — strong floor, open ceiling, and revisable judgments
+5. [Compass and Resonant Democracy](compass_and_resonant_democracy.html) — public decision-making
+6. [Freedom, Dissent, and Exit](freedom_and_dissent.html) — safeguards against conformity and domination
+7. [Institutional Immunity](institutional_immunity.html) — verification, remedy, revision, and termination
+
+The time estimate is for skimming the main points. Read the full chapters at your own pace. For a short declaration, see [Nagi Declaration](declaration.html).
 
 ## One hour — institutions and safety
 
@@ -53,7 +55,7 @@ Add the following to the twenty-minute path.
 1. [Governance and Safety](governance_and_safety.html) — map of political, rights, safety, and AI chapters
 2. [Institutional Design and Practice](institutional_design.html) — preserve value without fixing victory and inheritance into power
 3. [The Ethics of Social Systems](ethics_of_social_infrastructure.html) — keep coordinating systems from becoming domination
-4. [Institutional Immunity](institutional_immunity.html) — detect harm, pause damage, provide remedy, and end systems
+4. [Memory, Consent, and the Right to Forget](memory_and_consent.html) — boundaries around records and personal memory
 5. [The State as Revisable Public Functions](state_and_public_spheres.html) — unbundle survival, rights, culture, safety, and coordination
 6. [Transition and Crisis Design](transition_and_crisis.html) — preserve existing protections, test small, and prevent permanent emergency power
 

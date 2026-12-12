@@ -69,9 +69,11 @@ Even without ownership, those allocating resources or deciding on maintenance ho
 
 Nagi therefore combines institutional limits on power with the cultivation of judgment and shared norms that do not take domination for granted. Practices once accepted can become unacceptable as understanding of their harms spreads.
 
-Secure living conditions make unjust demands easier to refuse. Experience and learning can reinforce norms against holding survival hostage; those norms can help protect basic provision. **Material conditions and ethics are intended to sustain each other.**
+Nagi seeks to use the collective capacity made available by securing survival and reducing maintenance burdens for ethical education, culture, and creativity. The wisdom that emerges can help society reconsider itself and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
 
-Education does not make everyone conform to one model of a good person. Ethics itself remains open to revision in light of its effects, and learners' objections must be able to change educational institutions.
+**Living with greater ease helps others live with greater ease.** The two central proposals support this cycle.
+
+Education does not make everyone conform to one model of a good person or require agreement with Nagi. Ethics itself remains open to revision in light of its effects, and learners' objections must be able to change educational institutions.
 
 ## How everyday life could change
 
@@ -97,7 +99,7 @@ Non-Ownership does not create resources. Shortages of food, energy, equipment, o
 
 Nagi has no finished answers for funding, transition burdens, maintenance staffing, allocation during scarcity, regional inequality, or international cooperation. Whether prioritizing ethical education improves judgment and social sustainability also requires practice and evaluation.
 
-Try changes at a small scale without dismantling existing protections. Evaluate them with affected people; stop and revise them when they cause harm. **Nagi itself remains open to reconsideration as we continue building a society where people can live with greater ease.**
+Try changes at a small scale without dismantling existing protections. Evaluate them with affected people; stop and revise them when they cause harm. Change is not inherently good; keeping or reversing arrangements is also an option. If Nagi contributes to a better choice that moves beyond Nagi itself, that too is a success.
 
 ## Read further
 

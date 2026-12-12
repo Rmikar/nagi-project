@@ -400,7 +400,9 @@ Nagi is a compass for continuing to build a society where people can live with g
 1. **Free survival from ownership:** organize the foundations of life as non-owned Vital Commons.
 2. **Make the ethics that sustain the world’s cycles the highest priority in education.**
 
-Direct funding, people, technology, and learning time toward these two priorities. Material conditions and ethical judgment are intended to sustain each other: non-ownership alone does not prevent those allocating and maintaining resources from acquiring power over others.
+**Living with greater ease helps others live with greater ease.** By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy. Institutional safeguards are also needed: non-ownership alone does not prevent those allocating and maintaining resources from acquiring power over others.
+
+Change and progress are not inherently good; keeping or reversing arrangements are also options. Nagi's three principles and framework remain revisable. Future people may move beyond Nagi without the consent of its founders or stewards.
 
 Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Democracy and Institutional Immunity are governance safeguards. AI is optional assistance, not the center or final authority. Nagi is an open proposal, not an empirically established system or a guarantee that these problems are solved. Distinguish its aims, hypotheses, evidence, and unresolved questions.
 
@@ -415,7 +417,9 @@ ${readingOrder.map((path) => `- ${baseUrl}en/${path === "index.md" ? "" : path.r
 1. **生存を、所有から解放する：** 生命基盤を非所有のコモンズへ移す。
 2. **世界の循環を支える倫理を、教育で最重視する。**
 
-資金、人材、技術、学びの時間を、この二つに重点配分します。非所有だけでは配分・保守の担い手に生まれる支配を防げないため、暮らしの条件と倫理的な判断力を共に育てます。
+**生きやすさが、生きやすさを育てる。** 生存を保障し、維持の負担を減らすことで、社会的な余力を生み出す。その余力を倫理教育や文化、創造に活かし、社会を問い直す知恵を育てる。その知恵が再び人の生きやすさにつながる。個人が自分の時間や力をどう使うかは自由である。 非所有だけでは配分・保守の担い手に生まれる支配を防げないため、制度的な制約も必要です。
+
+変化や進化そのものを善とせず、維持・撤回も選びます。凪の三原則や思想体系も見直せます。創始者や継承者の同意なしに凪を乗り越えられることも、その目的に含まれます。
 
 非所有・共鳴・呼吸は、二つの提案を支える原則です。共鳴民主主義・制度免疫は統治と安全の仕組みであり、AIは任意の補助です。凪は公開構想であり、実証済みの制度や問題解決の保証ではありません。目的・仮説・検証結果・未解決課題を区別して読んでください。
 

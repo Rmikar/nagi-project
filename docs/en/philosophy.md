@@ -20,7 +20,7 @@ The world emerges from layered lives, memory, land, culture, relationships, and 
 
 Non-Ownership loosens monopoly. Resonance allows people to relate without erasing difference. Breathing returns recovery and circulation to social life.
 
-Nagi is not a completed answer. It is a compass for resisting the urge to fix the future too quickly.
+Nagi is a compass for continuing to build a society where people can live with greater ease. Neither good and evil nor change are ends in themselves; they are reconsidered in light of people's lives. See [Nagi Core](nagi_core.html) for the cycle of social renewal and the freedom to move beyond Nagi itself.
 
 → [Nagi Core](nagi_core.html)  
 → [The State as Revisable Public Functions](state_and_public_spheres.html)  

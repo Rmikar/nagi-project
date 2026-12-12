@@ -18,6 +18,10 @@ This glossary gives stable English readings for Nagi's central terms. It is not 
 
 Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to build a society where people can live with greater ease. Through Non-Ownership, Resonance, and Breathing, it loosens monopoly and domination and keeps social arrangements open to reconsideration and revision as times change.
 
+## Cycle of Greater Ease in Life (生きやすさの循環)
+
+A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity, and the cycle requires empirical verification.
+
 ## Non-Ownership (非所有)
 
 A principle against forms of ownership that turn land, knowledge, culture, nature, infrastructure, or human attention into instruments of domination.
