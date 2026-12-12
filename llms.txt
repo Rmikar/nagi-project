@@ -25,6 +25,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 
 - https://nagi-project.com/en/
 - https://nagi-project.com/en/future_social_philosophy.html
+- https://nagi-project.com/en/nagi_core.html
 - https://nagi-project.com/en/vital_commons.html
 - https://nagi-project.com/en/education.html
 - https://nagi-project.com/en/governance_and_safety.html
@@ -36,6 +37,8 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/index.md — ja/canonical: 資本主義や宗教など、今の社会の仕組みに限界を感じたときに読む思想。生存と自由、価値観、権力と責任の集中を問い直し、生命基盤コモンズから未来社会の設計を探求する凪プロジェクト。
 - docs/en/future_social_philosophy.md — en/current: A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions.
 - docs/future_social_philosophy.md — ja/canonical: 生命基盤の非所有化と倫理教育への重点配分を軸に、凪が目指す暮らし、支配を防ぐ原則、未解決の課題を5分で読む入門。
+- docs/en/nagi_core.md — en/current: Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
+- docs/nagi_core.md — ja/canonical: 凪思想の根本理念と哲学的出発点。人の尊厳とやさしさ、文化と創造を最上位に置き、経済をその手段としたうえで、世界を生活・記憶・土地・文化・関係の積層から立ち上がる中心なき構造として捉える。
 - docs/en/vital_commons.md — en/current: Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.
 - docs/vital_commons.md — ja/current: エネルギー、水、基礎食料、医療、住居、通信を、人と地域が責任を担い、任意の公共AIが補助し得る非所有の生命基盤とする制度構想。生存を労働・資本・国家への服従から切り離す。
 - docs/education.md — ja/current: 凪の第二の中心提案。世界の循環を支える倫理の育成へ教育資源を重点配分し、相互依存、支配の害、判断の見直しを学ぶ。
@@ -82,7 +85,6 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/en/memory_and_consent.md — en/current: Nagi's principles for preserving, using, inheriting, deleting, and consenting to memory while protecting dignity and the freedom to begin again.
 - docs/en/musubi.md — en/supplement: A closing reflection on Nagi as a quiet compass: centerless structures, non-ownership, the layered world of people and places, and a future shared with AI.
 - docs/en/nagi_ai_charter.md — en/current: The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter.
-- docs/en/nagi_core.md — en/current: Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
 - docs/en/nagi_os.md — en/current: An explanatory model of Nagi as a shared foundation for plural social philosophies and ways of life, grounded in Vital Commons, basic rights, exit, Resonant Democracy, and Institutional Immunity.
 - docs/en/nagi_reading_guide.md — en/current: A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions.
 - docs/en/non_ownership.md — en/current: Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.
@@ -113,7 +115,6 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/memory_and_consent.md — ja/canonical: 凪における記憶の保存、利用、継承、削除、同意の原則。人の物語を守りながら、忘れる自由と文化的継承を両立させる。
 - docs/musubi.md — ja/supplement: 凪思想の中心にある、ひとりの人の静かな思いをまとめた結びの章。AI・国家・都市・文化のすべてを貫く『中心なき構造』と、未来への羅針盤としての凪の本質を記述する。
 - docs/nagi_ai_charter.md — ja/canonical: 凪におけるAIの権限・責任・限界を定める上位規範。AIは社会の中心、人格の採点者、権利の最終決定者にならず、憲法に反する命令を理由とともに拒否する。
-- docs/nagi_core.md — ja/canonical: 凪思想の根本理念と哲学的出発点。人の尊厳とやさしさ、文化と創造を最上位に置き、経済をその手段としたうえで、世界を生活・記憶・土地・文化・関係の積層から立ち上がる中心なき構造として捉える。
 - docs/nagi_os.md — ja/current: 凪を一つの生き方を強制する体制ではなく、生命基盤・基本的権利・離脱・制度免疫を共通の床として、多様な社会思想やライフスタイルが共存できる社会基盤として説明する。
 - docs/nagi_reading_guide.md — ja/current: 資本主義の代替案や未来の社会を考える人に向け、生命基盤、非所有、共鳴民主主義、制度免疫、AI倫理を時間と関心別に案内する。
 - docs/non_ownership.md — ja/current: 身体、住まい、私生活、記憶、創作者人格を守りながら、土地・資源・知識・文化・データ・公共基盤の支配的独占をほどく制度原則。

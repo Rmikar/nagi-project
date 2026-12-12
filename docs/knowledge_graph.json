@@ -45,6 +45,26 @@
       "centralProposal": null
     },
     {
+      "id": "document:en-nagi-core",
+      "kind": "document",
+      "label": "Nagi Core — A World of Centerless Structures",
+      "url": "https://nagi-project.com/en/nagi_core.html",
+      "status": "current",
+      "language": "en",
+      "documentType": "philosophical-core",
+      "centralProposal": null
+    },
+    {
+      "id": "document:nagi-core",
+      "kind": "document",
+      "label": "凪の核 — 中心なき構造としての世界",
+      "url": "https://nagi-project.com/nagi_core.html",
+      "status": "canonical",
+      "language": "ja",
+      "documentType": "philosophical-core",
+      "centralProposal": null
+    },
+    {
       "id": "document:en-vital-commons",
       "kind": "document",
       "label": "Vital Commons — Separating Survival from Capital, Ownership, and War",
@@ -505,16 +525,6 @@
       "centralProposal": null
     },
     {
-      "id": "document:en-nagi-core",
-      "kind": "document",
-      "label": "Nagi Core — A World of Centerless Structures",
-      "url": "https://nagi-project.com/en/nagi_core.html",
-      "status": "current",
-      "language": "en",
-      "documentType": "philosophical-core",
-      "centralProposal": null
-    },
-    {
       "id": "document:en-nagi-os",
       "kind": "document",
       "label": "A Social Foundation for Coexisting Ways of Life — Nagi OS as a Metaphor",
@@ -815,16 +825,6 @@
       "centralProposal": null
     },
     {
-      "id": "document:nagi-core",
-      "kind": "document",
-      "label": "凪の核 — 中心なき構造としての世界",
-      "url": "https://nagi-project.com/nagi_core.html",
-      "status": "canonical",
-      "language": "ja",
-      "documentType": "philosophical-core",
-      "centralProposal": null
-    },
-    {
       "id": "document:nagi-os",
       "kind": "document",
       "label": "異なる生き方が共存するための社会基盤 — 凪OSという比喩",
@@ -1080,9 +1080,19 @@
       "label": "coexistence of social philosophies"
     },
     {
+      "id": "concept:collective capacity",
+      "kind": "concept",
+      "label": "collective capacity"
+    },
+    {
       "id": "concept:culture",
       "kind": "concept",
       "label": "culture"
+    },
+    {
+      "id": "concept:cycle of greater ease in life",
+      "kind": "concept",
+      "label": "cycle of greater ease in life"
     },
     {
       "id": "concept:dignity",
@@ -1138,6 +1148,11 @@
       "id": "concept:health care",
       "kind": "concept",
       "label": "health care"
+    },
+    {
+      "id": "concept:institutional self-correction",
+      "kind": "concept",
+      "label": "institutional self-correction"
     },
     {
       "id": "concept:institutional termination",
@@ -1460,6 +1475,11 @@
       "label": "利用権"
     },
     {
+      "id": "concept:制度の自己修正",
+      "kind": "concept",
+      "label": "制度の自己修正"
+    },
+    {
       "id": "concept:制度免疫",
       "kind": "concept",
       "label": "制度免疫"
@@ -1670,6 +1690,11 @@
       "label": "測定"
     },
     {
+      "id": "concept:生きやすさの循環",
+      "kind": "concept",
+      "label": "生きやすさの循環"
+    },
+    {
       "id": "concept:生命基盤コモンズ",
       "kind": "concept",
       "label": "生命基盤コモンズ"
@@ -1743,6 +1768,11 @@
       "id": "concept:社会構想",
       "kind": "concept",
       "label": "社会構想"
+    },
+    {
+      "id": "concept:社会的な余力",
+      "kind": "concept",
+      "label": "社会的な余力"
     },
     {
       "id": "concept:社会的装置",
@@ -1923,6 +1953,21 @@
     },
     {
       "source": "document:en-home",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-home",
+      "target": "concept:collective capacity",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-home",
+      "target": "concept:institutional self-correction",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-home",
       "target": "document:en-vital-commons",
       "relation": "relatedTo"
     },
@@ -2049,6 +2094,21 @@
     {
       "source": "document:home",
       "target": "concept:共鳴民主主義",
+      "relation": "about"
+    },
+    {
+      "source": "document:home",
+      "target": "concept:生きやすさの循環",
+      "relation": "about"
+    },
+    {
+      "source": "document:home",
+      "target": "concept:社会的な余力",
+      "relation": "about"
+    },
+    {
+      "source": "document:home",
+      "target": "concept:制度の自己修正",
       "relation": "about"
     },
     {
@@ -2193,6 +2253,21 @@
     },
     {
       "source": "document:en-future-social-philosophy",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-future-social-philosophy",
+      "target": "concept:collective capacity",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-future-social-philosophy",
+      "target": "concept:institutional self-correction",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-future-social-philosophy",
       "target": "document:en-home",
       "relation": "relatedTo"
     },
@@ -2323,6 +2398,21 @@
     },
     {
       "source": "document:future-social-philosophy",
+      "target": "concept:生きやすさの循環",
+      "relation": "about"
+    },
+    {
+      "source": "document:future-social-philosophy",
+      "target": "concept:社会的な余力",
+      "relation": "about"
+    },
+    {
+      "source": "document:future-social-philosophy",
+      "target": "concept:制度の自己修正",
+      "relation": "about"
+    },
+    {
+      "source": "document:future-social-philosophy",
       "target": "document:home",
       "relation": "relatedTo"
     },
@@ -2388,6 +2478,182 @@
       "profileLevel": "link"
     },
     {
+      "source": "document:en-nagi-core",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "concept:collective capacity",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "concept:institutional self-correction",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-education",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-ethics-of-social-infrastructure",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-declaration",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-compass-and-resonant-democracy",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-freedom-and-dissent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:nagi-core",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-home",
+      "relation": "isPartOf"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:nagi-core",
+      "relation": "translationPair"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:非所有",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:共鳴",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:呼吸",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:中心なき構造",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:価値と構造",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:生きやすさの循環",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:社会的な余力",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "concept:制度の自己修正",
+      "relation": "about"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:declaration",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:resonant-democracy",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:freedom-dissent-exit",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:institutional-immunity",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:philosophy-background",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:institutional-design",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:state-public-spheres",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:education",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:social-infrastructure-ethics",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:home",
+      "relation": "isPartOf"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:en-nagi-core",
+      "relation": "translationPair"
+    },
+    {
+      "source": "document:nagi-core",
+      "target": "document:institutional-immunity",
+      "relation": "subjectToInstitutionalImmunity",
+      "profileLevel": "link"
+    },
+    {
       "source": "document:en-home",
       "target": "document:en-vital-commons",
       "relation": "hasCentralProposal",
@@ -2431,6 +2697,16 @@
     {
       "source": "document:en-vital-commons",
       "target": "concept:peace infrastructure",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-vital-commons",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-vital-commons",
+      "target": "concept:collective capacity",
       "relation": "about"
     },
     {
@@ -2527,6 +2803,16 @@
     {
       "source": "document:vital-commons",
       "target": "concept:公共AI",
+      "relation": "about"
+    },
+    {
+      "source": "document:vital-commons",
+      "target": "concept:生きやすさの循環",
+      "relation": "about"
+    },
+    {
+      "source": "document:vital-commons",
+      "target": "concept:社会的な余力",
       "relation": "about"
     },
     {
@@ -2628,6 +2914,16 @@
     },
     {
       "source": "document:education",
+      "target": "concept:生きやすさの循環",
+      "relation": "about"
+    },
+    {
+      "source": "document:education",
+      "target": "concept:社会的な余力",
+      "relation": "about"
+    },
+    {
+      "source": "document:education",
       "target": "document:home",
       "relation": "relatedTo"
     },
@@ -2696,6 +2992,16 @@
     {
       "source": "document:en-education",
       "target": "concept:resource priorities",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-education",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-education",
+      "target": "concept:collective capacity",
       "relation": "about"
     },
     {
@@ -4833,56 +5139,6 @@
       "relation": "translationPair"
     },
     {
-      "source": "document:en-nagi-core",
-      "target": "document:en-home",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-vital-commons",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-education",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-ethics-of-social-infrastructure",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-declaration",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-compass-and-resonant-democracy",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-freedom-and-dissent",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:nagi-core",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:en-home",
-      "relation": "isPartOf"
-    },
-    {
-      "source": "document:en-nagi-core",
-      "target": "document:nagi-core",
-      "relation": "translationPair"
-    },
-    {
       "source": "document:en-nagi-os",
       "target": "concept:Nagi OS",
       "relation": "about"
@@ -6569,102 +6825,6 @@
       "target": "document:institutional-immunity",
       "relation": "subjectToInstitutionalImmunity",
       "profileLevel": "full"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "concept:非所有",
-      "relation": "about"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "concept:共鳴",
-      "relation": "about"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "concept:呼吸",
-      "relation": "about"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "concept:中心なき構造",
-      "relation": "about"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "concept:価値と構造",
-      "relation": "about"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:home",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:declaration",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:resonant-democracy",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:freedom-dissent-exit",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:institutional-immunity",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:philosophy-background",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:institutional-design",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:state-public-spheres",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:vital-commons",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:education",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:social-infrastructure-ethics",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:home",
-      "relation": "isPartOf"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:en-nagi-core",
-      "relation": "translationPair"
-    },
-    {
-      "source": "document:nagi-core",
-      "target": "document:institutional-immunity",
-      "relation": "subjectToInstitutionalImmunity",
-      "profileLevel": "link"
     },
     {
       "source": "document:nagi-os",

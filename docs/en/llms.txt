@@ -19,6 +19,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 
 - https://nagi-project.com/en/
 - https://nagi-project.com/en/future_social_philosophy.html
+- https://nagi-project.com/en/nagi_core.html
 - https://nagi-project.com/en/vital_commons.html
 - https://nagi-project.com/en/education.html
 - https://nagi-project.com/en/governance_and_safety.html
@@ -38,6 +39,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - [Future Social Design Principles — A Strong Floor and an Open Ceiling](https://nagi-project.com/en/future_social_design_principles.html): Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning.
 - [Nagi Project — Rethinking Capitalism, Religion, and Social Systems](https://nagi-project.com/en/): A philosophy for those questioning capitalism, religion, and today's social systems. Nagi rethinks survival, coexistence, concentrated power, and shared responsibility.
 - [Nagi in Five Minutes — Two Central Proposals](https://nagi-project.com/en/future_social_philosophy.html): A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions.
+- [Nagi Core — A World of Centerless Structures](https://nagi-project.com/en/nagi_core.html): Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
 - [Vital Commons — Separating Survival from Capital, Ownership, and War](https://nagi-project.com/en/vital_commons.html): Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.
 - [Education for a Future in Nagi](https://nagi-project.com/en/education.html): Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments.
 - [Governance and Safety — Resonant Democracy, Rights, Institutional Immunity, and Transition](https://nagi-project.com/en/governance_and_safety.html): A guide to Resonant Democracy, dissent and exit, Institutional Immunity, crisis design, and limits on AI power so Vital Commons do not become a new form of domination.
@@ -58,7 +60,6 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - [Introducing Nagi Across Languages and Contexts](https://nagi-project.com/en/introducing_nagi.html): A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions.
 - [Memory, Consent, and the Right to Forget](https://nagi-project.com/en/memory_and_consent.html): Nagi's principles for preserving, using, inheriting, deleting, and consenting to memory while protecting dignity and the freedom to begin again.
 - [The Nagi AI Charter](https://nagi-project.com/en/nagi_ai_charter.html): The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter.
-- [Nagi Core — A World of Centerless Structures](https://nagi-project.com/en/nagi_core.html): Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
 - [A Social Foundation for Coexisting Ways of Life — Nagi OS as a Metaphor](https://nagi-project.com/en/nagi_os.html): An explanatory model of Nagi as a shared foundation for plural social philosophies and ways of life, grounded in Vital Commons, basic rights, exit, Resonant Democracy, and Institutional Immunity.
 - [Reading Nagi — Five Minutes, Twenty Minutes, One Hour, and Research Paths](https://nagi-project.com/en/nagi_reading_guide.html): A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions.
 - [Institutionalizing Non-Ownership](https://nagi-project.com/en/non_ownership.html): Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.

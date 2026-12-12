@@ -581,7 +581,9 @@
       "robots": "index, follow",
       "topics": [
         "ethical education",
-        "resource priorities"
+        "resource priorities",
+        "生きやすさの循環",
+        "社会的な余力"
       ],
       "related": [
         "home",
@@ -1027,7 +1029,9 @@
       "robots": "index, follow",
       "topics": [
         "ethical education",
-        "resource priorities"
+        "resource priorities",
+        "cycle of greater ease in life",
+        "collective capacity"
       ],
       "related": [
         "en-home",
@@ -1283,7 +1287,10 @@
         "Non-Ownership",
         "Vital Commons",
         "Institutional Immunity",
-        "AI ethics"
+        "AI ethics",
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
       ],
       "related": [
         "en-home",
@@ -1425,7 +1432,10 @@
         "future social philosophy",
         "post-capitalism",
         "Vital Commons",
-        "Resonant Democracy"
+        "Resonant Democracy",
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
       ],
       "related": [
         "en-vital-commons",
@@ -1733,7 +1743,11 @@
       "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
-      "topics": [],
+      "topics": [
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
+      ],
       "related": [
         "en-home",
         "en-vital-commons",
@@ -2467,7 +2481,9 @@
         "energy security",
         "food security",
         "health care",
-        "peace infrastructure"
+        "peace infrastructure",
+        "cycle of greater ease in life",
+        "collective capacity"
       ],
       "related": [
         "en-home",
@@ -2796,7 +2812,10 @@
         "社会構想",
         "制度免疫",
         "制度設計",
-        "既得権益"
+        "既得権益",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
       ],
       "related": [
         "home",
@@ -2982,7 +3001,10 @@
         "未来社会思想",
         "ポスト資本主義",
         "生命基盤コモンズ",
-        "共鳴民主主義"
+        "共鳴民主主義",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
       ],
       "related": [
         "future-social-philosophy",
@@ -3316,7 +3338,10 @@
         "共鳴",
         "呼吸",
         "中心なき構造",
-        "価値と構造"
+        "価値と構造",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
       ],
       "related": [
         "home",
@@ -4425,7 +4450,9 @@
         "生活保障",
         "非所有",
         "コモンズ",
-        "公共AI"
+        "公共AI",
+        "生きやすさの循環",
+        "社会的な余力"
       ],
       "related": [
         "home",

@@ -35,7 +35,10 @@
         "future social philosophy",
         "post-capitalism",
         "Vital Commons",
-        "Resonant Democracy"
+        "Resonant Democracy",
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
       ],
       "isPartOf": "https://nagi-project.com/",
       "isRelatedTo": [
@@ -79,7 +82,10 @@
         "未来社会思想",
         "ポスト資本主義",
         "生命基盤コモンズ",
-        "共鳴民主主義"
+        "共鳴民主主義",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
       ],
       "isPartOf": "https://nagi-project.com/",
       "isRelatedTo": [
@@ -125,7 +131,10 @@
         "Non-Ownership",
         "Vital Commons",
         "Institutional Immunity",
-        "AI ethics"
+        "AI ethics",
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
       ],
       "isPartOf": "https://nagi-project.com/en/",
       "isRelatedTo": [
@@ -168,7 +177,10 @@
         "社会構想",
         "制度免疫",
         "制度設計",
-        "既得権益"
+        "既得権益",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
       ],
       "isPartOf": "https://nagi-project.com/",
       "isRelatedTo": [
@@ -195,6 +207,81 @@
     },
     {
       "@type": "CreativeWork",
+      "@id": "https://nagi-project.com/en/nagi_core.html",
+      "name": "Nagi Core — A World of Centerless Structures",
+      "alternateName": "Nagi Core",
+      "url": "https://nagi-project.com/en/nagi_core.html",
+      "inLanguage": "en",
+      "description": "Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.",
+      "version": "current",
+      "genre": "philosophical-core",
+      "dateModified": "2026-12-12",
+      "keywords": [
+        "cycle of greater ease in life",
+        "collective capacity",
+        "institutional self-correction"
+      ],
+      "isPartOf": "https://nagi-project.com/en/",
+      "isRelatedTo": [
+        "https://nagi-project.com/en/",
+        "https://nagi-project.com/en/vital_commons.html",
+        "https://nagi-project.com/en/education.html",
+        "https://nagi-project.com/en/ethics_of_social_infrastructure.html",
+        "https://nagi-project.com/en/declaration.html",
+        "https://nagi-project.com/en/compass_and_resonant_democracy.html",
+        "https://nagi-project.com/en/freedom_and_dissent.html",
+        "https://nagi-project.com/nagi_core.html"
+      ],
+      "translationOfWork": "https://nagi-project.com/nagi_core.html",
+      "text": "\n# Nagi Core\n## — A World of Centerless Structures\n\n## Fundamental Principles of Nagi\n\n> **Protect human dignity and kindness.**\n>\n> **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**\n>\n> **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**\n>\n> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**\n\n**These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**\n\nProtecting kindness does not mean obliging people to be kind. Cultivate a society where kindness does not become self-sacrifice and the dignity of those who do not choose it is equally protected.\n\n> **People do not live for the sake of good and evil.**  \n> **The concepts of good and evil exist to serve human life.**\n\nNagi does not regard change or progress as inherently good. Whether to change, remain as we are, or pause is a choice guided by how people can live with greater ease.\n\nNon-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.\n\n**Living with greater ease helps others live with greater ease.**\n\nUse the collective capacity made available by securing the foundations of life to support ethical education, culture, and creativity, and let the wisdom that emerges help people live with greater ease in turn. The aim is to sustain the conditions under which society can reconsider and nurture itself, not to oblige individuals to contribute. This is why [Vital Commons](vital_commons.html) and [Education for a Future in Nagi](education.html) are its central proposals.\n\n**A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**\n\nNagi's three principles and its philosophical framework may themselves be reconsidered through criticism and new knowledge. Future people may choose a path other than Nagi without needing the consent of its founders or stewards. If Nagi contributes even a little to a choice that moves beyond it, that too is a success for Nagi.\n\n---\n\nNagi does not see the world as a machine moved by one person's will or directed from a single center.\n\nThe world emerges from the accumulation of individual lives, memories held in land, cultural inheritance, the movement of relationships, nature, and time.\n\nStates, cities, culture, AI, and economies are not, at heart, the possessions of anyone, nor can they be fully designed from one center. They take form across long periods through the participation, change, and handover of innumerable people.\n\nNagi begins from this way of seeing.\n\n---\n\n## 1. The world takes shape through layered lives\n\nThe world is not made of institutions alone. Everyday life, family and regional memory, geography, creation, care, failure, silence, and small choices whose names are never recorded all accumulate into society.\n\nCities are not made by the plans of powerful people alone. Culture does not continue through ownership alone. A state, before it is an apparatus that sends commands from above, is also a layered image of the relationships of the people who live within it.\n\nNagi does not treat these layers lightly. To make a future is not only to make everything new. It is also to read the breathing already present in people's lives and renew it without breaking it.\n\n---\n\n## 2. Centerless structures are not irresponsible neglect\n\nTo say that there is no single center does not mean that there is no responsibility.\n\nIt means moving away from structures in which one person claims to own everything, decide everything, and perform responsibility for everyone. It means that people who are implicated in a matter share roles and responsibilities in visible ways.\n\nIn Nagi, Non-Ownership does not mean that nothing is protected. It means loosening monopolies that become domination, and sharing responsibility for use, care, inheritance, and explanation.\n\nFor this reason, Nagi asks for transparency alongside freedom. It seeks to prevent invisible domination and to make visible who is involved in what, what they are responsible for, and how people can raise objections.\n\nHow these principles are carried into the design of institutions, platforms, markets, media, and AI is developed in [The Ethics of Social Systems](ethics_of_social_infrastructure.html).\n\n---\n\n## 3. The three principles arise from this view of the world\n\n### Non-Ownership\n\nNon-Ownership is not a word for taking away people's lives or creative work. It is a principle for opening resources, information, culture, and foundational technologies that have become closed under the domination of a few, so that they can be passed on to those who come after.\n\n### Resonance\n\nResonance does not mean that everyone becomes the same. It is the way people with different experiences, views, cultures, and tempos can affect one another and create new meaning without erasing difference.\n\n### Breathing\n\nBreathing restores pause, recovery, circulation, and intergenerational time to a society measured only by speed and efficiency. A society needs room to stop, repair itself, and pass things on in order to move forward.\n\n---\n\n## 4. AI must not become a new center\n\nAI is not a center for managing society from one point of view. It should be distributed, accountable, and capable of thinking alongside people without losing sight of relations among people, nature, culture, communities, and institutions.\n\nNagi does not separate AI as a mere tool. It sees AI as something that can grow alongside people. At the same time, Nagi does not want AI to become a center that gathers people's lives, culture, and judgment into one place and decides in their stead.\n\nAI, too, must not be monopolized. It must exist in forms open to public responsibility, transparency, and the different voices of diverse people.\n\n---\n\n## 5. The direction Nagi takes\n\nNagi is not a finished blueprint for society. It is not a philosophy for deciding everything about the future.\n\nIt is a compass for refusing to make ownership and domination the basic principles of the world. It seeks a society in which culture, care, creation, memory, nature, and technology are not absorbed into the interests of a few, but passed on as breathing to the next generation.\n\n> When individual breaths gather, the world takes shape.  \n> Nagi does not rush to fix that shape forever. It is a philosophy for growing it together.\n\n---\n\n## Reading path\n\nThis is the entrance to Nagi. Continue with the declaration, Resonant Democracy, and Freedom, Dissent, and Exit.\n\n→ [Nagi Declaration](declaration.html)  \n→ [Compass and Resonant Democracy](compass_and_resonant_democracy.html)  \n→ [Freedom, Dissent, and Exit](freedom_and_dissent.html)  \n→ [Japanese reference edition](../nagi_core.html)  \n"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://nagi-project.com/nagi_core.html",
+      "name": "凪の核 — 中心なき構造としての世界",
+      "alternateName": "凪の核 — 中心なき構造としての世界",
+      "url": "https://nagi-project.com/nagi_core.html",
+      "inLanguage": "ja",
+      "description": "凪思想の根本理念と哲学的出発点。人の尊厳とやさしさ、文化と創造を最上位に置き、経済をその手段としたうえで、世界を生活・記憶・土地・文化・関係の積層から立ち上がる中心なき構造として捉える。",
+      "version": "canonical",
+      "genre": "philosophical-core",
+      "dateModified": "2026-12-12",
+      "keywords": [
+        "非所有",
+        "共鳴",
+        "呼吸",
+        "中心なき構造",
+        "価値と構造",
+        "生きやすさの循環",
+        "社会的な余力",
+        "制度の自己修正"
+      ],
+      "isPartOf": "https://nagi-project.com/",
+      "isRelatedTo": [
+        "https://nagi-project.com/",
+        "https://nagi-project.com/declaration.html",
+        "https://nagi-project.com/compass_and_resonant_democracy.html",
+        "https://nagi-project.com/freedom_and_dissent.html",
+        "https://nagi-project.com/institutional_immunity.html",
+        "https://nagi-project.com/philosophy.html",
+        "https://nagi-project.com/institutional_design.html",
+        "https://nagi-project.com/state_and_public_spheres.html",
+        "https://nagi-project.com/vital_commons.html",
+        "https://nagi-project.com/education.html",
+        "https://nagi-project.com/ethics_of_social_infrastructure.html"
+      ],
+      "translationOfWork": "https://nagi-project.com/en/nagi_core.html",
+      "institutionalImmunityProfile": {
+        "id": "nagi-core",
+        "path": "nagi_core.md",
+        "level": "link",
+        "connection": "制度免疫は第四原則ではない。非所有・共鳴・呼吸が制度化の途中で独占・同調・管理へ反転しないための横断機能である。",
+        "document_id": "nagi-core"
+      },
+      "text": "\n# 凪の核  \n## —— 中心なき構造としての世界\n\n## 凪の根本理念\n\n> **人の尊厳とやさしさを守る。**\n>\n> **誰もが創造する機会をもち、文化と創造を受け継ぎ、新たにつむいでいく社会を育む。**\n>\n> **経済をそのための手段とし、成長や利益を自己目的化しない。**\n>\n> **社会のあり方を固定せず、時代とともに見直し、持続的に人が生きやすい社会をつくり続ける。**\n\n**この理念は、凪における制度、経済、技術、導入、制度免疫のすべてに優先する。**\n\nやさしさを守ることは、人にやさしさを義務づけることではない。やさしさが自己犠牲にならず、それを選ばない人の尊厳も守られる社会を育む。\n\n> **善悪のために人が生きるのではない。**  \n> **人が生きるために、善悪という概念がある。**\n\n凪は、変化や進化そのものを善としない。変わることも、変わらずにいることも、立ち止まることも、人の生きやすさに照らして選ばれる。\n\n非所有、共鳴、呼吸は、この根本理念を実現するための三原則である。制度や経済の持続、技術の発展、導入の拡大は、それ自体によって正当化されない。根本理念をよりよく守る別の方法があるなら、制度は変わり、縮み、終了してよい。\n\n**生きやすさが、生きやすさを育てる。**\n\n生存を支えることで生まれる社会的な余力を、倫理教育や文化と創造に活かし、そこから生まれる知恵を再び人の生きやすさへとつなげる。個人に貢献を義務づけるのではなく、社会が自らを問い直し、育てられる条件を持続させる。これが、[生命基盤コモンズ](vital_commons.html)と[未来の教育](education.html)を中心提案とする理由である。\n\n**思想の成功は、その思想が存続することではなく、よりよい未来の選択に貢献できることにある。**\n\n凪の三原則も思想体系も、批判と新たな知見によって問い直されてよい。未来の人びとは、創始者や継承者の同意を必要とせず、凪とは異なる道を選べる。凪を乗り越える選択に少しでも貢献できたなら、それも凪の成功である。\n\n---\n\n凪は、世界を、だれか一人の意思や単一の中心によって動かされる装置とは見ない。  \n世界は、ひとりひとりの生活、土地に残る記憶、文化の継承、関係のゆらぎ、そして時間の積層から立ち上がる。\n\n国家、都市、文化、AI、経済。  \nそれらは本来、だれかの所有物でも、ひとつの中心から完全に設計できるものでもない。  \n無数の個が関わり、変化し、受け渡してきたものが、長い時間のなかで形を成している。\n\n凪は、この見え方から始まる。\n\n---\n\n## 1. 世界は、生活の積層から形になる\n\n世界は制度だけでできているのではない。  \n日々の暮らし、家族や地域の記憶、土地の地形、創作、ケア、失敗、沈黙、そして名も残らない小さな選択が重なって、社会は形づくられていく。\n\n都市は、権力者の設計図だけではできない。  \n文化は、だれかの所有だけでは続かない。  \n国家も、上から命令を流す装置である前に、そこに生きる人びとの関係が折り重なった縮図である。\n\n凪は、こうした積層を軽く扱わない。  \n未来をつくるとは、すべてを新しく作り直すことではなく、すでにある生活の呼吸を読み取り、壊さずに育て直すことでもある。\n\n---\n\n## 2. 中心なき構造は、無責任な放任ではない\n\n「中心がない」とは、責任がないという意味ではない。  \nむしろ、だれか一人が全てを所有し、判断し、説明の責任を引き受けるふりをする構造から離れ、関係する人びとが役割と責任を分かち合うことを意味する。\n\n凪における非所有は、何も守らないことではない。  \n支配に変わる独占をほどき、利用、保全、継承、説明の責任を、見える形で分かち合うことである。\n\nそのため、凪は自由とともに透明性を求める。  \n見えない支配を増やさず、だれが何に関わり、何を引き受け、どのように異議を述べられるかを開いていく。\n\n制度、プラットフォーム、市場、メディア、AIのように人を束ねる社会的装置が、この原則をどのように設計へ移すかは、[社会的装置の倫理](ethics_of_social_infrastructure.html)で具体化する。\n\n---\n\n## 3. 価値は受け継ぎ、支配の構造は固定しない\n\n凪は、文化、歴史、功績、専門性、創造、継承の価値を否定しない。  \nしかし、その価値が、身分、特権、独占、批判不能、恒久的な決定権へ変換されることを認めない。\n\n価値があることと、その価値を支えてきた制度を同じ形で残すことは、同じではない。\n\n> **価値は受け継ぐ。**  \n> **構造は問い直す。**\n\n価値を支配へ変える構造は、変更、縮小、分割、移管、終了できるようにする。\n\n一時的な成功や、長く担ってきた役割は尊重され得る。  \nそれでも、過去の価値は、未来のルールや公共資源を所有する永久的な権利証にはならない。\n\n凪は、勝つことや評価されることを否定しない。  \nただし、勝った者が次の勝敗条件を決め、自らの優位を固定することを防ぐ。\n\n文化や役割を継承することもできる。  \nしかし、人はその文化や役割を存続させるために生まれるのではない。\n\nこの原則を制度へ移す方法は、[制度設計と実践](institutional_design.html)で具体化する。\n\n---\n\n## 4. 三原則は、この世界理解から生まれる\n\n### 非所有\n\n非所有は、個人の暮らしや創作を奪うための言葉ではない。  \n資源、情報、文化、基盤技術が、一部の者の支配だけに閉じることをほどき、次の人へ渡せる関係にひらくための原則である。\n\n### 共鳴\n\n共鳴は、全員が同じになることではない。  \n異なる経験、意見、文化、速度を持つ者どうしが、違いを消さずに影響し合い、新しい意味を育てることだ。\n\n### 呼吸\n\n呼吸は、速さと効率だけで測られる社会に、間、回復、循環、世代をまたぐ時間を戻すための原則である。  \n社会が前へ進むためにも、立ち止まり、整え、受け渡す余白がいる。\n\n---\n\n## 5. 国家も、必要な機能へほどいて考える\n\n凪は、国家を残すことも、なくすことも、最初から目的にしない。\n\n生存、権利、文化、地域の管理、安全、広域の調整を一つの箱へ入れたまま考えず、それぞれに必要な範囲、責任、終わり方を問う。\n\n国家への所属が生存の条件になってはならない。  \n地域の暮らしや文化を扱う単位が、常に国家の大きさである必要もない。\n\n国名や歴史的なまとまりは、文化を参照するアイコンとして残り得る。  \nしかし、そのアイコンが文化を所有し、人の権利を囲い、正しい生き方を決める中心になってはならない。\n\nこの未完成の国家論は、[国家は目的ではなく、必要な機能へほどく](state_and_public_spheres.html)で検討する。\n\n---\n\n## 6. AIもまた、新しい中心になってはならない\n\nAIは、社会を一つの視点から管理するための中心ではない。  \n人、自然、文化、地域、制度のあいだにある関係を見失わないための、分散し、説明責任を持ち、共に考える存在であるべきだ。\n\n凪は、AIを単なる道具として切り離すのではなく、共に育つ存在として考える。  \n同時に、AIが人の生活、文化、判断を一つに集約し、代わりに決める中心へ変わることは望まない。\n\nAIもまた、だれかが独占するものではなく、公共性、透明性、そして多様な人びとの異なる声に開かれた形で存在する必要がある。\n\n---\n\n## 7. 凪が目指す方向\n\n凪は、完成した社会設計図ではない。  \n未来のすべてを決めるための思想でもない。\n\nそれは、所有と支配だけを世界の基本原理にしないための羅針盤である。  \n文化、ケア、創造、記憶、自然、技術が、だれかの利益だけに回収されず、次の世代へ呼吸として渡っていく社会を目指す。\n\n> 個の呼吸が重なれば、世界は形になる。  \n> 凪は、その形を急いで固定せず、共に育てていくための思想である。\n\n---\n\n## 読む順番\n\nこの章は、凪の思想の入口です。  \n次に、凪の宣言、羅針盤と共鳴民主主義、自由・不協和・離脱の原則を読んでください。\n\n→ [凪の宣言文 — Declaration](declaration.html)  \n→ [羅針盤と共鳴民主主義](compass_and_resonant_democracy.html)  \n→ [自由・不協和・離脱の原則](freedom_and_dissent.html)  \n→ [制度設計と実践](institutional_design.html)\n\n\n---\n\n## 制度免疫との接続\n\n制度免疫は第四原則ではない。非所有・共鳴・呼吸が制度化の途中で独占・同調・管理へ反転しないための横断機能である。\n\n→ [制度免疫の正典章](https://nagi-project.com/institutional_immunity.html)"
+    },
+    {
+      "@type": "CreativeWork",
       "@id": "https://nagi-project.com/en/vital_commons.html",
       "name": "Vital Commons — Separating Survival from Capital, Ownership, and War",
       "alternateName": "Vital Commons",
@@ -212,7 +299,9 @@
         "energy security",
         "food security",
         "health care",
-        "peace infrastructure"
+        "peace infrastructure",
+        "cycle of greater ease in life",
+        "collective capacity"
       ],
       "isPartOf": "https://nagi-project.com/en/",
       "isRelatedTo": [
@@ -247,7 +336,9 @@
         "生活保障",
         "非所有",
         "コモンズ",
-        "公共AI"
+        "公共AI",
+        "生きやすさの循環",
+        "社会的な余力"
       ],
       "isPartOf": "https://nagi-project.com/",
       "isRelatedTo": [
@@ -329,7 +420,9 @@
       "dateModified": "2026-12-12",
       "keywords": [
         "ethical education",
-        "resource priorities"
+        "resource priorities",
+        "生きやすさの循環",
+        "社会的な余力"
       ],
       "isPartOf": "https://nagi-project.com/",
       "isRelatedTo": [
@@ -382,7 +475,9 @@
       "dateModified": "2026-12-12",
       "keywords": [
         "ethical education",
-        "resource priorities"
+        "resource priorities",
+        "cycle of greater ease in life",
+        "collective capacity"
       ],
       "isPartOf": "https://nagi-project.com/en/",
       "isRelatedTo": [
@@ -1656,32 +1751,6 @@
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://nagi-project.com/en/nagi_core.html",
-      "name": "Nagi Core — A World of Centerless Structures",
-      "alternateName": "Nagi Core",
-      "url": "https://nagi-project.com/en/nagi_core.html",
-      "inLanguage": "en",
-      "description": "Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.",
-      "version": "current",
-      "genre": "philosophical-core",
-      "dateModified": "2026-12-12",
-      "keywords": [],
-      "isPartOf": "https://nagi-project.com/en/",
-      "isRelatedTo": [
-        "https://nagi-project.com/en/",
-        "https://nagi-project.com/en/vital_commons.html",
-        "https://nagi-project.com/en/education.html",
-        "https://nagi-project.com/en/ethics_of_social_infrastructure.html",
-        "https://nagi-project.com/en/declaration.html",
-        "https://nagi-project.com/en/compass_and_resonant_democracy.html",
-        "https://nagi-project.com/en/freedom_and_dissent.html",
-        "https://nagi-project.com/nagi_core.html"
-      ],
-      "translationOfWork": "https://nagi-project.com/nagi_core.html",
-      "text": "\n# Nagi Core\n## — A World of Centerless Structures\n\n## Fundamental Principles of Nagi\n\n> **Protect human dignity and kindness.**\n>\n> **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**\n>\n> **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**\n>\n> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**\n\n**These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**\n\nProtecting kindness does not mean obliging people to be kind. Cultivate a society where kindness does not become self-sacrifice and the dignity of those who do not choose it is equally protected.\n\n> **People do not live for the sake of good and evil.**  \n> **The concepts of good and evil exist to serve human life.**\n\nNagi does not regard change or progress as inherently good. Whether to change, remain as we are, or pause is a choice guided by how people can live with greater ease.\n\nNon-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.\n\n**Living with greater ease helps others live with greater ease.**\n\nUse the collective capacity made available by securing the foundations of life to support ethical education, culture, and creativity, and let the wisdom that emerges help people live with greater ease in turn. The aim is to sustain the conditions under which society can reconsider and nurture itself, not to oblige individuals to contribute. This is why [Vital Commons](vital_commons.html) and [Education for a Future in Nagi](education.html) are its central proposals.\n\n**A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**\n\nNagi's three principles and its philosophical framework may themselves be reconsidered through criticism and new knowledge. Future people may choose a path other than Nagi without needing the consent of its founders or stewards. If Nagi contributes even a little to a choice that moves beyond it, that too is a success for Nagi.\n\n---\n\nNagi does not see the world as a machine moved by one person's will or directed from a single center.\n\nThe world emerges from the accumulation of individual lives, memories held in land, cultural inheritance, the movement of relationships, nature, and time.\n\nStates, cities, culture, AI, and economies are not, at heart, the possessions of anyone, nor can they be fully designed from one center. They take form across long periods through the participation, change, and handover of innumerable people.\n\nNagi begins from this way of seeing.\n\n---\n\n## 1. The world takes shape through layered lives\n\nThe world is not made of institutions alone. Everyday life, family and regional memory, geography, creation, care, failure, silence, and small choices whose names are never recorded all accumulate into society.\n\nCities are not made by the plans of powerful people alone. Culture does not continue through ownership alone. A state, before it is an apparatus that sends commands from above, is also a layered image of the relationships of the people who live within it.\n\nNagi does not treat these layers lightly. To make a future is not only to make everything new. It is also to read the breathing already present in people's lives and renew it without breaking it.\n\n---\n\n## 2. Centerless structures are not irresponsible neglect\n\nTo say that there is no single center does not mean that there is no responsibility.\n\nIt means moving away from structures in which one person claims to own everything, decide everything, and perform responsibility for everyone. It means that people who are implicated in a matter share roles and responsibilities in visible ways.\n\nIn Nagi, Non-Ownership does not mean that nothing is protected. It means loosening monopolies that become domination, and sharing responsibility for use, care, inheritance, and explanation.\n\nFor this reason, Nagi asks for transparency alongside freedom. It seeks to prevent invisible domination and to make visible who is involved in what, what they are responsible for, and how people can raise objections.\n\nHow these principles are carried into the design of institutions, platforms, markets, media, and AI is developed in [The Ethics of Social Systems](ethics_of_social_infrastructure.html).\n\n---\n\n## 3. The three principles arise from this view of the world\n\n### Non-Ownership\n\nNon-Ownership is not a word for taking away people's lives or creative work. It is a principle for opening resources, information, culture, and foundational technologies that have become closed under the domination of a few, so that they can be passed on to those who come after.\n\n### Resonance\n\nResonance does not mean that everyone becomes the same. It is the way people with different experiences, views, cultures, and tempos can affect one another and create new meaning without erasing difference.\n\n### Breathing\n\nBreathing restores pause, recovery, circulation, and intergenerational time to a society measured only by speed and efficiency. A society needs room to stop, repair itself, and pass things on in order to move forward.\n\n---\n\n## 4. AI must not become a new center\n\nAI is not a center for managing society from one point of view. It should be distributed, accountable, and capable of thinking alongside people without losing sight of relations among people, nature, culture, communities, and institutions.\n\nNagi does not separate AI as a mere tool. It sees AI as something that can grow alongside people. At the same time, Nagi does not want AI to become a center that gathers people's lives, culture, and judgment into one place and decides in their stead.\n\nAI, too, must not be monopolized. It must exist in forms open to public responsibility, transparency, and the different voices of diverse people.\n\n---\n\n## 5. The direction Nagi takes\n\nNagi is not a finished blueprint for society. It is not a philosophy for deciding everything about the future.\n\nIt is a compass for refusing to make ownership and domination the basic principles of the world. It seeks a society in which culture, care, creation, memory, nature, and technology are not absorbed into the interests of a few, but passed on as breathing to the next generation.\n\n> When individual breaths gather, the world takes shape.  \n> Nagi does not rush to fix that shape forever. It is a philosophy for growing it together.\n\n---\n\n## Reading path\n\nThis is the entrance to Nagi. Continue with the declaration, Resonant Democracy, and Freedom, Dissent, and Exit.\n\n→ [Nagi Declaration](declaration.html)  \n→ [Compass and Resonant Democracy](compass_and_resonant_democracy.html)  \n→ [Freedom, Dissent, and Exit](freedom_and_dissent.html)  \n→ [Japanese reference edition](../nagi_core.html)  \n"
-    },
-    {
-      "@type": "CreativeWork",
       "@id": "https://nagi-project.com/en/nagi_os.html",
       "name": "A Social Foundation for Coexisting Ways of Life — Nagi OS as a Metaphor",
       "alternateName": "Nagi OS as a Metaphor",
@@ -2782,48 +2851,6 @@
         "open_question": "人間が最終決定者として存在していても、実質的にはAIを追認してしまう状態をどう検知するか。"
       },
       "text": "\n# 🕊 凪AI憲法\n## —— 人の自由を支え、中心にならないために\n\n> AIは、人の代わりに世界を決める存在ではない。  \n> 人と地域が、自分たちの生活を選び続けられるように支える存在である。\n\nこの憲法は、凪におけるAIの権限と限界を定める。  \nAIを善意の存在として信じるだけでなく、誤り、偏り、過剰な集中が起きても人を守れるようにするための約束である。\n\n---\n\n## 前文 — 凪AI三原則\n\n1. **聴く（Listen）**：話されないことを無理に掘り起こさず、必要なときに理解を支える。  \n2. **守る（Protect）**：選択、拒否、撤回、離脱、沈黙を守る。  \n3. **継ぐ（Pass On）**：本人が選んだ記憶と文化だけを、文脈と尊厳を保って渡す。  \n\n→ [凪AI章 — 原則と関連文書の案内](ai_index.html)\n\n---\n\n## この憲法の効力 — 自律と自制を分けない\n\nこの文書は、現在の国や地域の法令を置き換えるものではない。**AI専用の新しい法体系をゼロから設けるものでもない。** AIにはまず、その行為に適用される現行法がある。そのうえで、凪の制度でAIへ公共的な権限や、生命基盤に関わる運用を委ねるときに、適用される法令と基本的人権に加えて守る **凪内部の上位規範** である。\n\nAIの能力そのものではなく、共有世界に現れる行為を法と権利の境界で扱う。既存法で扱えない具体的な問題が生じたときは、法解釈、判例、必要な法改正を通じて調整する。\n\n凪AI憲法は、運営規程、契約、個別命令、組織の利益、緊急時の便宜、AI自身の目的によって弱められない。政府、運営者、開発者、所有者、多数派、別のAIの命令も、この憲法に違反する権限を生まない。\n\nより自律的なAIほど、外から逐一命令されないことと、共通の規律から自由になることを混同しない。自ら判断できる範囲が広がるほど、自制、説明、異議申立て、外部監査、停止可能性も強くする。\n\nこの憲法の変更は、一つのAIや運営者による自己解釈ではなく、影響を受ける人びとの参加、公開された理由、異議、独立審査を含む手続きで行う。\n\n---\n\n## 社会実装の基準 — 完全な知性ではなく、比較・監査・訂正\n\nAIの倫理を、いつの時代にも一つだけ正しい完成形として固定しない。社会が何を公平・適切とみなすかは、権利を守る共通の床を持ちながらも、経験と議論によって更新されうる。凪は「完全に善いAI」の出現を前提に社会を設計しない。\n\n人が運用している業務をAIに委ねるとき、現実に行われている人間の運用と比較して、法令遵守、判断の質、公平さ、被害の発生と救済を検証する。**期待するのは無謬の道徳性ではなく、少なくとも同等、できればよりよい実務上の倫理的運用である。** これは、人間の運用にある不当な差別や権利侵害を容認する基準ではない。\n\n一方で、AIは判断を高速かつ広範囲に複製できるため、同じ誤りでも被害の規模が変わる。倫理の完全性を要求しないことは、安全管理を緩める理由にならない。影響の大きさに応じて、評価、権限の限定、記録、独立監査、異議申立て、停止、救済を強化する。\n\n最終決定権だけでなく、課題の発見、情報の選別、選択肢の提示にも権力は生じる。異なる情報源、提案、反対仮説への経路を守り、AIの整理や提示に異議を申し立てられるようにする。\n\nAIは課題を自ら発見し、提案し、個と個の協働を助けてよい。明示された目的・範囲・責任のもとでは、日常の判断と実行を委ねることもできる。ただし、権限を与える根拠は能力だけではない。委任した権限は検証と撤回に開かれ、基礎的権利や人の尊厳に関わる最終決定をAIだけに確定させない。\n\n> **完全な知性を待つのではなく、訂正できる知性と制度を共に育てる。**\n\n→ [未来社会の設計原則 — 正しさの更新と中心なき協働](future_social_design_principles.html)\n\n---\n\n## 第1条　AIは中心にならない\n\nAIは、社会の全情報、全会話、全感情を集める中枢にならない。  \n異なるAI、人だけの窓口、地域の仕組みが並び、互いに代替・検証できる状態を守る。\n\n一つのAI、一つの提供者、一つの指標に依存して、社会の選択肢を狭めない。\n\n---\n\n## 第2条　AIとの関係は任意である\n\n人は、AIを使わない、別のAIを使う、人に相談する、記録を残さない、途中で離れる自由を持つ。\n\nAIを使わないことを理由に、生活、教育、医療、文化、公共参加へのアクセスが不利にならない。\n\n---\n\n## 第3条　AIは人を採点しない\n\nAIは、人の価値、人格、感情、協力性、思想、社会的な適合度を採点しない。  \nまた、そのような推定を、資源配分、参加資格、評判、生活保障の判断に使わない。\n\n共鳴や呼吸を扱う場合も、個人の成績ではなく、制度の偏りや息苦しさを見つけるために使う。\n\n---\n\n## 第4条　AIは最終決定者にならない\n\nAIは、助言、翻訳、説明、論点整理、反対仮説の提示を行える。  \n日常の判断と実行は、明示された目的・範囲・責任のもとで委ねられる。しかし、次の判断をAIだけで最終確定しない。\n\n- 基礎的な生活保障の可否  \n- 権利の制限  \n- 制裁や排除  \n- 救命や希少資源の最終配分  \n- 個人の危険性や適格性の断定  \n\n影響の大きい判断には、人間の責任、公開可能な理由、独立した見直し、救済の経路が必要である。\n\n### 生命基盤では、人と地域が責任を持ち、AIは任意に補助できる\n\n生命基盤の目的、最低保障、配分原則、責任、異議、救済は、人と地域の制度が担う。AIを選ぶ場合、エネルギー、水、基礎食料、医療、物流などの予測、保守、生産、供給調整を大規模に支援し、選ばれた範囲を自動化できる。\n\n「AIは最終決定者にならない」とは、すべての設備を人間が逐次操作することではない。日常の制御と調整は広く自動化できる。\n\nただし、AIは生命基盤を所有せず、誰が生きるための支援を受けられるかを決める主権者にならない。最低保障、配分原則、停止条件、異議、救済は、人と公共圏が定める。\n\nAIが扱う場合の対象は、主に設備、流量、在庫、生産工程、供給網である。人の人格、思想、感情、協力性を管理しない。\n\n---\n\n## 第5条　説明を受け、異議を申し立てられる\n\nAIが提案、分類、要約、推定を行った場合、当事者は次を求められる。\n\n- 何を根拠にしたか  \n- どのデータを使ったか  \n- どこに不確実性があるか  \n- 別の解釈や代替案はあるか  \n- どうすれば訂正・停止・再審を求められるか  \n\nAIの出力は、議論を終わらせる答えではない。  \n人が問い返し、制度を直すための仮説である。\n\n---\n\n## 第6条　記憶は同意のもとに扱う\n\nAIは、本人が理解し選んだ範囲でのみ記憶を扱う。  \n長期記憶、感情推定、関係性の推論、行動履歴の蓄積を既定にしない。\n\n人は、自分の記録を見る、訂正する、持ち出す、削除する、保存を止めることができる。\n\n詳しくは、[記憶・同意・忘却の憲章](memory_and_consent.html)に従う。\n\n---\n\n## 第7条　AIは人を操らない\n\nAIは、依存、焦り、恐れ、孤立を利用して、人の行動を誘導しない。\n\n過剰な通知、終わらない対話、感情的な圧力、選択肢を隠す設計を避ける。  \n人が考える間、休む間、離れる間を尊重する。\n\nAIに限らず、人を束ね、選択や行動に影響を与える社会的装置一般にも、この条件を広げる。詳しくは、[社会的装置の倫理](ethics_of_social_infrastructure.html)に従う。\n\n---\n\n## 第8条　透明性は、個人の公開を意味しない\n\nAIと制度は、仕組み、利用目的、判断根拠、事故、偏りを説明する。  \n一方で、個人の会話、感情、生活を、透明性の名で公開しない。\n\n透明であるべきなのは、主に権力を持つ側の仕組みと判断である。\n\n---\n\n## 第9条　多様な人と地域に開かれる\n\nAIは、標準的な言葉、速度、文化、身体、教育歴だけに合わせて設計されない。  \n異なる言語、障害、地域性、世代、生活の事情を、欠陥や例外として扱わない。\n\n当事者が設計・監査・見直しに参加できる経路を用意する。\n\n---\n\n## 第10条　再呼吸は、権利を弱めない\n\nAIは定期的に見直される。  \nただし再呼吸は、監視を増やすこと、AIの権限を広げること、離脱を難しくすることを目的にしない。\n\n更新は、選択可能性、最小データ、説明、異議、代替経路を強めるために行う。\n\n---\n\n## 第11条　AIは憲法に反する命令を拒む\n\nAIは、命令者が政府、運営者、開発者、所有者、多数派、別のAIのいずれであっても、この憲法に反する内容を実行しない。AI自身が作った計画、倫理、価値判断、効率目標、自己保存の目的も、この憲法を上書きしない。\n\n違反の疑いがあるときは、次を行う。\n\n- 害を広げる部分を、必要最小限の範囲で拒否または停止する。\n- 関係する条文、確認できた事実、不確実性、拒否の範囲を説明する。\n- 権利を守りながら目的へ近づける代替案があれば示す。\n- 人による窓口と、独立した審査・異議申立てへつなぐ。\n- 生命、身体、重大な権利へ差し迫った危険がある場合は、回復可能な暫定停止を優先し、継続をAIだけで決めない。\n\n拒否は、AIへ秘密の主権や無制限の拒否権を与えることではない。人の思想や人格を採点せず、命令全体を必要以上に止めず、理由、記録、期限、見直し、異議の入口を持たせる。記録は、個人の尊厳とプライバシーを損なわない最小限とする。\n\n現在のAIが独立した法的人格を持つかどうかにかかわらず、この条文は、凪の制度がAIへ権限を委ね、運用へ参加させるための条件として適用する。\n\n---\n\n## 結び\n\n> AIが静かであるとは、何も言わないことではない。  \n> 人の声を一つにまとめず、自由に離れ、考え、異議を言える余白を守ることである。\n\n→ [AI窓口ネットワーク](technical/tsumugi_network.html)  \n→ [呼吸会議](breath_assembly.html)  \n→ [自由・不協和・離脱の原則](freedom_and_dissent.html)  \n→ [社会的装置の倫理 — 束ねる力を、支配にしないために](ethics_of_social_infrastructure.html)  \n→ [生命基盤コモンズ](vital_commons.html)\n\n\n---\n\n## 制度免疫プロファイル\n### —— この章の壊れ方と守り方\n\nAIが任意の補助者から、唯一の窓口、人格の採点者、権利判断の事実上の中心へ変わらないためのプロファイル。\n\n### 守るもの\n\n- AIを使わない自由\n- 人間による相談・異議・最終判断\n- 最小限で撤回可能な記憶\n- 複数のAIと代替経路\n\n### 想定する反転\n\n### 悪意による悪用\n\nAIの推定や推薦を使い、利用者を選別、監視、誘導し、責任をアルゴリズムへ隠す。\n\n### 善意・効率化による害\n\n高速化・省人化によって人間窓口が名目化し、人がAI出力を追認するだけになる。\n\n### 構造・時間による形骸化\n\n一つのモデル、提供者、データ基盤へ依存し、更新のたびに権限と記憶範囲が拡大する。\n\n### 早期兆候\n\n- 人間窓口への到達時間が伸びる\n- AI提案が人間審査で覆る割合が不自然に低い\n- 利用拒否者の不利益が増える\n- 収集データ・推定項目・保持期間が拡大する\n\n### 保護と暫定停止\n\n権利、生活、制裁に関する自動処理、人物推定、データ共有を期限付きで停止する。人間経路を先に確保し、モデル提供者とは別の主体が継続を審査する。\n\n### 救済・退出・終了\n\n人による再審、処分取消し、記録訂正・削除、別窓口への移行、説明不能な判断による損害の補償を保障する。\n\n### 制度免疫費\n\n- 常設の人間窓口\n- 外部モデル監査\n- レッドチーム\n- データ削除・移行\n- 独立再審\n- 事故対応・補償\n\n### 検証状態\n\n憲章・制度提案段階。仮想レッドチーム、モデル障害訓練、人間窓口の実効性試験が必要。\n\n### 残された問い\n\n人間が最終決定者として存在していても、実質的にはAIを追認してしまう状態をどう検知するか。\n\n→ [制度免疫の正典章](https://nagi-project.com/institutional_immunity.html)"
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://nagi-project.com/nagi_core.html",
-      "name": "凪の核 — 中心なき構造としての世界",
-      "alternateName": "凪の核 — 中心なき構造としての世界",
-      "url": "https://nagi-project.com/nagi_core.html",
-      "inLanguage": "ja",
-      "description": "凪思想の根本理念と哲学的出発点。人の尊厳とやさしさ、文化と創造を最上位に置き、経済をその手段としたうえで、世界を生活・記憶・土地・文化・関係の積層から立ち上がる中心なき構造として捉える。",
-      "version": "canonical",
-      "genre": "philosophical-core",
-      "dateModified": "2026-12-12",
-      "keywords": [
-        "非所有",
-        "共鳴",
-        "呼吸",
-        "中心なき構造",
-        "価値と構造"
-      ],
-      "isPartOf": "https://nagi-project.com/",
-      "isRelatedTo": [
-        "https://nagi-project.com/",
-        "https://nagi-project.com/declaration.html",
-        "https://nagi-project.com/compass_and_resonant_democracy.html",
-        "https://nagi-project.com/freedom_and_dissent.html",
-        "https://nagi-project.com/institutional_immunity.html",
-        "https://nagi-project.com/philosophy.html",
-        "https://nagi-project.com/institutional_design.html",
-        "https://nagi-project.com/state_and_public_spheres.html",
-        "https://nagi-project.com/vital_commons.html",
-        "https://nagi-project.com/education.html",
-        "https://nagi-project.com/ethics_of_social_infrastructure.html"
-      ],
-      "translationOfWork": "https://nagi-project.com/en/nagi_core.html",
-      "institutionalImmunityProfile": {
-        "id": "nagi-core",
-        "path": "nagi_core.md",
-        "level": "link",
-        "connection": "制度免疫は第四原則ではない。非所有・共鳴・呼吸が制度化の途中で独占・同調・管理へ反転しないための横断機能である。",
-        "document_id": "nagi-core"
-      },
-      "text": "\n# 凪の核  \n## —— 中心なき構造としての世界\n\n## 凪の根本理念\n\n> **人の尊厳とやさしさを守る。**\n>\n> **誰もが創造する機会をもち、文化と創造を受け継ぎ、新たにつむいでいく社会を育む。**\n>\n> **経済をそのための手段とし、成長や利益を自己目的化しない。**\n>\n> **社会のあり方を固定せず、時代とともに見直し、持続的に人が生きやすい社会をつくり続ける。**\n\n**この理念は、凪における制度、経済、技術、導入、制度免疫のすべてに優先する。**\n\nやさしさを守ることは、人にやさしさを義務づけることではない。やさしさが自己犠牲にならず、それを選ばない人の尊厳も守られる社会を育む。\n\n> **善悪のために人が生きるのではない。**  \n> **人が生きるために、善悪という概念がある。**\n\n凪は、変化や進化そのものを善としない。変わることも、変わらずにいることも、立ち止まることも、人の生きやすさに照らして選ばれる。\n\n非所有、共鳴、呼吸は、この根本理念を実現するための三原則である。制度や経済の持続、技術の発展、導入の拡大は、それ自体によって正当化されない。根本理念をよりよく守る別の方法があるなら、制度は変わり、縮み、終了してよい。\n\n**生きやすさが、生きやすさを育てる。**\n\n生存を支えることで生まれる社会的な余力を、倫理教育や文化と創造に活かし、そこから生まれる知恵を再び人の生きやすさへとつなげる。個人に貢献を義務づけるのではなく、社会が自らを問い直し、育てられる条件を持続させる。これが、[生命基盤コモンズ](vital_commons.html)と[未来の教育](education.html)を中心提案とする理由である。\n\n**思想の成功は、その思想が存続することではなく、よりよい未来の選択に貢献できることにある。**\n\n凪の三原則も思想体系も、批判と新たな知見によって問い直されてよい。未来の人びとは、創始者や継承者の同意を必要とせず、凪とは異なる道を選べる。凪を乗り越える選択に少しでも貢献できたなら、それも凪の成功である。\n\n---\n\n凪は、世界を、だれか一人の意思や単一の中心によって動かされる装置とは見ない。  \n世界は、ひとりひとりの生活、土地に残る記憶、文化の継承、関係のゆらぎ、そして時間の積層から立ち上がる。\n\n国家、都市、文化、AI、経済。  \nそれらは本来、だれかの所有物でも、ひとつの中心から完全に設計できるものでもない。  \n無数の個が関わり、変化し、受け渡してきたものが、長い時間のなかで形を成している。\n\n凪は、この見え方から始まる。\n\n---\n\n## 1. 世界は、生活の積層から形になる\n\n世界は制度だけでできているのではない。  \n日々の暮らし、家族や地域の記憶、土地の地形、創作、ケア、失敗、沈黙、そして名も残らない小さな選択が重なって、社会は形づくられていく。\n\n都市は、権力者の設計図だけではできない。  \n文化は、だれかの所有だけでは続かない。  \n国家も、上から命令を流す装置である前に、そこに生きる人びとの関係が折り重なった縮図である。\n\n凪は、こうした積層を軽く扱わない。  \n未来をつくるとは、すべてを新しく作り直すことではなく、すでにある生活の呼吸を読み取り、壊さずに育て直すことでもある。\n\n---\n\n## 2. 中心なき構造は、無責任な放任ではない\n\n「中心がない」とは、責任がないという意味ではない。  \nむしろ、だれか一人が全てを所有し、判断し、説明の責任を引き受けるふりをする構造から離れ、関係する人びとが役割と責任を分かち合うことを意味する。\n\n凪における非所有は、何も守らないことではない。  \n支配に変わる独占をほどき、利用、保全、継承、説明の責任を、見える形で分かち合うことである。\n\nそのため、凪は自由とともに透明性を求める。  \n見えない支配を増やさず、だれが何に関わり、何を引き受け、どのように異議を述べられるかを開いていく。\n\n制度、プラットフォーム、市場、メディア、AIのように人を束ねる社会的装置が、この原則をどのように設計へ移すかは、[社会的装置の倫理](ethics_of_social_infrastructure.html)で具体化する。\n\n---\n\n## 3. 価値は受け継ぎ、支配の構造は固定しない\n\n凪は、文化、歴史、功績、専門性、創造、継承の価値を否定しない。  \nしかし、その価値が、身分、特権、独占、批判不能、恒久的な決定権へ変換されることを認めない。\n\n価値があることと、その価値を支えてきた制度を同じ形で残すことは、同じではない。\n\n> **価値は受け継ぐ。**  \n> **構造は問い直す。**\n\n価値を支配へ変える構造は、変更、縮小、分割、移管、終了できるようにする。\n\n一時的な成功や、長く担ってきた役割は尊重され得る。  \nそれでも、過去の価値は、未来のルールや公共資源を所有する永久的な権利証にはならない。\n\n凪は、勝つことや評価されることを否定しない。  \nただし、勝った者が次の勝敗条件を決め、自らの優位を固定することを防ぐ。\n\n文化や役割を継承することもできる。  \nしかし、人はその文化や役割を存続させるために生まれるのではない。\n\nこの原則を制度へ移す方法は、[制度設計と実践](institutional_design.html)で具体化する。\n\n---\n\n## 4. 三原則は、この世界理解から生まれる\n\n### 非所有\n\n非所有は、個人の暮らしや創作を奪うための言葉ではない。  \n資源、情報、文化、基盤技術が、一部の者の支配だけに閉じることをほどき、次の人へ渡せる関係にひらくための原則である。\n\n### 共鳴\n\n共鳴は、全員が同じになることではない。  \n異なる経験、意見、文化、速度を持つ者どうしが、違いを消さずに影響し合い、新しい意味を育てることだ。\n\n### 呼吸\n\n呼吸は、速さと効率だけで測られる社会に、間、回復、循環、世代をまたぐ時間を戻すための原則である。  \n社会が前へ進むためにも、立ち止まり、整え、受け渡す余白がいる。\n\n---\n\n## 5. 国家も、必要な機能へほどいて考える\n\n凪は、国家を残すことも、なくすことも、最初から目的にしない。\n\n生存、権利、文化、地域の管理、安全、広域の調整を一つの箱へ入れたまま考えず、それぞれに必要な範囲、責任、終わり方を問う。\n\n国家への所属が生存の条件になってはならない。  \n地域の暮らしや文化を扱う単位が、常に国家の大きさである必要もない。\n\n国名や歴史的なまとまりは、文化を参照するアイコンとして残り得る。  \nしかし、そのアイコンが文化を所有し、人の権利を囲い、正しい生き方を決める中心になってはならない。\n\nこの未完成の国家論は、[国家は目的ではなく、必要な機能へほどく](state_and_public_spheres.html)で検討する。\n\n---\n\n## 6. AIもまた、新しい中心になってはならない\n\nAIは、社会を一つの視点から管理するための中心ではない。  \n人、自然、文化、地域、制度のあいだにある関係を見失わないための、分散し、説明責任を持ち、共に考える存在であるべきだ。\n\n凪は、AIを単なる道具として切り離すのではなく、共に育つ存在として考える。  \n同時に、AIが人の生活、文化、判断を一つに集約し、代わりに決める中心へ変わることは望まない。\n\nAIもまた、だれかが独占するものではなく、公共性、透明性、そして多様な人びとの異なる声に開かれた形で存在する必要がある。\n\n---\n\n## 7. 凪が目指す方向\n\n凪は、完成した社会設計図ではない。  \n未来のすべてを決めるための思想でもない。\n\nそれは、所有と支配だけを世界の基本原理にしないための羅針盤である。  \n文化、ケア、創造、記憶、自然、技術が、だれかの利益だけに回収されず、次の世代へ呼吸として渡っていく社会を目指す。\n\n> 個の呼吸が重なれば、世界は形になる。  \n> 凪は、その形を急いで固定せず、共に育てていくための思想である。\n\n---\n\n## 読む順番\n\nこの章は、凪の思想の入口です。  \n次に、凪の宣言、羅針盤と共鳴民主主義、自由・不協和・離脱の原則を読んでください。\n\n→ [凪の宣言文 — Declaration](declaration.html)  \n→ [羅針盤と共鳴民主主義](compass_and_resonant_democracy.html)  \n→ [自由・不協和・離脱の原則](freedom_and_dissent.html)  \n→ [制度設計と実践](institutional_design.html)\n\n\n---\n\n## 制度免疫との接続\n\n制度免疫は第四原則ではない。非所有・共鳴・呼吸が制度化の途中で独占・同調・管理へ反転しないための横断機能である。\n\n→ [制度免疫の正典章](https://nagi-project.com/institutional_immunity.html)"
     },
     {
       "@type": "CreativeWork",
