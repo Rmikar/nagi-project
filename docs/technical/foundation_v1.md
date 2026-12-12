@@ -2,7 +2,7 @@
 layout: default
 title: "凪技術の基盤 — Technical Foundations"
 status: current
-last_updated: 2026-10-29
+last_updated: 2026-12-13
 author: "紬実花（TsumugiMika）"
 project: "Nagi Project"
 lang: ja
@@ -81,7 +81,7 @@ permalink: /technical/foundation_v1.html
 
 AIは、資料の翻訳・要約、アクセシビリティ、論点整理、反対仮説の提示、説明文の作成を支援できる。
 
-AIは、人の価値や感情を採点せず、生活保障や権利に関わる決定を確定せず、同意のない長期記憶や感情推定を行わない。
+AIは人を採点しない。明示された目的・範囲・責任のもとで日常の判断と実行を委ねられるが、生活保障の可否、権利の制限、制裁、救命や希少資源の最終配分などをAIだけで確定しない。 同意のない長期記憶や感情推定を行わない。
 
 AIの設計は、[凪AI憲法](../nagi_ai_charter.html)、[自由・不協和・離脱の原則](../freedom_and_dissent.html)、[記憶・同意・忘却の憲章](../memory_and_consent.html)、[社会的装置の倫理](../ethics_of_social_infrastructure.html)に従う。
 

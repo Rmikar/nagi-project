@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Nagi Glossary"
 description: "Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary."
 permalink: /en/glossary.html
 source_language: ja
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-13
 ---
 
 # Nagi Glossary
@@ -20,7 +21,27 @@ Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to
 
 ## Cycle of Greater Ease in Life (生きやすさの循環)
 
-A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity, and the cycle requires empirical verification.
+A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity. The cycle does not assume continually increasing capacity, and requires empirical verification.
+
+## Fundamental Commitments (根本理念)
+
+Nagi's current highest-order commitments: human dignity and kindness, opportunities for culture and creativity, treating the economy as a means, and continuing to reconsider society in pursuit of lasting ease in life. They guide its three principles and central proposals.
+
+## Three Supporting Principles (三原則)
+
+Non-Ownership, Resonance, and Breathing: principles for design and practice serving the fundamental commitments, rather than the commitments themselves or a fixed institutional blueprint.
+
+## Collective Capacity (社会的な余力)
+
+Time, human capacities, resources, technology, and other capacities society can use without undermining essential maintenance, reserves, or ecological recovery. These are not a single metric, nor merely burdens shifted onto others. Individuals choose how to use their own free time and energy.
+
+## Ethical Education (倫理教育)
+
+Learning that connects knowledge of the world's structures and cycles and the capacity to act upon them with judgments about what matters and what these capacities should serve. It does not seek agreement with a particular philosophy or score individual ethical worth.
+
+## Institutional Breath Index (IBI) (制度呼吸指標)
+
+A bundle of questions in Resonance Metrics for examining ease in life today and the conditions for preserving and reconsidering it in the future. It does not score people, produce a single composite score, or automatically determine resource allocation.
 
 ## Non-Ownership (非所有)
 
@@ -100,7 +121,15 @@ Such systems require visible purposes, explanations, contestability, refusal, ex
 
 ## Public AI (公共AI)
 
-AI designed as an accountable, optional, plural public helper—not as a central authority, human-value scorer, or final decision-maker over rights and life conditions.
+Accountable, optional, plural AI serving public purposes. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. It does not score people or settle final decisions about basic rights or survival protections on its own.
+
+## Optional use of AI (AIの任意性)
+
+People can choose whether to use AI. AI does not score human worth, personality, or emotions. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources. Human routes for consultation and challenge remain available.
+
+## Non-participation, dissent, silence, refusal, and exit (非参加・異議・沈黙・拒否・離脱)
+
+Do not presume consent to an institution or community. Protect people's ability to choose how they relate to it. Leaving must not cost basic life protections, dignity, or access to necessary records.
 
 ## Translation note
 

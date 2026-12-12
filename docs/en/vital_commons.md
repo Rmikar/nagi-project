@@ -7,11 +7,11 @@ short_title: "Vital Commons"
 description: "Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid."
 permalink: /en/vital_commons.html
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 source_language: ja
 source_url: /vital_commons.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - Vital Commons
   - universal basic services
@@ -140,7 +140,7 @@ When Vital Commons function sufficiently independently of employment and markets
 
 Nagi does not abolish economic activity. It aims to end survival as leverage inside that activity.
 
-## 9. Human work moves from obligation toward culture
+## 9. Free human work from compulsion for survival
 
 Optional automation of selected foundational production does not make human activity unnecessary.
 
@@ -200,8 +200,8 @@ Non-Ownership cannot create food, energy, medicine, or habitable land that does 
 
 Nagi distinguishes two conditions:
 
-> **Non-Ownership is the political condition.**  
-> **Sufficient and renewable capacity in the foundations of life is the material condition.**
+> **Non-Ownership is the political condition of the proposed Vital Commons.**  
+> **Sufficient and renewable capacity in the foundations of life is its material condition.**
 
 Technology, repair, reuse, circulation, reserves, ecological restoration, and mutual aid can increase that capacity. Population, consumption, climate disruption, ecosystems, disaster, and material scarcity can reduce it.
 

@@ -251,8 +251,8 @@ Nagi reduces monopoly, waste, excessive occupation, and non-basic mass consumpti
 
 When shortage remains, AI does not rank people by worth. Facts, criteria, responsibility, dissent, urgent review, and the burdens of the decision remain public and revisable.
 
-> **Non-Ownership is the political condition.**  
-> **Sufficient and renewable capacity in the foundations of life is the material condition.**
+> **Non-Ownership is the political condition of the proposed Vital Commons.**  
+> **Sufficient and renewable capacity in the foundations of life is its material condition.**
 
 ---
 

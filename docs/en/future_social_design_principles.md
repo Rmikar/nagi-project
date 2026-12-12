@@ -7,11 +7,11 @@ short_title: "Future Social Design Principles"
 description: "Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning."
 permalink: /en/future_social_design_principles.html
 status: canonical
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 source_language: ja
 source_url: /future_social_design_principles.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - future society
   - social design
@@ -38,7 +38,7 @@ Nagi does not own a finished blueprint for future society.
 
 It places **Non-Ownership, Resonance, and Breathing** at its foundation. But when those principles are extended into institutions, technology, AI, and public life, another layer of judgment is needed so that good ideals do not reverse into new domination.
 
-This document does not add a fourth fundamental principle. It crosses Nagi's [Core](nagi_core.html), [future social philosophy](future_social_philosophy.html), [Freedom, Dissent, and Exit](freedom_and_dissent.html), [Institutional Immunity](institutional_immunity.html), and [AI Charter](nagi_ai_charter.html), and serves as **a design compass between foundational commitments and concrete institutions**.
+This document adds no new principle to the fundamental commitments or the three supporting principles. It crosses Nagi's [Core](nagi_core.html), [future social philosophy](future_social_philosophy.html), [Freedom, Dissent, and Exit](freedom_and_dissent.html), [Institutional Immunity](institutional_immunity.html), and [AI Charter](nagi_ai_charter.html), and serves as **a design compass between foundational commitments and concrete institutions**.
 
 What follows is normative and propositional, not a prediction that fixes the future. It is meant to be reread, corrected, and, if necessary, released in light of new experience, criticism, research, technology, and forms of existence we cannot yet anticipate.
 

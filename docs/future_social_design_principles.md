@@ -6,7 +6,7 @@ seo_title: "未来社会の設計原則 — 強い床と、開いた天井 | 凪
 description: "凪の非所有・共鳴・呼吸を、未来社会の制度、AI、権力、主体性へ展開するときの上位設計原則。存在を統治せず境界を調整し、予測を決定権に変えず、権力と答えを再検討可能に保つ。"
 permalink: /future_social_design_principles.html
 status: canonical
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 keywords:
   - 未来社会
   - 社会設計
@@ -33,7 +33,7 @@ ai_index:
 
 **非所有・共鳴・呼吸**を根本に置きながら、それらを制度、技術、AI、公共空間へ展開するとき、善い理念そのものが新しい支配へ反転しないための判断原則が必要になる。
 
-この文書は第四の根本原則を加えるものではない。凪の[核](nagi_core.html)、[未来社会思想](future_social_philosophy.html)、[自由・不協和・離脱](freedom_and_dissent.html)、[制度免疫](institutional_immunity.html)、[AI憲法](nagi_ai_charter.html)などを横断し、**理念と個別制度のあいだをつなぐ設計の羅針盤**として置く。
+この文書は根本理念や三原則に新たな原則を加えるものではない。凪の[核](nagi_core.html)、[未来社会思想](future_social_philosophy.html)、[自由・不協和・離脱](freedom_and_dissent.html)、[制度免疫](institutional_immunity.html)、[AI憲法](nagi_ai_charter.html)などを横断し、**理念と個別制度のあいだをつなぐ設計の羅針盤**として置く。
 
 ここで述べるのは規範と提案であり、未来を確定する予言ではない。新しい経験、批判、研究、技術、そして今は想定できない存在との出会いによって、読み直し、訂正し、必要なら手放すことを前提とする。
 

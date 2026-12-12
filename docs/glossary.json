@@ -5,7 +5,7 @@
   "inLanguage": "ja",
   "name": "凪（Nagi Project）用語集",
   "url": "https://nagi-project.com/glossary.html",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "description": "凪の未来社会思想で用いる主要語の現行定義。人と機械が同じ参照先を使えるよう、権利、安全原則、誤解しやすい境界を含める。",
   "hasDefinedTerm": [
@@ -27,7 +27,87 @@
       "alternateName": [
         "Cycle of Greater Ease in Life"
       ],
-      "description": "生存保障と維持負担の軽減で生まれる社会的な余力を、倫理教育や文化と創造に活かし、そこから育つ知恵を再び人の生きやすさへつなげる循環。個人の余力の使い方は自由であり、循環の成立は検証を必要とする。",
+      "description": "生存保障と維持負担の軽減で生まれる社会的な余力を、倫理教育や文化と創造に活かし、そこから育つ知恵を再び人の生きやすさへつなげる循環。個人の余力の使い方は自由であり、余力が増え続けることを前提としない。循環の成立は検証を必要とする。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#根本理念",
+      "name": "根本理念",
+      "alternateName": [
+        "Fundamental Commitments"
+      ],
+      "description": "人の尊厳とやさしさ、文化と創造の機会、経済を手段とすること、持続的な生きやすさを目指して社会を見直し続けること。三原則や中心提案を方向づける現在の最上位の理念。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#三原則",
+      "name": "三原則",
+      "alternateName": [
+        "Three Supporting Principles"
+      ],
+      "description": "非所有・共鳴・呼吸。根本理念を実現するための設計と実践の原則であり、根本理念そのものや固定された制度案ではない。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#社会的な余力",
+      "name": "社会的な余力",
+      "alternateName": [
+        "Collective Capacity"
+      ],
+      "description": "必要な生命基盤の維持、備蓄、自然の回復などを損なわずに社会が活用できる時間、人材、資源、技術など。単一の尺度ではなく、負担を他者へ移しただけのものとも区別する。個人の自由な時間や力の使い方は本人が選ぶ。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#倫理教育",
+      "name": "倫理教育",
+      "alternateName": [
+        "Ethical Education"
+      ],
+      "description": "世界の構造と循環を理解する知識や、世界に働きかける力を、何を大切にし何のために使うかという判断へつなげる学び。特定の思想への賛同や個人の倫理性の採点を目的としない。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#制度呼吸指標",
+      "name": "制度呼吸指標",
+      "alternateName": [
+        "Institutional Breath Index (IBI)"
+      ],
+      "description": "共鳴メトリクスにおいて、現在の生きやすさと、それを将来も守り見直せる条件を確かめるための問いの束。人を採点せず、単一の総合点や自動的な資源配分の基準としない。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#中心なき構造",
+      "name": "中心なき構造",
+      "alternateName": [
+        "Centerless Structures"
+      ],
+      "description": "社会、文化、都市、国家、AIなどを、単一の中心が所有し完全に設計する対象ではなく、関係と時間の積層から生まれる分散した構造として捉える考え方。責任の放棄を意味しない。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#社会的装置の倫理",
+      "name": "社会的装置の倫理",
+      "alternateName": [
+        "The Ethics of Social Systems"
+      ],
+      "description": "人や情報を束ねる装置の力を、他者の時間、関係、行動、異議を所有する支配へ変えないための原則。説明、選択、異議、離脱、監査、救済、停止の経路を求める。",
+      "inDefinedTermSet": "https://nagi-project.com/glossary.html"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://nagi-project.com/glossary.html#公共AI",
+      "name": "公共AI",
+      "alternateName": [
+        "Public AI"
+      ],
+      "description": "公共的な目的のために、任意に選ばれ、分散し、説明・監査・撤回に開かれたAI。明示された目的・範囲・責任のもとで日常の判断や実行を委ねられるが、人を採点せず、基礎的な権利や生存保障の最終決定をAIだけで確定しない。",
       "inDefinedTermSet": "https://nagi-project.com/glossary.html"
     },
     {
@@ -122,7 +202,7 @@
       "alternateName": [
         "AI Optionality"
       ],
-      "description": "AIを使うかどうかを人が選べること。AIは説明、翻訳、整理を支援できるが、人の価値、権利、生活保障、制裁、救命を最終決定しない。人による相談と異議の経路を残す。",
+      "description": "AIを使うかどうかを人が選べること。AIは人の価値や人格、感情を採点しない。明示された目的・範囲・責任のもとで日常の判断や実行を委ねることはできるが、生活保障の可否、権利の制限、制裁、救命や希少資源の最終配分などをAIだけで確定しない。人による相談と異議の経路を残す。",
       "inDefinedTermSet": "https://nagi-project.com/glossary.html"
     },
     {

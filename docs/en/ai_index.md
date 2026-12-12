@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-08-30
+last_updated: 2026-12-13
 title: "The Nagi AI Chapter"
 description: "A reading guide to AI in Nagi: optional, distributed, explainable, and accountable support that does not score people or make final decisions about rights."
 permalink: /en/ai_index.html
 source_language: ja
 source_url: /ai_index.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-08-30
+translation_last_reviewed: 2026-12-13
 ---
 
 # 🤖 The Nagi AI Chapter
@@ -36,7 +36,7 @@ It is an optional and explainable collaborator that helps people and communities
 
 - AI use is voluntary.
 - AI does not score human worth or emotion.
-- AI does not make final decisions about basic life protections, rights, or sanctions.
+- AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
 - AI proposals include reasons, uncertainty, alternatives, and a route for challenge.
 - Memory is handled only with explicit and revocable consent.
 - Society does not become dependent on one AI or provider.
