@@ -3,7 +3,7 @@
 Creator: 紬実花（TsumugiMika）
 Reference language: Japanese
 License: CC BY-SA 4.0
-Updated: 2026-12-12
+Updated: 2026-12-13
 Canonical site: https://nagi-project.com/
 
 The Japanese README and public home are the reference edition. Translation status is part of each document's metadata.
@@ -442,7 +442,7 @@ Source: https://nagi-project.com/en/nagi_core.html
 Status: current
 Type: philosophical-core
 Role: Philosophical core
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
 
 
@@ -473,6 +473,12 @@ Non-Ownership, Resonance, and Breathing are the three principles through which N
 **Living with greater ease helps others live with greater ease.**
 
 Use the collective capacity made available by securing the foundations of life to support ethical education, culture, and creativity, and let the wisdom that emerges help people live with greater ease in turn. The aim is to sustain the conditions under which society can reconsider and nurture itself, not to oblige individuals to contribute. This is why [Vital Commons](vital_commons.html) and [Education for a Future in Nagi](education.html) are its central proposals.
+
+The cycle of greater ease in life does not assume that collective capacity will continually increase.
+
+When capacity grows, nurture possibilities. When it declines, protect dignity and freedom, share burdens, and preserve possibilities for the future.
+
+**Cultivate a society that can continue to live without having to keep growing.**
 
 **A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
 

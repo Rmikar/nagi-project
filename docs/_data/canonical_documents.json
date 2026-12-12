@@ -1,6 +1,6 @@
 {
   "name": "Nagi Project complete public document registry",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "baseUrl": "https://nagi-project.com/",
   "documents": [
     {
@@ -1740,7 +1740,7 @@
       "role": "Philosophical core",
       "summary": "Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1763,8 +1763,8 @@
       "translation_of": "nagi-core",
       "translation": "nagi-core",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -3334,7 +3334,7 @@
       "role": "最上位理念と哲学的出発点",
       "summary": "凪思想の根本理念と哲学的出発点。人の尊厳とやさしさ、文化と創造を最上位に置き、経済をその手段としたうえで、世界を生活・記憶・土地・文化・関係の積層から立ち上がる中心なき構造として捉える。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
