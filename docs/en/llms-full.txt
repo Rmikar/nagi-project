@@ -640,6 +640,8 @@ It is a place where learners can carry their own questions, encounter difference
 
 Nagi is a compass for continuing to build a society where people can live with greater ease. Education in service of that aim asks how we live, what sustains us, and what kind of society we will pass on to future generations.
 
+Ethics is not about inheriting fixed notions of good and evil, but about continually cultivating the wisdom that enables people with different values to live together.
+
 ## What learning centers on
 
 - **Ethics and philosophy.** Ask what matters and how to make judgments when freedom and safety, or fairness and individual circumstances, pull in different directions. Put reasons into words and reconsider judgments in light of the effects of an action and the experiences of those affected.
@@ -3153,6 +3155,11 @@ Summary: Nagi's philosophical core: dignity and kindness, cultural and creative 
 **These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**
 
 Protecting kindness does not mean obliging people to be kind. Cultivate a society where kindness does not become self-sacrifice and the dignity of those who do not choose it is equally protected.
+
+> **People do not live for the sake of good and evil.**  
+> **The concepts of good and evil exist to serve human life.**
+
+Nagi does not regard change or progress as inherently good. Whether to change, remain as we are, or pause is a choice guided by how people can live with greater ease.
 
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
 
