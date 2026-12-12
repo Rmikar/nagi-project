@@ -13,6 +13,8 @@ translation_last_reviewed: 2026-12-12
 keywords:
   - ethical education
   - resource priorities
+  - cycle of greater ease in life
+  - collective capacity
 ---
 
 # Education for a Future in Nagi

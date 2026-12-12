@@ -25,6 +25,9 @@ keywords:
   - 制度免疫
   - 制度設計
   - 既得権益
+  - 生きやすさの循環
+  - 社会的な余力
+  - 制度の自己修正
 ai_index:
   type: "future social philosophy"
   theme: "Vital Commons, non-ownership, ethical education, resource priorities, institutional immunity"

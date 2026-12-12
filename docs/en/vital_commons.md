@@ -21,6 +21,8 @@ keywords:
   - food security
   - health care
   - peace infrastructure
+  - cycle of greater ease in life
+  - collective capacity
 ---
 
 # Vital Commons

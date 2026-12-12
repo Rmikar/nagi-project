@@ -28,6 +28,15 @@ meta:
   robots: "index, follow"
   license: "CC BY-SA 4.0"
 permalink: /nagi_core.html
+keywords:
+  - 非所有
+  - 共鳴
+  - 呼吸
+  - 中心なき構造
+  - 価値と構造
+  - 生きやすさの循環
+  - 社会的な余力
+  - 制度の自己修正
 ---
 
 # 凪の核  

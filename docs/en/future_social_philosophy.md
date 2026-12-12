@@ -24,6 +24,9 @@ keywords:
   - Vital Commons
   - Institutional Immunity
   - AI ethics
+  - cycle of greater ease in life
+  - collective capacity
+  - institutional self-correction
 ---
 
 # Nagi in Five Minutes

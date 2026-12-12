@@ -383,7 +383,8 @@ function renderTranslations(documents) {
   return `${lines.join("\n")}\n`;
 }
 
-const readingOrder = ["index.md", "future_social_philosophy.md", "vital_commons.md", "education.md", "governance_and_safety.md", "institutional_immunity.md"];
+const readingOrder = ["index.md", "future_social_philosophy.md",
+  "nagi_core.md", "vital_commons.md", "education.md", "governance_and_safety.md", "institutional_immunity.md"];
 function readingRank(document) {
   const rank = readingOrder.indexOf(basePath(document.path));
   return rank < 0 ? readingOrder.length : rank;

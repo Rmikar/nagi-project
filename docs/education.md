@@ -9,6 +9,8 @@ permalink: /education.html
 keywords:
   - ethical education
   - resource priorities
+  - 生きやすさの循環
+  - 社会的な余力
 ---
 
 # 凪における未来の教育

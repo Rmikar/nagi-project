@@ -17,6 +17,8 @@ keywords:
   - 非所有
   - コモンズ
   - 公共AI
+  - 生きやすさの循環
+  - 社会的な余力
 ai_index:
   type: "vital commons and basic provisioning"
   theme: "basic life guarantees, non-ownership, human and local responsibility, optional public AI, energy, food systems, healthcare, post-capitalism, peace"

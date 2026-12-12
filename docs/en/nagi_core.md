@@ -10,6 +10,10 @@ source_language: ja
 source_url: /nagi_core.html
 translation_status: "working translation"
 translation_last_reviewed: 2026-12-12
+keywords:
+  - cycle of greater ease in life
+  - collective capacity
+  - institutional self-correction
 ---
 
 # Nagi Core

@@ -21,6 +21,9 @@ keywords:
   - post-capitalism
   - Vital Commons
   - Resonant Democracy
+  - cycle of greater ease in life
+  - collective capacity
+  - institutional self-correction
 ---
 
 # A philosophy for when capitalism, religion, and the systems we live by no longer seem enough.
