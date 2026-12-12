@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: supplement
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Cultural Stewardship"
 description: "The responsibility to care for ideas, works, and records without freezing or owning them, so that future readers can read, challenge, and reinterpret them."
 permalink: /en/cultural_stewardship.html
 source_language: ja
 source_url: /cultural_stewardship.html
+translation_last_reviewed: 2026-12-12
 translation_status: "working translation"
 ---
 
@@ -31,4 +32,5 @@ Sharing culture does not mean making someone's life or relationships into materi
 → [Cultural Co-Growth](culture.html)  
 → [Inheritance of Intellectual Property and Assets](property_and_ip.html)  
 → [Credit and Accountability](credit_and_accountability.html)  
+→ [How to Cultivate Public Thought](public_thought_method.html)  
 → [Japanese reference edition](../cultural_stewardship.html)

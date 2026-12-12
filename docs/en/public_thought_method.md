@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: supplement
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "How to Cultivate Public Thought"
 description: "Nagi's method for developing a public philosophy that remains open to criticism and correction by distinguishing fact, interpretation, norm, proposal, metaphor, and unresolved question."
 permalink: /en/public_thought_method.html
 source_language: ja
 source_url: /public_thought_method.html
+translation_last_reviewed: 2026-12-12
 translation_status: "working translation"
 ---
 
@@ -40,6 +41,8 @@ When AI is used for drafting, summarizing, translation, or research support, do 
 Publicness is not the quantity of exposure. It is an increase in criticizability, corrigibility, and accountability.
 
 Private experience, health, family, intimate relationships, and information about people who have not chosen publication must not become evidence or content for a philosophy.
+
+Keep Nagi as public thought separate from external records of personality and non-public context. Earlier boundary and handover records preserve the history of its development; they are not evidence for its current philosophical claims.
 
 > Nagi is not a completed answer.  
 > It grows by finding weaknesses, correcting them, and learning through experiments in writing, institutions, technology, and organization.

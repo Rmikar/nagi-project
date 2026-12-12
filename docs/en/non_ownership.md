@@ -45,7 +45,7 @@ Personal belongings and the personal dimension of creative work may be privately
 
 Water, energy, staple food, health care, communication, sanitation, and other foundations that determine survival are not property of individuals, companies, states, localities, or AI.
 
-Non-Ownership does not remove responsibility. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
+Non-Ownership does not remove responsibility or necessary management authority. Such authority is delegated for a limited purpose and scope, and remains subject to explanation, audit, replacement, and revocation. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
 
 AI may operate the foundations of life within its delegated scope, but does not own them or independently decide access rights.
 

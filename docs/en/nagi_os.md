@@ -10,7 +10,7 @@ last_updated: 2026-12-12
 source_language: ja
 source_url: /nagi_os.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-08-12
+translation_last_reviewed: 2026-12-12
 keywords:
   - Nagi OS
   - plural society

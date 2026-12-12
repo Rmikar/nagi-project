@@ -11,7 +11,7 @@ last_updated: 2026-12-12
 source_language: ja
 source_url: /future_social_design_principles.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-09-24
+translation_last_reviewed: 2026-12-12
 keywords:
   - future society
   - social design

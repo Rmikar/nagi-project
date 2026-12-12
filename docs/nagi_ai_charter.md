@@ -2,7 +2,7 @@
 layout: default
 title: "凪AI憲法 — The Nagi AI Charter"
 status: canonical
-last_updated: 2026-10-30
+last_updated: 2026-12-12
 author: "紬実花（TsumugiMika）"
 project: "Nagi Project"
 lang: ja
@@ -103,7 +103,7 @@ AIは、人の価値、人格、感情、協力性、思想、社会的な適合
 ## 第4条　AIは最終決定者にならない
 
 AIは、助言、翻訳、説明、論点整理、反対仮説の提示を行える。  
-しかし、次の判断を確定しない。
+日常の判断と実行は、明示された目的・範囲・責任のもとで委ねられる。しかし、次の判断をAIだけで最終確定しない。
 
 - 基礎的な生活保障の可否  
 - 権利の制限  

@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "The Philosophical Background of Nagi"
 description: "A concise introduction to Nagi's world view: no state, market, company, or AI is the center; society arises from layered lives, memory, land, culture, relationships, and nature."
 permalink: /en/philosophy.html
 source_language: ja
 source_url: /philosophy.html
+translation_last_reviewed: 2026-12-12
 translation_status: "working translation"
 ---
 
@@ -22,4 +23,5 @@ Non-Ownership loosens monopoly. Resonance allows people to relate without erasin
 Nagi is not a completed answer. It is a compass for resisting the urge to fix the future too quickly.
 
 → [Nagi Core](nagi_core.html)  
+→ [The State as Revisable Public Functions](state_and_public_spheres.html)  
 → [Japanese reference edition](../philosophy.html)

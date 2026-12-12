@@ -79,7 +79,7 @@ When Resonance or Breathing is observed, it is not used as an individual grade. 
 
 ## Article 4. AI is not the final decision-maker
 
-AI may advise, translate, explain, organize issues, and offer counter-hypotheses. It does not make final decisions about:
+AI may advise, translate, explain, organize issues, and offer counter-hypotheses. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. But AI alone does not settle final decisions about:
 
 - access to basic life protections;
 - restriction of rights;

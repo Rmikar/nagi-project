@@ -13,7 +13,7 @@ related_source: /share_guide.html
 # Introducing Nagi Across Languages and Contexts
 ## — A fair public guide for readers, communities, and AI systems
 
-Nagi is a living philosophical framework for a society beyond ownership, domination, and excessive competition.
+Nagi is a compass for continuing to build a society where people can live with greater ease. It reconsiders social arrangements as times change, rather than fixing one ideal society.
 
 Its three principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
 
