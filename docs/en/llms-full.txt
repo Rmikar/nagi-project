@@ -628,7 +628,7 @@ Source: https://nagi-project.com/en/education.html
 Status: current
 Type: ethical-education-proposal
 Role: Central proposal: ethical education
-Updated: 2026-11-16
+Updated: 2026-12-12
 Summary: Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments.
 
 
@@ -660,6 +660,8 @@ The people running the school make time and provide a way to raise questions. Th
 People nurture and pass on culture. They also develop the ethics of living together through everyday life, reconsider those ethics as circumstances change, and pass on what they learn. Education is one way society sustains this work in everyday life.
 
 ## Protecting freedom in learning
+
+Ethical education does not seek to cultivate agreement with a particular philosophy. Protect the freedom to criticize Nagi itself and choose different values. Do not use agreement or disagreement with a philosophy to judge a person's ethical character or academic achievement.
 
 - Possibility is not decided by grades, volume of speech, or speed alone.
 - Resting, changing direction, and returning to learning are respected.
@@ -2023,7 +2025,9 @@ AI can help with translation, summarization, accessibility, and organizing issue
 
 ## Observation and repair
 
-Do not decide success in advance. Observe what effects arose for whom and what remains unseen.
+Before an experiment begins, specify what results would count against the proposal. Where feasible, compare it with approaches outside Nagi and adopt a better method if one is found.
+
+Do not presume success. Observe what effects arose for whom and what remains unseen. Where evidence is insufficient, make clear what cannot yet be concluded.
 
 When harm or error occurs, do not end with concealment or condemnation alone. Separate fact from inference, acknowledge impact, make necessary corrections and explanations, and review the systems that made recurrence possible.
 
@@ -2242,6 +2246,8 @@ Begin by applying the existing law that human societies have developed over long
 The arrival of AI should not make the redesign of social norms from scratch the starting point. When concrete problems arise that existing law cannot adequately address, adjust through adjudication, legal interpretation, accumulated precedent, and targeted legislative change where necessary.
 
 > **Do not try to rule unknown capabilities in advance. Govern conduct as it enters the shared world through the legal order that already exists.**
+
+Excluding a form of existence solely because of its level of capability is different from assessing safety in advance in proportion to the risks of a particular deployment. Operations that could cause serious, difficult-to-reverse harm require prior assessment and necessary safeguards in accordance with [Institutional Immunity](institutional_immunity.html).
 
 ---
 
@@ -2994,6 +3000,8 @@ When tasks currently performed by people are delegated to AI, compare actual hum
 
 AI can replicate judgments rapidly and widely, changing the scale of harm from the same error. Not requiring ethical perfection is no reason to weaken safety. Strengthen evaluation, limits on authority, records, independent audit, challenge, suspension, and remedy in proportion to impact.
 
+Power arises not only from final decisions, but also from identifying problems, selecting information, and presenting options. Preserve access to different sources, proposals, and counter-hypotheses, and ways to challenge how AI organizes and presents them.
+
 AI may discover problems, make proposals, and help individuals collaborate. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. Capability alone does not justify authority. Delegated powers remain reviewable and revocable; AI alone does not settle final decisions concerning basic rights or human dignity.
 
 > **Rather than waiting for perfect intelligence, cultivate intelligence and institutions that can be corrected.**
@@ -3143,6 +3151,8 @@ Summary: Nagi's philosophical core: dignity and kindness, cultural and creative 
 > **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**
 
 **These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**
+
+Protecting kindness does not mean obliging people to be kind. Cultivate a society where kindness does not become self-sacrifice and the dignity of those who do not choose it is equally protected.
 
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
 
@@ -3768,6 +3778,12 @@ For that reason, it does not conflate facts, interpretations, norms, proposals, 
 When AI is used for drafting, summarizing, translation, or research support, do not hide sources, limits, or unverified points. Treat AI-generated material as material for review, not as verified evidence in itself.
 
 Publicness is not the quantity of exposure. It is an increase in criticizability, corrigibility, and accountability.
+
+## No ownership of philosophical correctness
+
+Originating a philosophy or holding editorial authority over its documents does not confer a monopoly on philosophical correctness. Welcome criticism from outside Nagi, different interpretations, and independent branches. Using the Japanese edition as the reference text does not justify subordinating philosophical developments arising in other languages and cultures.
+
+## Boundaries of publication
 
 Private experience, health, family, intimate relationships, and information about people who have not chosen publication must not become evidence or content for a philosophy.
 

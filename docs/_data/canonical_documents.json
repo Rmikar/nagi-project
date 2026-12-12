@@ -576,7 +576,7 @@
       "role": "中心提案：倫理教育",
       "summary": "凪の第二の中心提案。世界の循環を支える倫理の育成へ教育資源を重点配分し、相互依存、支配の害、判断の見直しを学ぶ。",
       "language": "ja",
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1022,7 +1022,7 @@
       "role": "Central proposal: ethical education",
       "summary": "Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments.",
       "language": "en",
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1043,8 +1043,8 @@
       "translation_of": "education",
       "translation": "education",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-11-16",
-      "source_last_updated": "2026-11-16",
+      "translation_last_reviewed": "2026-12-12",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -1141,7 +1141,7 @@
       "translation": "experiment",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-07-13",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -1255,7 +1255,7 @@
       "translation": "future-social-design-principles",
       "translation_status": "maintained translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-10-30",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -2021,7 +2021,7 @@
       "translation": "public-thought-method",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-08-12",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -2565,7 +2565,7 @@
       "role": "統治・権利・安全設計",
       "summary": "凪を生活の近くで小さく試し、自由・同意・離脱・修復を守りながら学ぶための実験章。",
       "language": "ja",
-      "last_updated": "2026-07-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2722,7 +2722,7 @@
       "role": "主題別文書",
       "summary": "凪の非所有・共鳴・呼吸を、未来社会の制度、AI、権力、主体性へ展開するときの上位設計原則。存在を統治せず境界を調整し、予測を決定権に変えず、権力と答えを再検討可能に保つ。",
       "language": "ja",
-      "last_updated": "2026-10-30",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -3726,7 +3726,7 @@
       "role": "実践と継承",
       "summary": "凪を、批判可能で訂正可能な公開思想として育てるために、事実・解釈・規範・提案・比喩・未解決の問いを区別する方法。",
       "language": "ja",
-      "last_updated": "2026-08-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
