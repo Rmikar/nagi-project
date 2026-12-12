@@ -5615,6 +5615,21 @@
     },
     {
       "source": "document:en-resonance-metrics",
+      "target": "document:en-vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-resonance-metrics",
+      "target": "document:en-education",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-resonance-metrics",
+      "target": "document:en-institutional-immunity",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-resonance-metrics",
       "target": "document:en-breath-assembly",
       "relation": "relatedTo"
     },
@@ -7573,6 +7588,16 @@
     {
       "source": "document:resonance-metrics",
       "target": "document:memory-consent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:resonance-metrics",
+      "target": "document:vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:resonance-metrics",
+      "target": "document:education",
       "relation": "relatedTo"
     },
     {

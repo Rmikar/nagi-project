@@ -2169,13 +2169,16 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's Resonance Metrics redefine measurement as a voluntary, contestable public diagnosis of whether institutions allow people to breathe, never as a score of personal worth or contribution.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-governance-and-safety",
         "en-memory-and-consent",
+        "en-vital-commons",
+        "en-education",
+        "en-institutional-immunity",
         "en-breath-assembly",
         "en-freedom-and-dissent",
         "resonance-metrics"
@@ -2185,8 +2188,8 @@
       "translation_of": "resonance-metrics",
       "translation": "resonance-metrics",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
-      "source_last_updated": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -3918,7 +3921,7 @@
       "role": "統治・権利・安全設計",
       "summary": "凪における共鳴メトリクスを、人の価値や貢献を採点する仕組みではなく、制度が人を息苦しくしていないかを確かめるための公共的な診断として再定義する。",
       "language": "ja",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -3934,6 +3937,8 @@
         "ai-charter",
         "institutional-immunity",
         "memory-consent",
+        "vital-commons",
+        "education",
         "freedom-dissent-exit"
       ],
       "central_proposal": null,
