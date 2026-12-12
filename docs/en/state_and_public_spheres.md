@@ -10,7 +10,7 @@ last_updated: 2026-12-12
 source_language: ja
 source_url: /state_and_public_spheres.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-08-12
+translation_last_reviewed: 2026-12-12
 keywords:
   - state
   - public spheres
@@ -27,13 +27,15 @@ Nagi does not begin by deciding that the state must remain or disappear.
 
 The state currently bundles survival, rights, administration, culture, security, law, redistribution, identity, and broad coordination inside one territorial structure. Nagi unbundles those functions and asks, for each one: At what scale should it operate? Who is affected? Who decides? What can be challenged? What must remain universal? How can authority change or end?
 
-The answer may still include states. It need not treat the state as the permanent owner of every public function.
+The answer may still include states. It need not treat the state as the permanent owner of every public function. This chapter is a provisional inquiry into the public arrangements needed for human dignity and everyday life, not a completed model of the state.
 
 ## 1. Separate survival from membership in a state
 
-Food, water, energy, shelter, health care, communication, and emergency protection do not become rewards for citizenship, nationality, loyalty, military service, tax status, political agreement, or use of a state-approved AI.
+Food, water, energy, shelter, health care, basic education, communication, culture, and emergency protection do not become rewards for citizenship, nationality, loyalty, capacity to work, contribution, military service, tax status, political agreement, or use of a state-approved AI.
 
 Vital Commons are supported locally and across regions. A person who crosses a border, loses documents, refuses an order, or belongs to no recognized state does not therefore lose the floor of life.
+
+The right to life belongs directly to each person, rather than being a benefit granted by a state. A state may administer these guarantees, but membership in it is not the basis of the right.
 
 This does not erase residence, legal responsibility, or practical limits. It removes the power to turn those categories into a license to stop basic survival.
 
@@ -50,7 +52,7 @@ Nagi does not force each problem into the territorial size of one state.
 - Rights that protect a person from local domination need wider guarantees and appeal.
 - Global risks need broad coordination without creating one unaccountable global center.
 
-Public spheres overlap. Their boundaries remain visible, revisable, and connected by appeal and mutual aid.
+Public spheres overlap rather than forming a fixed hierarchy. Their boundaries remain visible, revisable, and connected by appeal and mutual aid. Do not centralize what can be handled locally or leave localities isolated with responsibilities they cannot sustain.
 
 ## 3. A country may remain as a cultural reference, not a box that owns people
 
@@ -58,7 +60,7 @@ Names, languages, histories, landscapes, food, arts, rituals, and shared memorie
 
 A country can remain an icon through which people refer to culture and history. That icon does not own every person associated with it, define one authentic identity, or make departure a betrayal.
 
-People can inherit, reinterpret, combine, decline, or leave cultural affiliations. Cultural continuity does not assign a life to a role.
+People can inherit, reinterpret, combine, decline, or leave cultural affiliations. Cultural continuity does not assign a life to a role. Cultural belonging must not determine access to survival or basic rights, demand loyalty or obedience, or prevent anyone from belonging to multiple cultures.
 
 ## 4. No state represents a culture completely
 
@@ -66,13 +68,23 @@ Culture crosses borders, predates states, changes through encounter, and include
 
 States may support archives, education, language access, sites, and creators. They do not become the sole author, spokesperson, or owner of culture. Minority, diasporic, Indigenous, local, mixed, and newly created cultures retain their own voices and routes of stewardship.
 
+Cultural symbols and long inheritance may have value, but that value must not become status, privilege, or a monopoly on political legitimacy.
+
 Opening culture is not permission to extract it. Creator personhood, community context, consent, and the freedom not to share remain protected.
 
 ## 5. State functions must be revisable, reducible, and terminable
 
 A public function can acquire value without earning permanent authority.
 
-Terms of office, emergency powers, agencies, databases, borders of jurisdiction, contracts, and exclusive mandates require purposes, limits, review dates, appeal routes, and end conditions.
+For each public power that remains, explain:
+
+- What it protects and why its scope is necessary.
+- Whether another public sphere could perform the function.
+- Who bears the costs and who benefits.
+- How people can challenge its exercise.
+- When it is reviewed and under what conditions it is reduced, transferred, or ended.
+
+Powers justified by crisis or security particularly require time limits, independent review, and clear conditions for termination.
 
 Success does not entitle an institution to write the next rules in its own favor. Long service does not convert a public role into inherited property.
 
@@ -91,6 +103,10 @@ Nagi does not assume that violence disappears when the state is weakened, or tha
 Questions remain about protection from organized violence, accountable coercive power, investigation, fair trial, cross-border crime, defense, taxation, redistribution, migration, and the protection of minorities against local majorities.
 
 Any use of force requires strict purpose and scope, independent review, recorded reasons, urgent appeal, protection from discrimination, and an end condition. AI does not autonomously authorize lethal force, detention, punishment, deportation, denial of basic life, or loss of rights.
+
+Further unresolved questions include who maintains and funds infrastructure across regions, where final legal remedies are available, how refugees and stateless people retain residence and mobility rights, who represents public spheres in international negotiations and treaties, and how conflicts between public spheres are resolved.
+
+Simply shrinking the state may leave a vacuum captured by capital, armed groups, religious authorities, local elites, or platforms. Decentralizing power therefore requires relocating responsibility and remedy across multiple accountable centers.
 
 These are central areas for further legal, historical, institutional, and international research—not details that can be postponed behind a metaphor.
 
