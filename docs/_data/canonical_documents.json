@@ -208,7 +208,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "生存を所得や雇用への服従から切り離す基礎呼吸と生命基盤、文化と創造の自由な層、物・知・ケアの循環を示す凪の経済構想。",
       "language": "ja",
-      "last_updated": "2026-10-23",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -761,7 +761,7 @@
       "translation": "breath-economy",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-10-23",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -2341,6 +2341,7 @@
       "topics": [],
       "related": [
         "en-governance-and-safety",
+        "en-resonance-metrics",
         "en-freedom-and-dissent",
         "en-ethics-of-social-infrastructure",
         "transition-crisis"
@@ -2351,7 +2352,7 @@
       "translation": "transition-crisis",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-11-07",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -4331,7 +4332,7 @@
       "role": "統治・権利・安全設計",
       "summary": "資本主義・既存制度の外に理想を投げ出さず、現在の生活保障を守りながら凪へ移るための段階設計と、災害・暴力・希少資源・差別が起きる場面の原則を記す。",
       "language": "ja",
-      "last_updated": "2026-11-07",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -4347,6 +4348,7 @@
         "experiment",
         "institutional-immunity",
         "vital-commons",
+        "resonance-metrics",
         "freedom-dissent-exit",
         "breath-economy",
         "quiet-praxis-current"

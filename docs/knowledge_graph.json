@@ -5805,6 +5805,11 @@
     },
     {
       "source": "document:en-transition-and-crisis",
+      "target": "document:en-resonance-metrics",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-transition-and-crisis",
       "target": "document:en-freedom-and-dissent",
       "relation": "relatedTo"
     },
@@ -8023,6 +8028,11 @@
     {
       "source": "document:transition-crisis",
       "target": "document:vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:transition-crisis",
+      "target": "document:resonance-metrics",
       "relation": "relatedTo"
     },
     {
