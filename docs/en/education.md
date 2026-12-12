@@ -25,6 +25,8 @@ Nagi is a compass for continuing to build a society where people can live with g
 
 Ethics is not about inheriting fixed notions of good and evil, but about continually cultivating the wisdom that enables people with different values to live together.
 
+Give priority to ethical education when allocating the collective capacity that [Vital Commons](vital_commons.html) seek to free up by securing survival and reducing maintenance burdens. By cultivating the ability to understand the world’s cycles and reconsider how society works, this capacity can help people live with greater ease in turn. This does not compel individuals to learn or contribute to society.
+
 ## What learning centers on
 
 - **Ethics and philosophy.** Ask what matters and how to make judgments when freedom and safety, or fairness and individual circumstances, pull in different directions. Put reasons into words and reconsider judgments in light of the effects of an action and the experiences of those affected.

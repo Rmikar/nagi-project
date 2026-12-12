@@ -36,6 +36,10 @@ Nagi does not regard change or progress as inherently good. Whether to change, r
 
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
 
+**Living with greater ease helps others live with greater ease.**
+
+Use the collective capacity made available by securing the foundations of life to support ethical education, culture, and creativity, and let the wisdom that emerges help people live with greater ease in turn. The aim is to sustain the conditions under which society can reconsider and nurture itself, not to oblige individuals to contribute. This is why [Vital Commons](vital_commons.html) and [Education for a Future in Nagi](education.html) are its central proposals.
+
 **A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
 
 Nagi's three principles and its philosophical framework may themselves be reconsidered through criticism and new knowledge. Future people may choose a path other than Nagi without needing the consent of its founders or stewards. If Nagi contributes even a little to a choice that moves beyond it, that too is a success for Nagi.

@@ -60,6 +60,16 @@ Nagi is not a finished system that simply rejects capitalism. It is one social p
 
 ---
 
+## Living with greater ease helps others live with greater ease
+
+Nagi seeks to free up time, human resources, funding, and technology across society by securing the foundations of life and reducing the burdens of maintaining them.
+
+Give priority to using this collective capacity to cultivate the ethics that sustain the world’s cycles, as well as culture and creativity. Individuals remain free to choose how they use their own time and energy.
+
+The wisdom and creativity that emerge can inform the reconsideration of society and help people live with greater ease in turn. Nagi seeks a society that sustains this cycle.
+
+---
+
 ## Nagi’s two central proposals
 
 1. [**Free survival from ownership**](#free-survival-from-ownership)

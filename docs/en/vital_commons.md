@@ -203,6 +203,8 @@ Nagi distinguishes two conditions:
 
 Technology, repair, reuse, circulation, reserves, ecological restoration, and mutual aid can increase that capacity. Population, consumption, climate disruption, ecosystems, disaster, and material scarcity can reduce it.
 
+Use the collective capacity made available by securing survival and reducing maintenance burdens to support [ethical education](education.html), culture, and creativity, without undermining essential maintenance, reserves, or ecological restoration. Distinguish genuine gains in capacity from shifts of burden onto maintainers, other regions, or future generations. Individuals choose how to use their own time and energy.
+
 When shortages remain after monopoly, waste, excessive occupation, and non-basic mass consumption have been addressed, Nagi does not hide the shortage or let AI rank people by worth. The facts, criteria, responsibility, dissent, emergency appeal, and burden of the decision remain public and reviewable.
 
 This chapter offers a direction and safeguards, not a completed global engineering, legal, fiscal, or geopolitical system.
