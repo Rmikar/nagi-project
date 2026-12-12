@@ -18,6 +18,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      # Source commits precede the automatic refresh commit. Validate the regenerated
+      # artifacts in this checkout rather than requiring them to already be committed.
+      - name: Generate discovery artifacts
+        run: npm run build:discovery
       - name: Validate source and generated discovery files
         run: npm test
       - name: Configure GitHub Pages build
