@@ -505,6 +505,16 @@
       "centralProposal": null
     },
     {
+      "id": "document:en-links",
+      "kind": "document",
+      "label": "External Resource Ledger",
+      "url": "https://nagi-project.com/en/links.html",
+      "status": "supplement",
+      "language": "en",
+      "documentType": "thematic-document",
+      "centralProposal": null
+    },
+    {
       "id": "document:en-memory-and-consent",
       "kind": "document",
       "label": "Memory, Consent, and the Right to Forget",
@@ -592,6 +602,16 @@
       "status": "supplement",
       "language": "en",
       "documentType": "culture-and-continuity",
+      "centralProposal": null
+    },
+    {
+      "id": "document:en-population-and-power",
+      "kind": "document",
+      "label": "Separating Population from Power — Can Survival Guarantees Change the History of Numbers as Power?",
+      "url": "https://nagi-project.com/en/population_and_power.html",
+      "status": "supplement",
+      "language": "en",
+      "documentType": "thematic-document",
       "centralProposal": null
     },
     {
@@ -1090,6 +1110,11 @@
       "label": "alternatives to capitalism"
     },
     {
+      "id": "concept:care",
+      "kind": "concept",
+      "label": "care"
+    },
+    {
       "id": "concept:coexistence of social philosophies",
       "kind": "concept",
       "label": "coexistence of social philosophies"
@@ -1108,6 +1133,11 @@
       "id": "concept:cycle of greater ease in life",
       "kind": "concept",
       "label": "cycle of greater ease in life"
+    },
+    {
+      "id": "concept:demographic decline",
+      "kind": "concept",
+      "label": "demographic decline"
     },
     {
       "id": "concept:dignity",
@@ -1195,6 +1225,11 @@
       "label": "polycentric oversight"
     },
     {
+      "id": "concept:population and power",
+      "kind": "concept",
+      "label": "population and power"
+    },
+    {
       "id": "concept:post-capitalism",
       "kind": "concept",
       "label": "post-capitalism"
@@ -1230,6 +1265,11 @@
       "label": "renewed authorization"
     },
     {
+      "id": "concept:reproductive autonomy",
+      "kind": "concept",
+      "label": "reproductive autonomy"
+    },
+    {
       "id": "concept:resonant democracy",
       "kind": "concept",
       "label": "resonant democracy"
@@ -1238,6 +1278,11 @@
       "id": "concept:resource priorities",
       "kind": "concept",
       "label": "resource priorities"
+    },
+    {
+      "id": "concept:resources",
+      "kind": "concept",
+      "label": "resources"
     },
     {
       "id": "concept:right of exit",
@@ -1283,6 +1328,11 @@
       "id": "concept:subsidiarity",
       "kind": "concept",
       "label": "subsidiarity"
+    },
+    {
+      "id": "concept:survival guarantees",
+      "kind": "concept",
+      "label": "survival guarantees"
     },
     {
       "id": "concept:universal basic services",
@@ -5160,6 +5210,26 @@
       "relation": "isPartOf"
     },
     {
+      "source": "document:en-links",
+      "target": "document:en-home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-links",
+      "target": "document:research-links",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-links",
+      "target": "document:en-home",
+      "relation": "isPartOf"
+    },
+    {
+      "source": "document:en-links",
+      "target": "document:research-links",
+      "relation": "translationPair"
+    },
+    {
       "source": "document:en-memory-and-consent",
       "target": "document:en-governance-and-safety",
       "relation": "relatedTo"
@@ -5587,6 +5657,76 @@
     {
       "source": "document:en-play-and-structure",
       "target": "document:play-and-structure",
+      "relation": "translationPair"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:population and power",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:demographic decline",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:survival guarantees",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:resources",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:care",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:reproductive autonomy",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "concept:Vital Commons",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:en-vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:en-state-and-public-spheres",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:en-ecological-structure",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:en-transition-and-crisis",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:population-power",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:en-vital-commons",
+      "relation": "isPartOf"
+    },
+    {
+      "source": "document:en-population-and-power",
+      "target": "document:population-power",
       "relation": "translationPair"
     },
     {
@@ -6805,6 +6945,11 @@
       "relation": "isPartOf"
     },
     {
+      "source": "document:research-links",
+      "target": "document:en-links",
+      "relation": "translationPair"
+    },
+    {
       "source": "document:memory-consent",
       "target": "concept:記憶",
       "relation": "about"
@@ -7432,6 +7577,11 @@
       "source": "document:population-power",
       "target": "document:vital-commons",
       "relation": "isPartOf"
+    },
+    {
+      "source": "document:population-power",
+      "target": "document:en-population-and-power",
+      "relation": "translationPair"
     },
     {
       "source": "document:property-ip",

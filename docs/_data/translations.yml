@@ -82,6 +82,8 @@ pages:
     ja: "/institutional_design.html"
   "/en/institutional_immunity.html":
     ja: "/institutional_immunity.html"
+  "/en/links.html":
+    ja: "/links.html"
   "/en/memory_and_consent.html":
     ja: "/memory_and_consent.html"
   "/en/musubi.html":
@@ -102,6 +104,8 @@ pages:
     ja: "/philosophy.html"
   "/en/play_and_structure.html":
     ja: "/play_and_structure.html"
+  "/en/population_and_power.html":
+    ja: "/population_and_power.html"
   "/en/property_and_ip.html":
     ja: "/property_and_ip.html"
   "/en/public_thought_method.html":
@@ -148,6 +152,8 @@ pages:
     en: "/en/institutional_design.html"
   "/institutional_immunity.html":
     en: "/en/institutional_immunity.html"
+  "/links.html":
+    en: "/en/links.html"
   "/memory_and_consent.html":
     en: "/en/memory_and_consent.html"
   "/musubi.html":
@@ -168,6 +174,8 @@ pages:
     en: "/en/philosophy.html"
   "/play_and_structure.html":
     en: "/en/play_and_structure.html"
+  "/population_and_power.html":
+    en: "/en/population_and_power.html"
   "/property_and_ip.html":
     en: "/en/property_and_ip.html"
   "/public_thought_method.html":

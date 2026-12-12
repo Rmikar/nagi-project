@@ -83,6 +83,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/en/glossary.md — en/current: Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary.
 - docs/en/institutional_design.md — en/current: Nagi's institutional approach: begin close to everyday life, give decisions reasons and review, preserve alternatives and consultation, and connect places only where solidarity is needed.
 - docs/en/introducing_nagi.md — en/current: A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions.
+- docs/en/links.md — en/supplement: Public and primary sources for comparing and testing Nagi against research on commons, basic services, deliberation, AI ethics, data protection, and climate justice.
 - docs/en/memory_and_consent.md — en/current: Nagi's principles for preserving, using, inheriting, deleting, and consenting to memory while protecting dignity and the freedom to begin again.
 - docs/en/musubi.md — en/supplement: A closing reflection on Nagi as a quiet compass: centerless structures, non-ownership, the layered world of people and places, and a future shared with AI.
 - docs/en/nagi_ai_charter.md — en/current: The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter.
@@ -92,6 +93,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/en/observe_loosen_connect.md — en/supplement: Nagi's minimal practice method: do not rush to conclusion; observe conditions and effects, loosen fixed assumptions, and prepare conditions for the next relation or collaboration.
 - docs/en/philosophy.md — en/current: A concise introduction to Nagi's world view: no state, market, company, or AI is the center; society arises from layered lives, memory, land, culture, relationships, and nature.
 - docs/en/play_and_structure.md — en/supplement: Nagi's account of creativity: play opens exploratory room, while structure carries possibility into forms that can be shared, criticized, maintained, and repaired.
+- docs/en/population_and_power.md — en/supplement: A research hypothesis about separating survival from submission to capital and the state, and the implications for population, resources, care, finance, infrastructure, and security.
 - docs/en/property_and_ip.md — en/current: Nagi's principles for protecting creative work and everyday security while passing cultural and material resources to future generations without extraction.
 - docs/en/public_thought_method.md — en/supplement: Nagi's method for developing a public philosophy that remains open to criticism and correction by distinguishing fact, interpretation, norm, proposal, metaphor, and unresolved question.
 - docs/en/quiet_praxis_current.md — en/current: A practical method for bringing Nagi into everyday life, organizations, creative work, and technical design: observe, loosen, and connect without stopping another person's breath.

@@ -291,6 +291,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/introducing_nagi.html" />
   </url>
   <url>
+    <loc>https://nagi-project.com/en/links.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/links.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nagi-project.com/links.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagi-project.com/links.html" />
+  </url>
+  <url>
     <loc>https://nagi-project.com/en/memory_and_consent.html</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/memory_and_consent.html" />
@@ -359,6 +366,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/play_and_structure.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://nagi-project.com/play_and_structure.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nagi-project.com/play_and_structure.html" />
+  </url>
+  <url>
+    <loc>https://nagi-project.com/en/population_and_power.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/population_and_power.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nagi-project.com/population_and_power.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagi-project.com/population_and_power.html" />
   </url>
   <url>
     <loc>https://nagi-project.com/en/property_and_ip.html</loc>
@@ -537,6 +551,8 @@
     <loc>https://nagi-project.com/links.html</loc>
     <lastmod>2026-07-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://nagi-project.com/links.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/links.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagi-project.com/links.html" />
   </url>
   <url>
     <loc>https://nagi-project.com/memory_and_consent.html</loc>
@@ -612,6 +628,8 @@
     <loc>https://nagi-project.com/population_and_power.html</loc>
     <lastmod>2026-08-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://nagi-project.com/population_and_power.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nagi-project.com/en/population_and_power.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagi-project.com/population_and_power.html" />
   </url>
   <url>
     <loc>https://nagi-project.com/property_and_ip.html</loc>

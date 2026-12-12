@@ -40,6 +40,7 @@ https://nagi-project.com/en/
 https://nagi-project.com/en/institutional_design.html
 https://nagi-project.com/en/institutional_immunity.html
 https://nagi-project.com/en/introducing_nagi.html
+https://nagi-project.com/en/links.html
 https://nagi-project.com/en/memory_and_consent.html
 https://nagi-project.com/en/musubi.html
 https://nagi-project.com/en/nagi_ai_charter.html
@@ -50,6 +51,7 @@ https://nagi-project.com/en/non_ownership.html
 https://nagi-project.com/en/observe_loosen_connect.html
 https://nagi-project.com/en/philosophy.html
 https://nagi-project.com/en/play_and_structure.html
+https://nagi-project.com/en/population_and_power.html
 https://nagi-project.com/en/property_and_ip.html
 https://nagi-project.com/en/public_thought_method.html
 https://nagi-project.com/en/quiet_praxis_current.html
