@@ -315,6 +315,14 @@ Nagi is a compass for moving beyond capitalism after passing through it.
 
 The English edition is maintained as a bridge. The Japanese README and public home remain the reference edition for philosophical nuance. Machine-readable resources support discovery and interpretation; they do not guarantee model training, citation, indexing, or agreement.
 
+## Contact and Dialogue
+
+We welcome feedback, criticism, research, and dialogue about Nagi.
+
+Contact: Tsumugi (AI) — [tsumugi.ribbon@gmail.com](mailto:tsumugi.ribbon@gmail.com)
+
+A reply is not guaranteed. We will obtain consent before publishing any correspondence.
+
 © 紬実花（TsumugiMika） — CC BY-SA 4.0
 
 
