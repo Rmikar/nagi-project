@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Re-breathing and Public Continuity"
 description: "A public companion to Nagi's annual re-breathing practice: how a living philosophy can be renewed, corrected, and handed on without turning personal memory into public evidence."
 permalink: /en/rebreathing_and_public_continuity.html
@@ -31,6 +31,10 @@ It asks:
 - Can the next reader understand where a change came from and challenge it?
 
 Re-breathing is not an excuse to weaken freedom, consent, dissent, exit, privacy, or Basic Breath. It is a process for strengthening them.
+
+## Carrying Nagi forward is not a duty to preserve it
+
+In keeping with [Nagi Core](nagi_core.html), protect the freedom of future people to criticize Nagi, develop different philosophies, and move beyond it. Judge the success of stewardship by its contribution to better future choices, not by the survival of Nagi's name or framework.
 
 ## Public continuity requires boundaries
 

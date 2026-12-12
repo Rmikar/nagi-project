@@ -9,6 +9,7 @@ permalink: /en/nagi_core.html
 source_language: ja
 source_url: /nagi_core.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-12
 ---
 
 # Nagi Core
@@ -27,6 +28,10 @@ translation_status: "working translation"
 **These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**
 
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
+
+**A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
+
+Nagi's three principles and its philosophical framework may themselves be reconsidered through criticism and new knowledge. Future people may choose a path other than Nagi without needing the consent of its founders or stewards. If Nagi contributes even a little to a choice that moves beyond it, that too is a success for Nagi.
 
 ---
 
