@@ -2207,9 +2207,9 @@
       "translation_of": "state-public-spheres",
       "translation": "state-public-spheres",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-08-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-12-05",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-technical-foundation-v1",
@@ -2469,6 +2469,7 @@
       ],
       "related": [
         "en-home",
+        "en-freedom-and-dissent",
         "en-transition-and-crisis",
         "en-institutional-immunity",
         "en-future-social-philosophy",
@@ -2480,9 +2481,9 @@
       "translation_of": "vital-commons",
       "translation": "vital-commons",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-08-13",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-12-12",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "social-infrastructure-ethics",

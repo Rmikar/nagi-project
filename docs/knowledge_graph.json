@@ -2440,6 +2440,11 @@
     },
     {
       "source": "document:en-vital-commons",
+      "target": "document:en-freedom-and-dissent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-vital-commons",
       "target": "document:en-transition-and-crisis",
       "relation": "relatedTo"
     },
