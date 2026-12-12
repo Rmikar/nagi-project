@@ -2,13 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Resonance Metrics — Finding Institutional Suffocation Without Scoring People"
 description: "Nagi's Resonance Metrics redefine measurement as a voluntary, contestable public diagnosis of whether institutions allow people to breathe, never as a score of personal worth or contribution."
 permalink: /en/resonance_metrics.html
 source_language: ja
 source_url: /resonance_metrics.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-12
 ai_index:
   type: "metrics, governance, safeguards"
   theme: "institutional metrics, public accountability, non-scoring, participation, access, dissent, AI governance"
@@ -157,6 +158,35 @@ In experiments such as the Nagi Lab, the question is not “Was Resonance high?�
 
 > People do not adapt themselves to a metric.  
 > The metric must continually be asked whether it protects people's freedom.
+
+## 8. Adding a time dimension — the capacity to nurture greater ease in life
+
+Resonance Metrics examine not only whether institutions support freedom and ease in people's lives today, but also whether the conditions for preserving and reconsidering that state are developing over time.
+
+> **Can people live with greater ease today?**  
+> **Are the conditions for nurturing greater ease in the future present?**
+
+The proposed cycle linking secure survival and reduced maintenance burdens through [Vital Commons](vital_commons.html), the cultivation of ethical judgment through [Education for a Future in Nagi](education.html), and greater ease in life in turn is a hypothesis to be tested, not an established causal relationship.
+
+| Perspective | Question to examine over time | Examples of observation |
+|---|---|---|
+| Total burden and its distribution | Have necessary maintenance burdens declined? Has their concentration on particular people eased? | Labor time, resources, maintenance costs, rest for maintainers, burdens across regions and generations |
+| Freely available capacity | Has insecurity about survival decreased, and has the time and energy people can use freely increased? | Access to basic necessities, time people can choose how to use, changes in unwanted constraints |
+| Conditions for learning and creativity | Have opportunities to cultivate ethics, culture, and creativity freely expanded? | Access to learning, allocation of public resources, varied learning and creative settings, protection of dissent |
+| Effectiveness of self-correction | Can harm be detected, objections heard, remedy provided, and institutions reconsidered? | Time from detection to remedy, independent review, implementation of revisions or reversals, recurrence after remedy |
+| Future choices | Are the conditions for future generations to choose different approaches preserved? | Ecological recovery, infrastructure condition, reserves, continuity of skills, alternative routes, reversibility |
+
+Distinguish distributing burdens from reducing their total amount. Distribution can ease concentration and support freedom and security. Reduction can free up genuine capacity without impairing necessary maintenance or the quality of basic provision. Merely shifting burdens onto maintainers, other regions, future generations, or nature does not count as reducing the total burden.
+
+### Principles for reading change over time
+
+- Record conditions before a change and distinguish short-term changes from long-term effects. Compare alternative approaches where feasible, and disclose changes in external conditions and uncertainty about causation.
+- Look beyond average improvements to people whose burdens increased or who were left behind, and to the costs of maintenance, reserves, and recovery. Do not convert different resources and values into one composite score.
+- Do not score agreement with educational content, learning volume, social contribution, or individual ethical worth. Individuals choose how to use their own capacity; longitudinal tracking of individuals is not a default requirement for observation.
+- Do not treat the speed or frequency of change as success. Maintaining a condition, pausing, returning to an earlier approach, or choosing an approach other than Nagi can also be appropriate in light of the outcomes.
+- Examine the burdens and concentration of power created by measurement itself, and scale back or end metrics that are no longer needed. Connect signs of harm or vicious cycles to investigation and remedy through [Institutional Immunity](institutional_immunity.html).
+
+The time dimension is not a duty to grow. It exists to examine, when necessary, the conditions that protect ease in people's lives and enable society to nurture itself.
 
 → [Breath Assembly Protocol](breath_assembly.html)  
 → [Freedom, Dissent, and Exit](freedom_and_dissent.html)  
