@@ -4,12 +4,12 @@ lang: en
 status: current
 title: "Nagi Core — A World of Centerless Structures"
 description: "Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures."
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 permalink: /en/nagi_core.html
 source_language: ja
 source_url: /nagi_core.html
 translation_status: "working translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - cycle of greater ease in life
   - collective capacity
@@ -43,6 +43,12 @@ Non-Ownership, Resonance, and Breathing are the three principles through which N
 **Living with greater ease helps others live with greater ease.**
 
 Use the collective capacity made available by securing the foundations of life to support ethical education, culture, and creativity, and let the wisdom that emerges help people live with greater ease in turn. The aim is to sustain the conditions under which society can reconsider and nurture itself, not to oblige individuals to contribute. This is why [Vital Commons](vital_commons.html) and [Education for a Future in Nagi](education.html) are its central proposals.
+
+The cycle of greater ease in life does not assume that collective capacity will continually increase.
+
+When capacity grows, nurture possibilities. When it declines, protect dignity and freedom, share burdens, and preserve possibilities for the future.
+
+**Cultivate a society that can continue to live without having to keep growing.**
 
 **A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
 
