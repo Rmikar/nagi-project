@@ -4029,6 +4029,11 @@
     },
     {
       "source": "document:en-cultural-stewardship",
+      "target": "document:en-public-thought-method",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-cultural-stewardship",
       "target": "document:cultural-stewardship",
       "relation": "relatedTo"
     },
@@ -4045,6 +4050,31 @@
     {
       "source": "document:en-culture",
       "target": "document:en-home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-culture",
+      "target": "document:en-institutional-design",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-culture",
+      "target": "document:en-state-and-public-spheres",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-culture",
+      "target": "document:en-cultural-stewardship",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-culture",
+      "target": "document:en-credit-and-accountability",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-culture",
+      "target": "document:en-repair-and-co-growth",
       "relation": "relatedTo"
     },
     {
@@ -4160,6 +4190,16 @@
     {
       "source": "document:en-ecological-structure",
       "target": "document:en-culture",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-ecological-structure",
+      "target": "document:en-vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-ecological-structure",
+      "target": "document:en-breath-economy",
       "relation": "relatedTo"
     },
     {
@@ -5090,6 +5130,11 @@
     {
       "source": "document:en-philosophy",
       "target": "document:en-nagi-core",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-philosophy",
+      "target": "document:en-state-and-public-spheres",
       "relation": "relatedTo"
     },
     {

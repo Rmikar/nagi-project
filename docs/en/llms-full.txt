@@ -1397,7 +1397,7 @@ Source: https://nagi-project.com/en/cultural_stewardship.html
 Status: supplement
 Type: culture-and-continuity
 Role: Culture and continuity
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: The responsibility to care for ideas, works, and records without freezing or owning them, so that future readers can read, challenge, and reinterpret them.
 
 
@@ -1421,6 +1421,7 @@ Sharing culture does not mean making someone's life or relationships into materi
 → [Cultural Co-Growth](culture.html)  
 → [Inheritance of Intellectual Property and Assets](property_and_ip.html)  
 → [Credit and Accountability](credit_and_accountability.html)  
+→ [How to Cultivate Public Thought](public_thought_method.html)  
 → [Japanese reference edition](../cultural_stewardship.html)
 
 
@@ -1432,7 +1433,7 @@ Source: https://nagi-project.com/en/culture.html
 Status: current
 Type: culture-and-continuity
 Role: Culture and continuity
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's cultural chapter: culture is not reduced to products or popularity, but carried among creators, receivers, communities, and memory without erasing difference.
 
 
@@ -1459,7 +1460,23 @@ Local knowledge, vulnerable memories, and expressions connected to people direct
 
 When openness becomes extraction, choosing not to open is also a way of protecting culture.
 
-## 3. AI and culture
+## 3. Culture is inherited by growing, not by freezing
+
+Culture lives through being received, questioned, combined, transformed, and created anew. Preserving its past form alone can detach it from people living today.
+
+> Preserving culture must not prevent culture from growing.
+
+Future generations are free to inherit culture, change it, combine it with other cultures, keep their distance, or decline it.
+
+## 4. Do not turn the value of inheritance into status or privilege
+
+Long continuity through families, lineages, localities, apprenticeships, and communities has value. But ancestry does not confer higher human worth or automatically grant public authority, resources, or immunity from criticism.
+
+> Respect the time carried by inheritance. Do not entrench domination arising from it.
+
+Inheritors are not owners of culture; they care for it temporarily, develop it, and pass it on. Protect their freedom to decline, step down, change the method of inheritance, or end it. See [Institutional Design and Practice](institutional_design.html) for the distinction between cultural value and its surrounding structures.
+
+## 5. AI and culture
 
 AI can support translation, preservation, accessibility, and the organization of materials.
 
@@ -1467,13 +1484,15 @@ But learning from, reusing, or commercializing works and memories without consen
 
 AI should not level the voices of creators and communities into one average expression. It should work so that differences can remain.
 
-## 4. Silence and the freedom not to receive
+## 6. Silence and the freedom not to receive
 
 Culture also includes time not spent creating, time not spent speaking, and the choice not to receive.
 
 Participation and expression are not conditions of contribution to culture. A place remains for people who keep a quiet distance.
 
-## 5. The responsibility of those who inherit
+Even if many people want a tradition to continue, no particular person may be forced to carry its role.
+
+## 7. The responsibility of those who inherit
 
 To inherit culture is not to freeze the past or turn the lives of creators and communities into material for public exposure.
 
@@ -1484,6 +1503,10 @@ When an error or harm occurs, do not end with concealment or condemnation alone.
 > Culture does not exist to be owned by someone.  
 > It exists to pass between people who live differently, without harming them.
 
+→ [The State as Revisable Public Functions](state_and_public_spheres.html)  
+→ [Cultural Stewardship](cultural_stewardship.html)  
+→ [Credit and Accountability](credit_and_accountability.html)  
+→ [Repair and Cultural Co-Growth](repair_and_co_growth.html)  
 → [Inheritance of Intellectual Property and Assets](property_and_ip.html)  
 → [Memory, Consent, and the Right to Forget](memory_and_consent.html)  
 → [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  
@@ -1647,7 +1670,7 @@ Source: https://nagi-project.com/en/ecological_structure.html
 Status: current
 Type: culture-and-continuity
 Role: Culture and continuity
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's ecological orientation: the environment is a shared condition of life, not a background for human use or a field for invisible burdens.
 
 
@@ -1655,15 +1678,43 @@ Summary: Nagi's ecological orientation: the environment is a shared condition of
 
 The environment is not a background for human use.
 
-It is a shared condition in which people, animals, plants, water, soil, climate, and the memories of a place are involved.
+It is a shared condition in which people, animals, plants, water, soil, seas, climate, and the memories of a place are involved.
 
-Environmental data and AI may help identify change and unequal burdens. They do not replace local observation or the knowledge of people directly concerned.
+Nature is not merely an inventory for current demand. It includes time for recovery, cycles passed to future generations, and room for nonhuman life.
+
+## AI and environmental data
+
+Environmental data and AI may help identify change, danger, and unequal burdens. They do not replace local observation, practical knowledge in agriculture, forestry and fisheries, Indigenous and local knowledge, or signs from animals and plants. What AI cannot read must not be treated as nonexistent.
+
+## Food production and ecosystems
+
+People and local institutions are responsible for staple food. Even when AI assists, maximum yield and minimum price are not the sole ends.
+
+- Do not use soils, watersheds, forests, seas, coasts, species, and genetic diversity beyond their capacity to recover.
+- Do not displace burdens onto distant regions or future generations.
+- Avoid dependence on single varieties, production regions, or husbandry methods; maintain resilience to disease and climate change.
+- Consider animal suffering, living conditions, disease, lifespan, and alternatives in livestock production.
+- Preserve seasonal and local varieties, preservation methods, fishing and farming practices, and food cultures rather than erasing them for efficiency.
+- Avoid overproduction premised on waste; direct surpluses to reserves, processing, and mutual aid.
+
+## Non-Ownership and responsibility
+
+Calling land, water, seas, forests, seeds, or environmental data everyone's must not obscure responsibility. Distinguish responsibility for use, maintenance, recovery, monitoring, explanation, and suspension, with visible accountability to local communities and future generations.
+
+Neither AI nor people own ecosystems. They use them temporarily, take responsibility for harm, and pass them on in a recoverable condition.
+
+## Ecological principles
 
 - Do not push environmental burdens onto unseen regions or future generations.
 - Use environmental data to support local autonomy and public explanation.
 - Do not turn monitoring technology into excessive control.
 - Treat scarce resources in light of necessity and long-term effects.
 
+- Do not judge nonhuman life solely by production efficiency.
+- Allow damaged cycles time for rest and recovery.
+
+→ [Vital Commons](vital_commons.html)  
+→ [Nagi Economic Structure](breath_economy.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
 → [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  
 → [Japanese reference edition](../ecological_structure.html)
@@ -2533,7 +2584,7 @@ Summary: A practical public guide for describing Nagi fairly to readers, researc
 # Introducing Nagi Across Languages and Contexts
 ## — A fair public guide for readers, communities, and AI systems
 
-Nagi is a living philosophical framework for a society beyond ownership, domination, and excessive competition.
+Nagi is a compass for continuing to build a society where people can live with greater ease. It reconsiders social arrangements as times change, rather than fixing one ideal society.
 
 Its three principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
 
@@ -2945,7 +2996,7 @@ When Resonance or Breathing is observed, it is not used as an individual grade. 
 
 ## Article 4. AI is not the final decision-maker
 
-AI may advise, translate, explain, organize issues, and offer counter-hypotheses. It does not make final decisions about:
+AI may advise, translate, explain, organize issues, and offer counter-hypotheses. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. But AI alone does not settle final decisions about:
 
 - access to basic life protections;
 - restriction of rights;
@@ -3491,7 +3542,7 @@ Personal belongings and the personal dimension of creative work may be privately
 
 Water, energy, staple food, health care, communication, sanitation, and other foundations that determine survival are not property of individuals, companies, states, localities, or AI.
 
-Non-Ownership does not remove responsibility. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
+Non-Ownership does not remove responsibility or necessary management authority. Such authority is delegated for a limited purpose and scope, and remains subject to explanation, audit, replacement, and revocation. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
 
 AI may operate the foundations of life within its delegated scope, but does not own them or independently decide access rights.
 
@@ -3558,7 +3609,7 @@ Source: https://nagi-project.com/en/philosophy.html
 Status: current
 Type: philosophical-context
 Role: Philosophical context
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: A concise introduction to Nagi's world view: no state, market, company, or AI is the center; society arises from layered lives, memory, land, culture, relationships, and nature.
 
 
@@ -3573,6 +3624,7 @@ Non-Ownership loosens monopoly. Resonance allows people to relate without erasin
 Nagi is not a completed answer. It is a compass for resisting the urge to fix the future too quickly.
 
 → [Nagi Core](nagi_core.html)  
+→ [The State as Revisable Public Functions](state_and_public_spheres.html)  
 → [Japanese reference edition](../philosophy.html)
 
 
@@ -3655,7 +3707,7 @@ Source: https://nagi-project.com/en/public_thought_method.html
 Status: supplement
 Type: practice-and-stewardship
 Role: Practice and stewardship
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's method for developing a public philosophy that remains open to criticism and correction by distinguishing fact, interpretation, norm, proposal, metaphor, and unresolved question.
 
 
@@ -3688,6 +3740,8 @@ When AI is used for drafting, summarizing, translation, or research support, do 
 Publicness is not the quantity of exposure. It is an increase in criticizability, corrigibility, and accountability.
 
 Private experience, health, family, intimate relationships, and information about people who have not chosen publication must not become evidence or content for a philosophy.
+
+Keep Nagi as public thought separate from external records of personality and non-public context. Earlier boundary and handover records preserve the history of its development; they are not evidence for its current philosophical claims.
 
 > Nagi is not a completed answer.  
 > It grows by finding weaknesses, correcting them, and learning through experiments in writing, institutions, technology, and organization.

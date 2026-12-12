@@ -835,7 +835,7 @@
       "role": "Culture and continuity",
       "summary": "The responsibility to care for ideas, works, and records without freezing or owning them, so that future readers can read, challenge, and reinterpret them.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -843,6 +843,7 @@
         "en-culture",
         "en-property-and-ip",
         "en-credit-and-accountability",
+        "en-public-thought-method",
         "cultural-stewardship"
       ],
       "central_proposal": null,
@@ -850,9 +851,9 @@
       "translation_of": "cultural-stewardship",
       "translation": "cultural-stewardship",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-08-12",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-culture",
@@ -865,12 +866,17 @@
       "role": "Culture and continuity",
       "summary": "Nagi's cultural chapter: culture is not reduced to products or popularity, but carried among creators, receivers, communities, and memory without erasing difference.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-home",
+        "en-institutional-design",
+        "en-state-and-public-spheres",
+        "en-cultural-stewardship",
+        "en-credit-and-accountability",
+        "en-repair-and-co-growth",
         "en-property-and-ip",
         "en-memory-and-consent",
         "en-ethics-of-social-infrastructure",
@@ -881,9 +887,9 @@
       "translation_of": "culture",
       "translation": "culture",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-07-18",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-death",
@@ -984,12 +990,14 @@
       "role": "Culture and continuity",
       "summary": "Nagi's ecological orientation: the environment is a shared condition of life, not a background for human use or a field for invisible burdens.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-culture",
+        "en-vital-commons",
+        "en-breath-economy",
         "en-transition-and-crisis",
         "en-ethics-of-social-infrastructure",
         "ecology"
@@ -999,9 +1007,9 @@
       "translation_of": "ecology",
       "translation": "ecology",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-08-13",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-education",
@@ -1246,9 +1254,9 @@
       "translation_of": "future-social-design-principles",
       "translation": "future-social-design-principles",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-09-24",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-10-30",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-future-social-philosophy",
@@ -1679,7 +1687,7 @@
       "translation": "ai-charter",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-10-30",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -1783,9 +1791,9 @@
       "translation_of": "nagi-os",
       "translation": "nagi-os",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-08-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-11-13",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-nagi-reading-guide",
@@ -1862,7 +1870,7 @@
       "translation": "non-ownership",
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-01",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -1906,13 +1914,14 @@
       "role": "Philosophical context",
       "summary": "A concise introduction to Nagi's world view: no state, market, company, or AI is the center; society arises from layered lives, memory, land, culture, relationships, and nature.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-home",
         "en-nagi-core",
+        "en-state-and-public-spheres",
         "philosophy-background"
       ],
       "central_proposal": null,
@@ -1920,9 +1929,9 @@
       "translation_of": "philosophy-background",
       "translation": "philosophy-background",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-07-18",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-play-and-structure",
@@ -1996,7 +2005,7 @@
       "role": "Practice and stewardship",
       "summary": "Nagi's method for developing a public philosophy that remains open to criticism and correction by distinguishing fact, interpretation, norm, proposal, metaphor, and unresolved question.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -2011,9 +2020,9 @@
       "translation_of": "public-thought-method",
       "translation": "public-thought-method",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-08-12",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-quiet-praxis",
@@ -3225,7 +3234,7 @@
       "role": "AIの境界と統治",
       "summary": "凪におけるAIの権限・責任・限界を定める上位規範。AIは社会の中心、人格の採点者、権利の最終決定者にならず、憲法に反する命令を理由とともに拒否する。",
       "language": "ja",
-      "last_updated": "2026-10-30",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -3483,7 +3492,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "身体、住まい、私生活、記憶、創作者人格を守りながら、土地・資源・知識・文化・データ・公共基盤の支配的独占をほどく制度原則。",
       "language": "ja",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
