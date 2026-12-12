@@ -1,6 +1,6 @@
 {
   "name": "Nagi institutional immunity profiles",
-  "dateModified": "2026-07-26",
+  "dateModified": "2026-12-13",
   "canonical": "institutional_immunity.md",
   "levels": {
     "full": "権利・生活へ直接作用する制度・技術・運用に置く詳細プロファイル",
@@ -866,6 +866,51 @@
       ],
       "verification_status": "未検証の大規模制度提案。エネルギー、水、食料、医療ごとの小規模実験、複合障害訓練、手動復旧試験、地域・文化・動物への影響評価が必要。",
       "open_question": "十分で安定した供給を保障しながら、中央集権、過剰生産、常時監視、地域文化の均質化、環境と動物への負担を同時に避ける制度を、どの規模と責任分担で実装できるか。"
+    },
+    {
+      "id": "en-institutional-design",
+      "document_id": "en-institutional-design",
+      "path": "en/institutional_design.md",
+      "level": "full",
+      "summary": "An Institutional Immunity profile to prevent value, victory, achievement, inheritance, and public opinion from turning into status, privilege, vested interests, or compulsory roles.",
+      "protects": [
+        "Recognition of value without ranking people",
+        "Future entry conditions, evaluation criteria, audit, and opportunities to try again",
+        "Freedom to refuse, resign from, and leave expected roles",
+        "Public roles and resources against private appropriation"
+      ],
+      "reversals": [
+        {
+          "label": "Malicious abuse",
+          "text": "Current winners or beneficiaries control evaluation criteria, conditions of participation, successors, and auditors to make their advantage permanent."
+        },
+        {
+          "label": "Harm through good intentions or optimization",
+          "text": "In the name of protecting culture, tradition, expertise, or public opinion, a particular person is forced into a role and dissent or exit is treated as irresponsible."
+        },
+        {
+          "label": "Structural erosion over time",
+          "text": "Temporary positions, exemptions, and priorities are repeatedly renewed, and beneficiaries themselves certify the necessity and continuation of the arrangement."
+        }
+      ],
+      "early_signs": [
+        "The same body determines roles, successors, evaluation criteria, and audits.",
+        "Exceptional privileges or exemptions are renewed indefinitely.",
+        "Routes for new entrants, critics, and people who leave become narrower.",
+        "People refusing inheritance or a role suffer harm to reputation, livelihood, or family relationships.",
+        "Beneficiaries alone decide renewal or termination."
+      ],
+      "protection_and_pause": "Temporarily suspend parts of compulsory roles, restrictions on participation, priorities, exemptions, successor selection, or resource allocation that seriously affect rights or livelihoods, and submit them to review independent of beneficiaries.",
+      "remedy_exit_end": "Guarantee exit from roles, review of positions, contracts, and resource allocations, cancellation of discriminatory participation conditions, and remedy for harm to reputation and livelihood. Division, transfer, expiry, and termination of institutions remain options.",
+      "immunity_costs": [
+        "Conflict-of-interest disclosure and independent review",
+        "Compensation for participation by new entrants, people leaving, and future burden-bearers",
+        "Support for challenges and exit from roles",
+        "Testing renewal, expiry, and termination",
+        "Costs of division, transfer, and termination"
+      ],
+      "verification_status": "At the stage of cross-cutting institutional principles. Potential abuses need to be tested in diverse contexts such as cultural inheritance, professions, public contracts, elections, markets, and platforms.",
+      "open_question": "How can the boundary between legitimate respect for value and its conversion into status, privilege, or vested interests be judged without undermining the freedom of those affected?"
     }
   ]
 }

@@ -71,7 +71,7 @@ AI may help translate and summarize materials, support accessibility, organize i
 
 AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
 
-AI does not create long-term memory or infer emotions without consent as routine practice. Exceptional observation on a legal basis follows the strict conditions in [Freedom, Dissent, and Exit](../freedom_and_dissent.html) and is not general permission for long-term memory or continuous surveillance.
+AI does not create long-term memory or infer emotions without consent. Exceptional observation on a legal basis follows the strict conditions in [Freedom, Dissent, and Exit](../freedom_and_dissent.html). Such an exception does not itself authorize long-term AI memory or emotion inference.
 
 AI design follows [The Nagi AI Charter](../nagi_ai_charter.html), [Freedom, Dissent, and Exit](../freedom_and_dissent.html), [Memory, Consent, and the Right to Forget](../memory_and_consent.html), and [The Ethics of Social Systems](../ethics_of_social_infrastructure.html).
 

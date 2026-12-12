@@ -2,13 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Institutional Design and Practice"
 description: "Nagi's institutional approach: begin close to everyday life, give decisions reasons and review, preserve alternatives and consultation, and connect places only where solidarity is needed."
 permalink: /en/institutional_design.html
 source_language: ja
 source_url: /institutional_design.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-13
 ---
 
 # Institutional Design and Practice

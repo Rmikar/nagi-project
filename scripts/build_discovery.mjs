@@ -242,7 +242,19 @@ function renderList(items = []) {
 }
 
 function renderImmunityProfileMarkdown(profile, language) {
-  if (!profile || language !== "ja") return "";
+  if (!profile) return "";
+  if (language === "en") {
+    const link = "→ [Institutional Immunity](" + baseUrl + "en/institutional_immunity.html)";
+    if (profile.level === "link") return "## Connection to Institutional Immunity\n\n" + profile.connection + "\n\n" + link;
+    const sections = [
+      profile.level === "full" ? "## Institutional Immunity Profile\n### — How this chapter can fail and how to protect it" : "## Connection to Institutional Immunity",
+      profile.summary, "### What to protect", renderList(profile.protects),
+      "### Potential reversals", (profile.reversals ?? []).map(r => "### " + r.label + "\n\n" + r.text).join("\n\n")
+    ];
+    if (profile.level === "full") sections.push("### Early signs", renderList(profile.early_signs), "### Protection and temporary pause", profile.protection_and_pause, "### Remedy, exit, and termination", profile.remedy_exit_end, "### Institutional Immunity costs", renderList(profile.immunity_costs), "### Verification status", profile.verification_status);
+    sections.push("### Open question", profile.open_question, link);
+    return sections.join("\n\n");
+  }
   if (profile.level === "link") {
     return `## 制度免疫との接続\n\n${profile.connection}\n\n→ [制度免疫の正典章](${baseUrl}institutional_immunity.html)`;
   }

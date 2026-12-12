@@ -4,11 +4,11 @@ lang: en
 status: current
 title: "English Edition — Translation Status and Governance"
 short_title: "Translation Status"
-description: "How Nagi's English edition relates to the Japanese reference, which central chapters are aligned as of August 12, 2026, and how stale translations are identified and repaired."
+description: "How Nagi's English edition relates to the Japanese reference, how central chapters are maintained, and how stale translations are identified and repaired."
 permalink: /en/translation_status.html
 translation_status: "maintained index"
-last_updated: 2026-08-12
-translation_last_reviewed: 2026-08-12
+last_updated: 2026-12-13
+translation_last_reviewed: 2026-12-13
 ---
 
 # English Edition — Translation Status and Governance
@@ -28,7 +28,9 @@ It does not replace the Japanese edition or smooth away concepts that grew in Ja
 - Translation never weakens dignity, dissent, consent, exit, care, cultural continuity, or the non-ownership of people and the foundations of life.
 - Clarifications about AI, emotion, memory, spirituality, and material limits are stated explicitly rather than hidden.
 
-## Central chapters aligned on 2026-08-12
+## Central chapters and reading paths
+
+The dates in the generated registry indicate review status; they are not proof of sentence-by-sentence equivalence.
 
 - [English home](./)
 - [Nagi as a Future Social Philosophy](future_social_philosophy.html)
@@ -43,6 +45,9 @@ It does not replace the Japanese edition or smooth away concepts that grew in Ja
 - [Transition and Crisis Design](transition_and_crisis.html)
 - [The Nagi AI Charter](nagi_ai_charter.html)
 - [Reading Nagi](nagi_reading_guide.html)
+- [Education for a Future in Nagi](education.html)
+- [English FAQ](faq.html)
+- [Institutional Design and Practice](institutional_design.html)
 
 ## Other maintained English chapters
 
