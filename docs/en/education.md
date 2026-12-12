@@ -23,6 +23,8 @@ It is a place where learners can carry their own questions, encounter difference
 
 Nagi is a compass for continuing to build a society where people can live with greater ease. Education in service of that aim asks how we live, what sustains us, and what kind of society we will pass on to future generations.
 
+Ethics is not about inheriting fixed notions of good and evil, but about continually cultivating the wisdom that enables people with different values to live together.
+
 ## What learning centers on
 
 - **Ethics and philosophy.** Ask what matters and how to make judgments when freedom and safety, or fairness and individual circumstances, pull in different directions. Put reasons into words and reconsider judgments in light of the effects of an action and the experiences of those affected.

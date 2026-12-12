@@ -29,6 +29,11 @@ translation_last_reviewed: 2026-12-12
 
 Protecting kindness does not mean obliging people to be kind. Cultivate a society where kindness does not become self-sacrifice and the dignity of those who do not choose it is equally protected.
 
+> **People do not live for the sake of good and evil.**  
+> **The concepts of good and evil exist to serve human life.**
+
+Nagi does not regard change or progress as inherently good. Whether to change, remain as we are, or pause is a choice guided by how people can live with greater ease.
+
 Non-Ownership, Resonance, and Breathing are the three principles through which Nagi seeks to realize these fundamental commitments. The continuity of institutions and economies, technological progress, and the expansion of implementation are not justified by themselves. If another approach protects these principles better, an institution may change, contract, or end.
 
 **A philosophy succeeds not by continuing to exist, but by contributing to better choices for the future.**
