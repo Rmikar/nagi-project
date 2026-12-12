@@ -17,7 +17,7 @@ Nagi is a compass for continuing to build a society where people can live with g
 
 **Living with greater ease helps others live with greater ease.** By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy. Institutional safeguards are also needed: non-ownership alone does not prevent those allocating and maintaining resources from acquiring power over others.
 
-Change and progress are not inherently good; keeping or reversing arrangements are also options. Nagi's three principles and framework remain revisable. Future people may move beyond Nagi without the consent of its founders or stewards.
+The cycle does not assume continually increasing collective capacity. Resource priorities are reconsidered as conditions change. Ethical education develops judgment about what knowledge and technology should serve. Change and progress are not inherently good; keeping or reversing arrangements are also options. Nagi's three principles and framework remain revisable. Future people may move beyond Nagi without the consent of its founders or stewards.
 
 Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Democracy and Institutional Immunity are governance safeguards. AI is optional assistance, not the center or final authority. Nagi is an open proposal, not an empirically established system or a guarantee that these problems are solved. Distinguish its aims, hypotheses, evidence, and unresolved questions.
 
@@ -52,7 +52,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/ai_redundancy_and_risk.md — ja/supplement: 公共的なAIを一つに集中させず、複数AI、人の窓口、地域、紙、対面を並べ、AIを使わない自由と障害時の継続性を守る。
 - docs/breath_assembly.md — ja/current: 凪における意思決定のための対話プロトコル。共鳴を一致や自動採択にせず、異議、離脱、少数意見、説明、再審を含む公共的な熟議として設計する。
 - docs/breath_economy.md — ja/current: 生存を所得や雇用への服従から切り離す基礎呼吸と生命基盤、文化と創造の自由な層、物・知・ケアの循環を示す凪の経済構想。
-- docs/compass_and_resonant_democracy.md — ja/canonical: 凪が資本主義を経たその先に目指す社会像と、異議・沈黙・離脱を守る共鳴民主主義の要点。
+- docs/compass_and_resonant_democracy.md — ja/canonical: 人が生きやすい社会をつくり続ける羅針盤と、異議・沈黙・離脱を守る共鳴民主主義の要点。
 - docs/credit_and_accountability.md — ja/supplement: 見えにくい寄与、出典、意思決定、利益と負担を消さず、創作と公共的な実践に責任を残すための凪の原則。
 - docs/cultural_stewardship.md — ja/supplement: 思想、作品、記録を、支配や凍結の対象にせず、次の人が読み、批判し、再解釈できる状態で保つ責任。
 - docs/culture.md — ja/current: 文化を商品や人気だけに回収せず、創る人・受け取る人・地域の記憶を、変化と自由を残したまま次へ渡す凪の文化章。
@@ -65,7 +65,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/en/ai_manifesto.yaml.md — en/supplement: How Nagi is structured so that people and AI systems can read, question, and revise it without treating AI output as authority or closing the philosophy into one conclusion.
 - docs/en/breath_assembly.md — en/current: Nagi's deliberative protocol for making shared decisions without forcing consensus: it protects dissent, exit, minority voices, explanation, review, and accountable optional AI support.
 - docs/en/breath_economy.md — en/current: Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations.
-- docs/en/compass_and_resonant_democracy.md — en/current: Nagi's social direction beyond capitalism and its democratic orientation for protecting dissent, silence, refusal, and exit.
+- docs/en/compass_and_resonant_democracy.md — en/current: Nagi's compass for continuing to build a society where people can live with greater ease, and its democratic orientation for protecting dissent, silence, refusal, and exit.
 - docs/en/credit_and_accountability.md — en/supplement: Nagi's principle for retaining visible contributions, sources, decisions, benefits, and burdens without turning credit into a claim of ownership or human rank.
 - docs/en/cultural_stewardship.md — en/supplement: The responsibility to care for ideas, works, and records without freezing or owning them, so that future readers can read, challenge, and reinterpret them.
 - docs/en/culture.md — en/current: Nagi's cultural chapter: culture is not reduced to products or popularity, but carried among creators, receivers, communities, and memory without erasing difference.

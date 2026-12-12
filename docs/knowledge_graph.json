@@ -2008,6 +2008,11 @@
     },
     {
       "source": "document:en-home",
+      "target": "document:home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-home",
       "target": "document:en-nagi-os",
       "relation": "relatedTo"
     },
@@ -2039,11 +2044,6 @@
     {
       "source": "document:en-home",
       "target": "document:en-translation-status",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-home",
-      "target": "document:en-glossary",
       "relation": "relatedTo"
     },
     {
@@ -2510,6 +2510,16 @@
     {
       "source": "document:en-nagi-core",
       "target": "document:en-ethics-of-social-infrastructure",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-institutional-design",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-core",
+      "target": "document:en-state-and-public-spheres",
       "relation": "relatedTo"
     },
     {
