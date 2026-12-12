@@ -9,6 +9,7 @@ permalink: /en/transition_and_crisis.html
 source_language: ja
 source_url: /transition_and_crisis.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-12
 ---
 
 # Transition and Crisis Design
@@ -17,6 +18,22 @@ translation_status: "working translation"
 Nagi does not speak only of a completed distant future. The societies where people already live contain employment, families, debt, illness, housing, regional inequality, war, disasters, discrimination, and violence.
 
 A rush toward the future must not leave behind people who are already in vulnerable positions. Transition into Nagi is not a revolution that destroys existing safeguards. It is a process of strengthening what protects life while gradually loosening monopoly and domination.
+
+---
+
+## Nurture the next society from the society we have today
+
+Nagi is not a philosophy of rejecting existing society and building a new one from nothing.
+
+The science, technology, economies, education, culture, ethics, and social protections that humanity has cultivated already contain capacities that can support the next society.
+
+Nagi is a compass for carrying those capacities forward and gradually redirecting them toward a society where people can live with greater ease.
+
+Not every region or society needs to change at the same speed or in the same order. Where existing arrangements support ease in people's lives, retaining them is also a choice.
+
+**The success of a transition is considered in terms of how much easier people's lives have become, not how closely society resembles Nagi.**
+
+[Resonance Metrics](resonance_metrics.html) can help examine such changes, both in terms of ease in people's lives today and the conditions for nurturing greater ease in the future.
 
 ---
 

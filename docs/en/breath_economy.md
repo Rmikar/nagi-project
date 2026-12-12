@@ -9,6 +9,7 @@ permalink: /en/breath_economy.html
 source_language: ja
 source_url: /breath_economy.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-12
 ---
 
 # Nagi Economic Structure
@@ -58,6 +59,18 @@ Advantages here include not only profit but also domination, priority access, co
 This does not mean all ill intent or harm disappears through calculations of costs and benefits. Designs that ignore human desires, competition, the inclination to own, and the wish for recognition lose touch with reality.
 
 Nagi does not aim to score people by goodness. It seeks to make harm and exploitation less convertible into profit, power, or advantages in survival, while expanding ways to meet the same desires through coexistence, creation, and cooperation.
+
+## Share burdens and reduce the burdens themselves
+
+Building a society where people can live with greater ease requires both easing the concentration of burdens and reducing their total amount.
+
+Distributing burdens supports people's freedom and security by sharing responsibilities, costs, and effort that were previously concentrated on particular people.
+
+Reducing burdens frees up collective capacity through science, technology, wisdom, and institutional design that decrease the actual labor and resources needed to sustain life.
+
+Merely shifting burdens onto other people, nature, or future generations does not count as reducing burdens.
+
+Nagi seeks to use the collective capacity thus made available to cultivate the ethics that sustain the world's cycles, as well as culture and creativity, so that people can live with greater ease in turn.
 
 ## Two channels for public budgets
 
