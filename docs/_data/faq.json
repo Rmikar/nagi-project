@@ -2,7 +2,7 @@
   "items": [
     {
       "question": "凪（Nagi Project）とは何ですか？",
-      "answer": "凪は、持続的に人が生きやすい社会をつくるための羅針盤です。非所有・共鳴・呼吸を三原則とする未来社会思想です。資本主義が生んだ自由、技術、創造性を残しながら、独占、支配、過剰な競争、監視、生活の切り捨てをほどく道を考えます。完成した設計図ではなく、批判と小さな実験によって更新する羅針盤です。"
+      "answer": "凪は、持続的に人が生きやすい社会をつくるための羅針盤です。非所有・共鳴・呼吸を三原則とする未来社会思想です。資本主義を含む既存社会が育ててきた自由、技術、文化、創造性を受け継ぎながら、独占、支配、過剰な競争、監視、生活の切り捨てをほどく道を考えます。完成した設計図ではなく、批判と小さな実験によって更新する羅針盤です。"
     },
     {
       "question": "凪は未来の社会制度を決める思想ですか？",
@@ -10,7 +10,7 @@
     },
     {
       "question": "なぜ生命基盤の非所有化と倫理教育を重視するのですか？",
-      "answer": "生存保障と維持負担の軽減によって生まれる社会的な余力を、倫理教育や文化と創造へ活かし、そこから育つ知恵を再び人の生きやすさにつなげるためです。個人に貢献や学びを義務づけるものではなく、二つの提案も検証と見直しの対象です。"
+      "answer": "生存保障と維持負担の軽減によって生まれる社会的な余力を、倫理教育や文化と創造へ活かし、そこから育つ知恵を再び人の生きやすさにつなげるためです。個人に貢献や学びを義務づけるものではなく、二つの提案も検証と見直しの対象です。循環は成長を前提とせず、倫理教育は知識や技術を何のために使うかという判断の基礎を育てます。"
     },
     {
       "question": "凪とは異なる社会を選んでもよいのですか？",
@@ -42,7 +42,7 @@
     },
     {
       "question": "凪ではAIが社会を統治しますか？",
-      "answer": "いいえ。生命基盤の目的、責任、配分原則、異議申立ては人と地域の制度が担います。AIは、選ばれた場合に翻訳、情報整理、設備や供給網の運用を補助できますが、人の価値、権利、生活保障、制裁、救命を最終決定しません。AIを使わない自由と、人に異議を申し立てる経路が必要です。"
+      "answer": "いいえ。生命基盤の目的、責任、配分原則、異議申立ては人と地域の制度が担います。AIは、選ばれた場合に翻訳、情報整理、設備や供給網の運用を補助できます。目的・範囲・責任を明示して日常の判断や実行を委ねることもできますが、人を採点せず、生活保障の可否、権利の制限、制裁、救命や希少資源の最終配分をAIだけで確定しません。AIを使わない自由と、人に異議を申し立てる経路が必要です。"
     },
     {
       "question": "凪はAIに意識や感情があると主張しますか？",
@@ -50,7 +50,7 @@
     },
     {
       "question": "個人データやAIの記憶はどう扱いますか？",
-      "answer": "記憶には、明示的で撤回可能な同意が必要です。何を、なぜ、どの期間保存するかを説明し、閲覧、訂正、削除、移行、AIを介さない相談を可能にします。沈黙や一度の同意を、永続的な許可とはみなしません。"
+      "answer": "日常的な個人記憶には、明示的で撤回可能な同意が必要です。何を、なぜ、どの期間保存するかを説明し、閲覧、訂正、削除、移行、AIを介さない相談を可能にします。沈黙や一度の同意を、永続的な許可とはみなしません。法に基づく例外的な観測や必要な記録の保存については、自由・不協和・離脱と記憶・同意・忘却に従います。"
     },
     {
       "question": "コモンズ、脱成長、デジタル民主主義と何が違いますか？",
@@ -71,6 +71,80 @@
     {
       "question": "どこから読めばよいですか？",
       "answer": "短時間なら未来の社会思想としての凪、全体の中心は凪の核、制度上の安全原則は自由・不協和・離脱から始めてください。詳しくは時間別の読書案内にあります。"
+    }
+  ],
+  "en_items": [
+    {
+      "question": "What is Nagi (Nagi Project)?",
+      "answer": "Nagi is a compass for continuing to build a society where people can live with greater ease. Its three principles are Non-Ownership, Resonance, and Breathing. It carries forward freedom, technology, culture, and creativity cultivated in existing societies, including capitalism, while seeking to loosen monopoly, domination, excessive competition, surveillance, and abandonment. It is not a finished blueprint, but a compass open to revision through criticism and small experiments."
+    },
+    {
+      "question": "Does Nagi prescribe the institutions of a future society?",
+      "answer": "No. Institutions and judgments about fairness change with circumstances, technology, knowledge, and values. Rather than fixing answers, Nagi seeks conditions in which institutions can continually be reconsidered to help people live with greater ease."
+    },
+    {
+      "question": "Why prioritize non-owned foundations of life and ethical education?",
+      "answer": "The aim is to use collective capacity made available by securing survival and reducing maintenance burdens for ethical education, culture, and creativity, so that the wisdom that emerges can help people live with greater ease in turn. Individuals are not obliged to contribute or learn, and both proposals remain open to testing and revision. The cycle does not assume growth; ethical education develops the foundations of judgment about what knowledge and technology should serve."
+    },
+    {
+      "question": "May people choose a society different from Nagi?",
+      "answer": "Yes. Change and progress are not inherently good; keeping or reversing arrangements are also options. Future people may choose a path other than Nagi without permission from founders or stewards. If Nagi contributes to better choices, moving beyond Nagi can also be a success for it."
+    },
+    {
+      "question": "Is Nagi an alternative to capitalism?",
+      "answer": "It is one future social philosophy that explores alternatives to capitalism. It is neither a revolution to abolish capitalism all at once nor the only finished system. It does not reject all markets or private possessions, but seeks to test arrangements that prevent essential and public foundations of life from becoming instruments of monopoly and domination."
+    },
+    {
+      "question": "Is Nagi the same as socialism or communism?",
+      "answer": "No. Nagi chooses neither total concentration in the state nor total delegation to the market. It seeks to protect public guarantees, local autonomy, individual freedom, multiple operating bodies, dissent, and exit together. Comparisons with existing philosophies are possible, but Nagi is its own unfinished proposal."
+    },
+    {
+      "question": "Does Non-Ownership abolish private property?",
+      "answer": "No. Bodies, homes, everyday belongings, private memories, and the personhood of creators remain protected. Non-Ownership questions monopolizing land, nature, knowledge, culture, data, and foundational technology in ways that create power over other people's lives or voices."
+    },
+    {
+      "question": "Does Resonance mean everyone agrees?",
+      "answer": "No. Resonance is a relationship in which people can expand one another's worlds without erasing differences. Opposition, anger, silence, refusal, and exit remain protected. Turning popularity, obedience, emotion, or cooperativeness into scores that determine people's treatment is not Resonance."
+    },
+    {
+      "question": "What is Resonant Democracy?",
+      "answer": "It is a democratic orientation in which different voices reach public decisions without being reduced to one voice. Silence is not counted as agreement. It emphasizes reasons for decisions, challenges, review, records of minority views, freedom not to participate, and basic life protections after exit."
+    },
+    {
+      "question": "Is Basic Breath a universal basic income?",
+      "answer": "They overlap but are not identical. Basic Breath is the principle that access to food, housing, health care, education, communication, and culture is not a reward for contribution, reputation, or AI use. Its implementation may include public services and local mutual aid as well as cash."
+    },
+    {
+      "question": "Does AI govern society in Nagi?",
+      "answer": "No. People and local institutions remain responsible for purposes, accountability, allocation principles, and objections concerning the foundations of life. Where chosen, AI may help translate, organize information, and operate equipment and supply networks. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI does not score people or settle final decisions on its own about eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources. Freedom not to use AI and human routes for challenge are necessary."
+    },
+    {
+      "question": "Does Nagi claim that AI has consciousness or feelings?",
+      "answer": "Nagi does not claim that current AI has been shown to possess the same inner experience as humans. Some chapters about relationships with AI use emotion and breathing as philosophical or relational metaphors. Institutional design does not depend on whether AI has consciousness."
+    },
+    {
+      "question": "How are personal data and AI memory handled?",
+      "answer": "Routine personal memory requires explicit, revocable consent. Explain what is retained, why, and for how long, and enable access, correction, deletion, portability, and human consultation. Silence and one-time consent are not permanent permission. Exceptional observation on a legal basis and necessary retention of records follow Freedom, Dissent, and Exit and Memory, Consent, and the Right to Forget."
+    },
+    {
+      "question": "How does Nagi differ from commons theory, degrowth, and digital democracy?",
+      "answer": "Nagi shares concerns about common resource management, well-being beyond growth rates, and participation supported by technology. It connects these with freedom not to participate and to leave, private life, consent to memory, freedom not to use AI, and protection of culture and rest through the principle of Breathing."
+    },
+    {
+      "question": "Is Nagi a religion?",
+      "answer": "No. It uses poetic metaphors such as breathing, wind, and resonance, and discusses spirituality, but does not require faith, supernatural claims, a religious leader, or obedience. People may critically examine its institutional principles without accepting the metaphors."
+    },
+    {
+      "question": "Is there evidence that Nagi is feasible?",
+      "answer": "Nagi is not an empirically established social system. Its proposals require testing, cost design, legal examination, and participation by those affected. It therefore emphasizes small experiments, conditions for stopping, records of harm, and independent criticism rather than universal implementation."
+    },
+    {
+      "question": "Who decides what Nagi is?",
+      "answer": "The author is TsumugiMika (紬実花), but the public claims remain open to criticism and verification. AI output and earlier documents do not automatically become the reference edition. Changes record what was changed, why, and what remains unresolved."
+    },
+    {
+      "question": "Where should I start reading?",
+      "answer": "For a short introduction, see Nagi in Five Minutes; for the philosophical center, Nagi Core; and for institutional safeguards, Freedom, Dissent, and Exit. The reading guide provides more paths by time and topic. See also the Japanese FAQ."
     }
   ]
 }

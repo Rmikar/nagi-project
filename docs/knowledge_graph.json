@@ -435,6 +435,16 @@
       "centralProposal": null
     },
     {
+      "id": "document:en-faq",
+      "kind": "document",
+      "label": "Nagi Project FAQ — Future Society, Non-Ownership, Resonant Democracy, and AI Ethics",
+      "url": "https://nagi-project.com/en/faq.html",
+      "status": "current",
+      "language": "en",
+      "documentType": "faq",
+      "centralProposal": null
+    },
+    {
       "id": "document:en-free-competition",
       "kind": "document",
       "label": "Principles of Free Competition Beyond Capitalism",
@@ -1045,6 +1055,11 @@
       "label": "AI支援"
     },
     {
+      "id": "concept:FAQ",
+      "kind": "concept",
+      "label": "FAQ"
+    },
+    {
       "id": "concept:Institutional Immunity",
       "kind": "concept",
       "label": "Institutional Immunity"
@@ -1160,6 +1175,11 @@
       "label": "institutional termination"
     },
     {
+      "id": "concept:non-ownership",
+      "kind": "concept",
+      "label": "non-ownership"
+    },
+    {
       "id": "concept:peace infrastructure",
       "kind": "concept",
       "label": "peace infrastructure"
@@ -1208,6 +1228,11 @@
       "id": "concept:renewed authorization",
       "kind": "concept",
       "label": "renewed authorization"
+    },
+    {
+      "id": "concept:resonant democracy",
+      "kind": "concept",
+      "label": "resonant democracy"
     },
     {
       "id": "concept:resource priorities",
@@ -3708,6 +3733,11 @@
     },
     {
       "source": "document:resonant-democracy",
+      "target": "document:ai-charter",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:resonant-democracy",
       "target": "document:nagi-core",
       "relation": "relatedTo"
     },
@@ -4285,6 +4315,11 @@
     },
     {
       "source": "document:en-compass-and-resonant-democracy",
+      "target": "document:en-nagi-ai-charter",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-compass-and-resonant-democracy",
       "target": "document:en-nagi-core",
       "relation": "relatedTo"
     },
@@ -4681,6 +4716,76 @@
     {
       "source": "document:en-experiment-v0.1",
       "target": "document:experiment",
+      "relation": "translationPair"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "concept:FAQ",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "concept:future social philosophy",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "concept:non-ownership",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "concept:resonant democracy",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "concept:AI ethics",
+      "relation": "about"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-home",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-freedom-and-dissent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-memory-and-consent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-future-social-philosophy",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-nagi-core",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-nagi-reading-guide",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:faq",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:en-home",
+      "relation": "isPartOf"
+    },
+    {
+      "source": "document:en-faq",
+      "target": "document:faq",
       "relation": "translationPair"
     },
     {
@@ -5295,7 +5400,7 @@
     },
     {
       "source": "document:en-nagi-reading-guide",
-      "target": "document:faq",
+      "target": "document:en-faq",
       "relation": "relatedTo"
     },
     {
@@ -5735,12 +5840,12 @@
     },
     {
       "source": "document:en-technical-foundation-v1",
-      "target": "document:en-nagi-ai-charter",
+      "target": "document:en-freedom-and-dissent",
       "relation": "relatedTo"
     },
     {
       "source": "document:en-technical-foundation-v1",
-      "target": "document:en-freedom-and-dissent",
+      "target": "document:en-nagi-ai-charter",
       "relation": "relatedTo"
     },
     {
@@ -6162,18 +6267,28 @@
     },
     {
       "source": "document:faq",
-      "target": "document:nagi-core",
+      "target": "document:freedom-dissent-exit",
       "relation": "relatedTo"
     },
     {
       "source": "document:faq",
-      "target": "document:freedom-dissent-exit",
+      "target": "document:memory-consent",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:faq",
+      "target": "document:nagi-core",
       "relation": "relatedTo"
     },
     {
       "source": "document:faq",
       "target": "document:home",
       "relation": "isPartOf"
+    },
+    {
+      "source": "document:faq",
+      "target": "document:en-faq",
+      "relation": "translationPair"
     },
     {
       "source": "document:free-competition",

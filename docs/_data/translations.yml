@@ -64,6 +64,8 @@ pages:
     ja: "/ethics_of_social_infrastructure.html"
   "/en/experiment_v0.1.html":
     ja: "/experiment_v0.1.html"
+  "/en/faq.html":
+    ja: "/faq.html"
   "/en/free_competition.html":
     ja: "/free_competition.html"
   "/en/freedom_and_dissent.html":
@@ -128,6 +130,8 @@ pages:
     en: "/en/ethics_of_social_infrastructure.html"
   "/experiment_v0.1.html":
     en: "/en/experiment_v0.1.html"
+  "/faq.html":
+    en: "/en/faq.html"
   "/free_competition.html":
     en: "/en/free_competition.html"
   "/freedom_and_dissent.html":

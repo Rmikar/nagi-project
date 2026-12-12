@@ -319,6 +319,7 @@
         "breath-assembly",
         "transition-crisis",
         "institutional-immunity",
+        "ai-charter",
         "nagi-core",
         "social-infrastructure-ethics"
       ],
@@ -781,6 +782,7 @@
       "topics": [],
       "related": [
         "en-governance-and-safety",
+        "en-nagi-ai-charter",
         "en-nagi-core",
         "en-freedom-and-dissent",
         "en-ethics-of-social-infrastructure",
@@ -1146,6 +1148,45 @@
       "translation_status": "working translation",
       "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-12-12",
+      "translation_needs_review": false
+    },
+    {
+      "id": "en-faq",
+      "path": "en/faq.md",
+      "url": "en/faq.html",
+      "title": "Nagi Project FAQ — Future Society, Non-Ownership, Resonant Democracy, and AI Ethics",
+      "short_title": "Nagi Project FAQ",
+      "status": "current",
+      "type": "faq",
+      "role": "FAQ",
+      "summary": "Answers to common questions about Nagi's purpose, central proposals, freedom, governance, AI, and the limits of its evidence.",
+      "language": "en",
+      "last_updated": "2026-12-13",
+      "indexable": true,
+      "robots": "index, follow",
+      "topics": [
+        "FAQ",
+        "future social philosophy",
+        "non-ownership",
+        "resonant democracy",
+        "AI ethics"
+      ],
+      "related": [
+        "en-home",
+        "en-freedom-and-dissent",
+        "en-memory-and-consent",
+        "en-future-social-philosophy",
+        "en-nagi-core",
+        "en-nagi-reading-guide",
+        "faq"
+      ],
+      "central_proposal": null,
+      "parent": "en-home",
+      "translation_of": "faq",
+      "translation": "faq",
+      "translation_status": "maintained translation",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1619,7 +1660,7 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's principles for preserving, using, inheriting, deleting, and consenting to memory while protecting dignity and the freedom to begin again.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1634,8 +1675,8 @@
       "translation_of": "memory-consent",
       "translation": "memory-consent",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
-      "source_last_updated": "2026-07-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1824,7 +1865,7 @@
       "role": "Reading guide",
       "summary": "A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1840,7 +1881,7 @@
         "en-future-social-design-principles",
         "en-nagi-os",
         "en-glossary",
-        "faq",
+        "en-faq",
         "en-nagi-core",
         "en-vital-commons",
         "en-education",
@@ -1857,7 +1898,7 @@
       "translation_of": "reading-guide",
       "translation": "reading-guide",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
       "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
@@ -2171,7 +2212,7 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's Resonance Metrics redefine measurement as a voluntary, contestable public diagnosis of whether institutions allow people to breathe, never as a score of personal worth or contribution.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -2190,8 +2231,8 @@
       "translation_of": "resonance-metrics",
       "translation": "resonance-metrics",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -2249,8 +2290,8 @@
       "topics": [],
       "related": [
         "en-ai-index",
-        "en-nagi-ai-charter",
         "en-freedom-and-dissent",
+        "en-nagi-ai-charter",
         "en-memory-and-consent",
         "en-ethics-of-social-infrastructure",
         "technical-foundation"
@@ -2629,7 +2670,7 @@
       "role": "FAQ",
       "summary": "凪とは何か、資本主義の代替案になりうるか、社会主義とどう違うか、非所有や共鳴民主主義、AIの位置づけなど、未来社会思想の主要な質問に答える。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2645,13 +2686,14 @@
         "future-social-philosophy",
         "reading-guide",
         "glossary",
-        "nagi-core",
-        "freedom-dissent-exit"
+        "freedom-dissent-exit",
+        "memory-consent",
+        "nagi-core"
       ],
       "central_proposal": null,
       "parent": "home",
       "translation_of": null,
-      "translation": null,
+      "translation": "en-faq",
       "translation_status": null,
       "translation_last_reviewed": null,
       "source_last_updated": null,
@@ -3201,7 +3243,7 @@
       "role": "統治・権利・安全設計",
       "summary": "凪における記憶の保存、利用、継承、削除、同意の原則。人の物語を守りながら、忘れる自由と文化的継承を両立させる。",
       "language": "ja",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -3924,7 +3966,7 @@
       "role": "統治・権利・安全設計",
       "summary": "凪における共鳴メトリクスを、人の価値や貢献を採点する仕組みではなく、制度が人を息苦しくしていないかを確かめるための公共的な診断として再定義する。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
