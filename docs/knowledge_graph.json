@@ -3909,7 +3909,22 @@
     },
     {
       "source": "document:en-breath-economy",
+      "target": "document:en-non-ownership",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-breath-economy",
+      "target": "document:en-free-competition",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-breath-economy",
       "target": "document:en-transition-and-crisis",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-breath-economy",
+      "target": "document:en-resonance-metrics",
       "relation": "relatedTo"
     },
     {

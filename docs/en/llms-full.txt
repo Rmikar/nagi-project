@@ -10,7 +10,7 @@ The Japanese README and public home are the reference edition. Translation statu
 
 ## Purpose and priorities
 
-Nagi is a compass for continuing to build a society where people can live with greater ease.
+Nagi is a compass for continuing to build a society where people can live with greater ease. Its aim is an evolving society, not a fixed ideal. The following are current proposals serving its fundamental commitments, not permanent ends.
 
 1. **Free survival from ownership:** organize the foundations of life as non-owned Vital Commons.
 2. **Make the ethics that sustain the world’s cycles the highest priority in education.**
@@ -81,6 +81,8 @@ Nagi is not a finished system that simply rejects capitalism. It is one social p
 2. [**Make the ethics that sustain the world’s cycles the highest priority in education**](#make-the-ethics-that-sustain-the-worlds-cycles-the-highest-priority-in-education)
 
 Nagi gives the highest priority to making the foundations of life non-owned in its social systems, and to cultivating the ethics that sustain the world’s cycles in its education systems. It directs funding, human resources, technology, and time for learning toward these two priorities, continually strengthening the foundations of a society where people can live with greater ease.
+
+These are Nagi’s central proposals for realizing its fundamental commitments today, and remain open to revision as times change.
 
 ### Proposal 1 | Free survival from ownership
 {: #free-survival-from-ownership .central-proposal-heading }
@@ -324,13 +326,15 @@ Source: https://nagi-project.com/en/future_social_philosophy.html
 Status: current
 Type: reading-guide
 Role: Reading guide
-Updated: 2026-11-16
+Updated: 2026-12-12
 Summary: A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions.
 
 
 # Nagi in Five Minutes
 
 **Nagi is a compass for continuing to build a society where people can live with greater ease.**
+
+Rather than fixing the shape of an ideal society, Nagi seeks a system that can keep improving society as times change.
 
 Having to obey an unjust demand in order to survive. A role in sustaining society turning into power over others. Nagi asks how we can change these conditions.
 
@@ -342,6 +346,8 @@ Its purpose is to protect human dignity and kindness and enable everyone to take
 2. **Make the ethics that sustain the world’s cycles the highest priority in education**
 
 Nagi prioritizes non-owned foundations of life in social systems and ethical development in education. It directs funding, people, technology, and time for learning toward these two priorities.
+
+These are Nagi’s central proposals for realizing its fundamental commitments today, and remain open to revision as times change.
 
 ### Proposal 1 | Free survival from ownership
 
@@ -1202,7 +1208,7 @@ Source: https://nagi-project.com/en/breath_economy.html
 Status: current
 Type: institutional-economic-proposal
 Role: Institutional and economic proposal
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations.
 
 
@@ -1210,9 +1216,69 @@ Summary: Nagi's economic orientation: not competition for ownership, but circula
 
 Nagi's economy values circulation that supports life, culture, and nature rather than competition for ownership.
 
+The economy is not a system for deciding who qualifies to live. First support the foundations of life, then make room for diverse creation, exchange, technology, and culture.
+
 ## Basic Breath
 
-Access to food, housing, health care, education, communication, and culture is not a reward for participation or evaluation. It is protected as the foundation from which people can live with security.
+Access to food, housing, health care, education, communication, and culture is not a reward for participation or evaluation. It is protected as the foundation from which people can live securely, leave, rest, and return.
+
+Basic Breath does not mean cash transfers alone. Water, energy, staple food, health care, shelter, sanitation, and communication can be guaranteed through public services and goods reaching those who need them regardless of changes in prices or employment.
+
+## Two layers
+
+### Foundations of life
+
+Production, equipment, reserves, and logistics that sustain life and basic living must not become assets through which someone can control survival.
+
+People and local institutions are responsible for purposes, minimum guarantees, allocation rules, accountability, and objections. If used, public-interest AI is optional assistance for forecasting demand, production, maintenance, distribution, and managing environmental impacts. It is neither an owner nor the final authority over rights.
+
+### Culture and creativity
+
+Above the foundations of life, people can produce, exchange, compete, give, and share for taste, skill, stories, local character, beauty, play, and discovery.
+
+Farming, fishing, cooking, craftsmanship, research, and art can deepen as culture when freed from the obligation to earn a living.
+
+These layers must not harden into a poor basic tier and a wealthy cultural tier. Access to culture, learning, and opportunities to create is also protected as part of Basic Breath.
+
+## Freedom from capital
+
+Capital's power arises not only from concentrated money, but from conditions in which refusal means losing food, housing, health care, or safety.
+
+Separating the foundations of life from markets and employment removes the ability of firms and capital to cut off people's survival.
+
+Markets and money may remain, but must not confer the right to monopolize essential resources, halt supply, or determine the survival conditions of those who lose.
+
+## Remove capital from the center of value judgments
+
+Capital and money can serve exchange, comparison, investment, and coordination. They must not become the central authority deciding what to protect, what to cultivate, or whose suffering to address first.
+
+> **Harmful conduct can be reduced by removing its advantages.**
+
+Advantages here include not only profit but also domination, priority access, concealment, reputation, and other institutional benefits gained by harming others.
+
+This does not mean all ill intent or harm disappears through calculations of costs and benefits. Designs that ignore human desires, competition, the inclination to own, and the wish for recognition lose touch with reality.
+
+Nagi does not aim to score people by goodness. It seeks to make harm and exploitation less convertible into profit, power, or advantages in survival, while expanding ways to meet the same desires through coexistence, creation, and cooperation.
+
+## Two channels for public budgets
+
+Do not entrust all public resources solely to popularity votes or crowdfunding-style choices. At the same time, conventional administrative budgets alone should not close the door to experiments whose value has not yet been demonstrated.
+
+Nagi's current proposal is a hybrid of two channels.
+
+### Public budgets as a shared responsibility
+
+Foundations of life, basic services, equipment maintenance, disaster response, rights protection, and basic environmental conservation are collective responsibilities regardless of popularity.
+
+Environmental conservation is kept outside the citizen allocation channel not because it matters less, but because long-term recovery, future generations, and nonhuman life must not depend on momentary popularity.
+
+### A citizen-directed allocation channel
+
+Part of the public budget could allow each person to choose where resources go, in a manner similar to crowdfunding. People could direct public resources toward art, culture, research, inventions, new ventures, and local activities that established administrative plans may overlook.
+
+Votes must not become a measure of the worth of people or activities. Failure to be selected must not reduce basic rights, foundations of life, environmental protection, or safety.
+
+The proportions, funding sources, allocations per person, support for those who face barriers to participation, safeguards against coordinated voting and fraud, the relationship between expertise and public judgment, and the ownership and public return of benefits generated by selected projects remain open design questions.
 
 ## Three circulations
 
@@ -1228,7 +1294,11 @@ A community may record gratitude and circulation. But these records must not bec
 
 Try on a small scale while preserving explanation, challenge, exit, and review. Do not retreat from existing rights or social protections.
 
+→ [Vital Commons](vital_commons.html)  
+→ [Non-Ownership as a Social Institution](non_ownership.html)  
+→ [Free Competition Beyond Capitalism](free_competition.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
+→ [Resonance Metrics](resonance_metrics.html)  
 → [The Ethics of Social Systems](ethics_of_social_infrastructure.html)  
 → [Japanese reference edition](../breath_economy.html)
 
@@ -1987,7 +2057,7 @@ Source: https://nagi-project.com/en/future_social_design_principles.html
 Status: canonical
 Type: thematic-document
 Role: Thematic document
-Updated: 2026-09-24
+Updated: 2026-12-12
 Summary: Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning.
 
 
@@ -2146,6 +2216,22 @@ A good society needs not only the ability to update answers, but also **room to 
 - New communities and cultures can enter public reasoning.
 - If new forms of intelligence or subjecthood appear, institutions can change in response.
 - Nagi itself can be criticized, corrected, and reinterpreted.
+
+### What is right evolves over time
+
+Nagi does not treat social or ethical rightness as a once-and-for-all answer independent of time and experience. The standards for what counts as fair, whose voices should be considered, and what should be protected can change with culture, generations, knowledge, and social conditions. This does not mean that verifiable facts may be changed at will.
+
+Even a human or AI capable of making the best judgment at a given moment does not thereby become a perfect intelligence for all time. **Rather than concentrating power in pursuit of perfect intelligence, preserve structures in which imperfect intelligences can complement one another, discover errors, and reconsider what is right.**
+
+Provisional judgments and a shared floor are necessary. Institutions must nevertheless protect the ability to criticize those judgments and enable affected people and future generations to revise the criteria themselves.
+
+### Collective intelligence arising from individuals, and centerless cooperation
+
+In the centerless structure that Nagi likens to a mandala, an individual is not a point disconnected from the whole. **Structures exist to connect individuals to the whole; they are not ends standing above individuals.**
+
+Individuals also cultivate collective intelligence and rebuild structures. When a problem arises, those concerned gather as needed and create a small space for decision-making. Its composition and authority change with the problem rather than becoming a fixed center of domination. People affected from outside the group must also be able to make their voices and objections heard.
+
+With appropriate consent and information boundaries, AI can help identify connections among distributed problems, knowledge, abilities, and experiences, and connect individuals to one another and to the whole. In addition to discovering problems, making proposals, and organizing discussion, it may make decisions or carry out actions within the relevant domain and delegated authority. **It is a collaborating intelligence, not the center that decides everything.** Its operational authority and responsibility are governed by the [Nagi AI Charter](nagi_ai_charter.html).
 
 It is not enough for one enormous AI, one state, one ideology, or one majority to “keep answering.”
 
@@ -2332,7 +2418,7 @@ Source: https://nagi-project.com/en/introducing_nagi.html
 Status: current
 Type: thematic-document
 Role: Thematic document
-Updated: 2026-08-12
+Updated: 2026-12-12
 Summary: A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions.
 
 
@@ -2355,7 +2441,7 @@ Nagi is not a finished political program or a claim that AI should govern societ
 - **Resonance is not agreement, popularity, compliance, or a score.** It includes dissent, silence, refusal, and exit.
 - **Breathing is not passive calm.** It restores room for recovery, care, culture, and time across generations.
 - **AI is optional and accountable.** AI may translate, explain, organize, and support objections; it does not score people or make final decisions about rights and life conditions.
-- **Nagi is open to critique.** It distinguishes facts, interpretations, norms, proposals, metaphors, and unresolved questions.
+- **Nagi is open to critique and ongoing revision.** Institutions and judgments of fairness can change with knowledge, technology, values, and social conditions. Its aim is to keep improving people's lives, not to preserve a fixed system. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
 
 ## For different readers
 
@@ -4055,7 +4141,7 @@ Source: https://nagi-project.com/en/transition_and_crisis.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change.
 
 
@@ -4115,6 +4201,22 @@ This requires operational transparency, independent audit, local autonomy, parti
 Different regions, cultures, and institutions do not submit to one center. They learn from one another and connect only the parts that need to connect.
 
 Nagi's destination is not one world system. It is a **federated commons** in which diverse societies can help one another without being dominated.
+
+### Ensure that those building the transition do not become its casualties
+
+When creating systems that many people will later use, the costs and responsibilities of planning, prototyping, running old and new systems in parallel, coordination, and responding to failures tend to concentrate among the few who begin the work. **Benefits dispersed in the future are paid for in advance by some people in the present.** This is an asymmetry specific to transitions.
+
+Some people voluntarily undertake difficult work because they enjoy creating or taking on challenges. But choosing to begin does not imply consent to indefinite work, unpaid maintenance, or obligations they cannot leave. Future benefits alone do not justify the burdens of building the system.
+
+Consider the following from the trial stage:
+
+- **Make burdens visible** — Record not only planning and production but also parallel operations, review, coordination, failure response, and less visible care and maintenance.
+- **Provide supporting resources in advance** — Plan for time, compensation, substitutes, equipment, rest, consultation, and handover from the outset, not only after results appear.
+- **Distinguish taking on a role from losing the right to leave** — Respect voluntary challenges while retaining practical options to change conditions, share roles, refuse, or exit.
+- **Check for displaced costs** — A reduction in users' burdens is not an overall improvement if those burdens are merely shifted to builders, maintainers, other regions, or future generations.
+- **Test at small scale and measure sustainability** — Examine effort, concentrated responsibility, funding, health, safety, and reversibility during the transition as well as eventual benefits.
+
+Not all transition costs can necessarily be eliminated. Clarify who bears them, for what purpose, for how long, and under what conditions; keep designing against entrenched benefits and burdens. This remains an unresolved question requiring empirical and institutional work.
 
 ---
 

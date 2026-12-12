@@ -740,13 +740,16 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-vital-commons",
+        "en-non-ownership",
+        "en-free-competition",
         "en-transition-and-crisis",
+        "en-resonance-metrics",
         "en-ethics-of-social-infrastructure",
         "breath-economy"
       ],
@@ -755,9 +758,9 @@
       "translation_of": "breath-economy",
       "translation": "breath-economy",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-10-23",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-compass-and-resonant-democracy",
@@ -1204,7 +1207,7 @@
       "role": "Thematic document",
       "summary": "Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning.",
       "language": "en",
-      "last_updated": "2026-09-24",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1255,7 +1258,7 @@
       "role": "Reading guide",
       "summary": "A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions.",
       "language": "en",
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1285,8 +1288,8 @@
       "translation_of": "future-social-philosophy",
       "translation": "future-social-philosophy",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-11-16",
-      "source_last_updated": "2026-11-16",
+      "translation_last_reviewed": "2026-12-12",
+      "source_last_updated": "2026-12-12",
       "translation_needs_review": false
     },
     {
@@ -1549,7 +1552,7 @@
       "role": "Thematic document",
       "summary": "A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions.",
       "language": "en",
-      "last_updated": "2026-08-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1576,7 +1579,7 @@
       "translation_of": null,
       "translation": null,
       "translation_status": "adapted public guide",
-      "translation_last_reviewed": "2026-08-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": null,
       "translation_needs_review": false
     },
@@ -2296,7 +2299,7 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -2311,9 +2314,9 @@
       "translation_of": "transition-crisis",
       "translation": "transition-crisis",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-11-07",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-translation-status",
@@ -2583,7 +2586,7 @@
       "role": "FAQ",
       "summary": "凪とは何か、資本主義の代替案になりうるか、社会主義とどう違うか、非所有や共鳴民主主義、AIの位置づけなど、未来社会思想の主要な質問に答える。",
       "language": "ja",
-      "last_updated": "2026-08-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2751,7 +2754,7 @@
       "role": "時間・関心別の読書案内",
       "summary": "生命基盤の非所有化と倫理教育への重点配分を軸に、凪が目指す暮らし、支配を防ぐ原則、未解決の課題を5分で読む入門。",
       "language": "ja",
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
