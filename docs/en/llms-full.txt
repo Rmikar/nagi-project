@@ -3,7 +3,7 @@
 Creator: 紬実花（TsumugiMika）
 Reference language: Japanese
 License: CC BY-SA 4.0
-Updated: 2026-12-05
+Updated: 2026-12-12
 Canonical site: https://nagi-project.com/
 
 The Japanese README and public home are the reference edition. Translation status is part of each document's metadata.
@@ -34,7 +34,7 @@ Source: https://nagi-project.com/en/
 Status: current
 Type: overview
 Role: Reference overview
-Updated: 2026-11-16
+Updated: 2026-12-12
 Summary: A philosophy for those questioning capitalism, religion, and today's social systems. Nagi rethinks survival, coexistence, concentrated power, and shared responsibility.
 
 
@@ -68,6 +68,8 @@ Nagi is not a finished system that simply rejects capitalism. It is one social p
 > **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**
 >
 > **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**
+>
+> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**
 
 **These commitments take precedence over Nagi's institutions, economy, technology, implementation, and Institutional Immunity.**
 
@@ -2826,7 +2828,7 @@ Source: https://nagi-project.com/en/nagi_core.html
 Status: current
 Type: philosophical-core
 Role: Philosophical core
-Updated: 2026-07-13
+Updated: 2026-12-12
 Summary: Nagi's philosophical core: dignity and kindness, cultural and creative continuity, an economy kept as a means, and a world understood through layered, centerless structures.
 
 
@@ -2840,6 +2842,8 @@ Summary: Nagi's philosophical core: dignity and kindness, cultural and creative 
 > **Cultivate a society in which everyone has the opportunity to create, and where culture and creativity are carried forward and newly woven.**
 >
 > **Treat the economy as a means to these ends, and do not allow growth or profit to become ends in themselves.**
+>
+> **Keep society open to revision as times change, and continually build a society where people can live with greater ease.**
 
 **These principles take precedence over every aspect of Nagi—including its institutions, economy, technology, implementation, and Institutional Immunity.**
 
