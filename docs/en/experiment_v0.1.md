@@ -54,7 +54,9 @@ AI can help with translation, summarization, accessibility, and organizing issue
 
 ## Observation and repair
 
-Do not decide success in advance. Observe what effects arose for whom and what remains unseen.
+Before an experiment begins, specify what results would count against the proposal. Where feasible, compare it with approaches outside Nagi and adopt a better method if one is found.
+
+Do not presume success. Observe what effects arose for whom and what remains unseen. Where evidence is insufficient, make clear what cannot yet be concluded.
 
 When harm or error occurs, do not end with concealment or condemnation alone. Separate fact from inference, acknowledge impact, make necessary corrections and explanations, and review the systems that made recurrence possible.
 

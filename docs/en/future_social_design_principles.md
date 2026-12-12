@@ -93,6 +93,8 @@ The arrival of AI should not make the redesign of social norms from scratch the 
 
 > **Do not try to rule unknown capabilities in advance. Govern conduct as it enters the shared world through the legal order that already exists.**
 
+Excluding a form of existence solely because of its level of capability is different from assessing safety in advance in proportion to the risks of a particular deployment. Operations that could cause serious, difficult-to-reverse harm require prior assessment and necessary safeguards in accordance with [Institutional Immunity](institutional_immunity.html).
+
 ---
 
 ## 3. Prediction does not replace decision

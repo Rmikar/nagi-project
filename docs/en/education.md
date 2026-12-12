@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-11-16
+last_updated: 2026-12-12
 title: "Education for a Future in Nagi"
 description: "Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments."
 permalink: /en/education.html
 source_language: ja
 source_url: /education.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-11-16
+translation_last_reviewed: 2026-12-12
 keywords:
   - ethical education
   - resource priorities
@@ -43,6 +43,8 @@ The people running the school make time and provide a way to raise questions. Th
 People nurture and pass on culture. They also develop the ethics of living together through everyday life, reconsider those ethics as circumstances change, and pass on what they learn. Education is one way society sustains this work in everyday life.
 
 ## Protecting freedom in learning
+
+Ethical education does not seek to cultivate agreement with a particular philosophy. Protect the freedom to criticize Nagi itself and choose different values. Do not use agreement or disagreement with a philosophy to judge a person's ethical character or academic achievement.
 
 - Possibility is not decided by grades, volume of speech, or speed alone.
 - Resting, changing direction, and returning to learning are respected.

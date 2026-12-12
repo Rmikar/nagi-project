@@ -51,6 +51,8 @@ When tasks currently performed by people are delegated to AI, compare actual hum
 
 AI can replicate judgments rapidly and widely, changing the scale of harm from the same error. Not requiring ethical perfection is no reason to weaken safety. Strengthen evaluation, limits on authority, records, independent audit, challenge, suspension, and remedy in proportion to impact.
 
+Power arises not only from final decisions, but also from identifying problems, selecting information, and presenting options. Preserve access to different sources, proposals, and counter-hypotheses, and ways to challenge how AI organizes and presents them.
+
 AI may discover problems, make proposals, and help individuals collaborate. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. Capability alone does not justify authority. Delegated powers remain reviewable and revocable; AI alone does not settle final decisions concerning basic rights or human dignity.
 
 > **Rather than waiting for perfect intelligence, cultivate intelligence and institutions that can be corrected.**

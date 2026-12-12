@@ -40,6 +40,12 @@ When AI is used for drafting, summarizing, translation, or research support, do 
 
 Publicness is not the quantity of exposure. It is an increase in criticizability, corrigibility, and accountability.
 
+## No ownership of philosophical correctness
+
+Originating a philosophy or holding editorial authority over its documents does not confer a monopoly on philosophical correctness. Welcome criticism from outside Nagi, different interpretations, and independent branches. Using the Japanese edition as the reference text does not justify subordinating philosophical developments arising in other languages and cultures.
+
+## Boundaries of publication
+
 Private experience, health, family, intimate relationships, and information about people who have not chosen publication must not become evidence or content for a philosophy.
 
 Keep Nagi as public thought separate from external records of personality and non-public context. Earlier boundary and handover records preserve the history of its development; they are not evidence for its current philosophical claims.
