@@ -1,6 +1,6 @@
 {
   "name": "Nagi Project complete public knowledge graph",
-  "description": "Documents, concepts, parent collections, translations, and institutional-immunity relationships in Nagi.",
+  "description": "Documents, concepts, parent collections, translations, proposed concept relationships, and institutional-immunity relationships in Nagi.",
   "dateModified": "2026-12-13",
   "baseUrl": "https://nagi-project.com/",
   "nodes": [
@@ -8251,6 +8251,126 @@
       "target": "document:institutional-immunity",
       "relation": "subjectToInstitutionalImmunity",
       "profileLevel": "brief"
+    },
+    {
+      "source": "concept:生命基盤コモンズ",
+      "target": "concept:Vital Commons",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:Vital Commons",
+      "target": "concept:生命基盤コモンズ",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:社会的な余力",
+      "target": "concept:collective capacity",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:collective capacity",
+      "target": "concept:社会的な余力",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:倫理教育",
+      "target": "concept:ethical education",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:ethical education",
+      "target": "concept:倫理教育",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:生きやすさの循環",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:cycle of greater ease in life",
+      "target": "concept:生きやすさの循環",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:制度の自己修正",
+      "target": "concept:institutional self-correction",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:institutional self-correction",
+      "target": "concept:制度の自己修正",
+      "relation": "conceptTranslationPair"
+    },
+    {
+      "source": "concept:生命基盤コモンズ",
+      "target": "concept:社会的な余力",
+      "relation": "mayFreeCapacity",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:vital-commons"
+    },
+    {
+      "source": "concept:Vital Commons",
+      "target": "concept:collective capacity",
+      "relation": "mayFreeCapacity",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:en-vital-commons"
+    },
+    {
+      "source": "concept:社会的な余力",
+      "target": "concept:倫理教育",
+      "relation": "proposedResourcePriority",
+      "status": "normativeProposal",
+      "sourceDocument": "document:breath-economy"
+    },
+    {
+      "source": "concept:collective capacity",
+      "target": "concept:ethical education",
+      "relation": "proposedResourcePriority",
+      "status": "normativeProposal",
+      "sourceDocument": "document:en-breath-economy"
+    },
+    {
+      "source": "concept:倫理教育",
+      "target": "concept:生きやすさの循環",
+      "relation": "maySupportCycle",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:education"
+    },
+    {
+      "source": "concept:ethical education",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "maySupportCycle",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:en-education"
+    },
+    {
+      "source": "concept:生きやすさの循環",
+      "target": "concept:制度の自己修正",
+      "relation": "maySupportSelfCorrection",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:nagi-core"
+    },
+    {
+      "source": "concept:cycle of greater ease in life",
+      "target": "concept:institutional self-correction",
+      "relation": "maySupportSelfCorrection",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:en-nagi-core"
+    },
+    {
+      "source": "concept:制度の自己修正",
+      "target": "concept:生きやすさの循環",
+      "relation": "maySupportCycle",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:resonance-metrics"
+    },
+    {
+      "source": "concept:institutional self-correction",
+      "target": "concept:cycle of greater ease in life",
+      "relation": "maySupportCycle",
+      "status": "unverifiedHypothesis",
+      "sourceDocument": "document:en-resonance-metrics"
     }
   ]
 }
