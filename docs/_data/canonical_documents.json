@@ -588,10 +588,10 @@
         "culture",
         "breath-economy",
         "institutional-immunity",
+        "vital-commons",
         "memory-consent",
         "play-and-structure",
-        "breath-assembly",
-        "vital-commons"
+        "breath-assembly"
       ],
       "central_proposal": 2,
       "parent": "home",
@@ -1031,10 +1031,10 @@
       ],
       "related": [
         "en-home",
+        "en-vital-commons",
         "en-memory-and-consent",
         "en-culture",
         "en-breath-assembly",
-        "en-vital-commons",
         "en-freedom-and-dissent",
         "education"
       ],
@@ -1736,6 +1736,8 @@
       "topics": [],
       "related": [
         "en-home",
+        "en-vital-commons",
+        "en-education",
         "en-ethics-of-social-infrastructure",
         "en-declaration",
         "en-compass-and-resonant-democracy",
@@ -2472,6 +2474,7 @@
         "en-freedom-and-dissent",
         "en-transition-and-crisis",
         "en-institutional-immunity",
+        "en-education",
         "en-future-social-philosophy",
         "en-governance-and-safety",
         "en-nagi-ai-charter"
@@ -3324,6 +3327,8 @@
         "philosophy-background",
         "institutional-design",
         "state-public-spheres",
+        "vital-commons",
+        "education",
         "social-infrastructure-ethics"
       ],
       "central_proposal": null,
@@ -4434,7 +4439,8 @@
         "state-public-spheres",
         "transition-crisis",
         "population-power",
-        "institutional-immunity"
+        "institutional-immunity",
+        "education"
       ],
       "central_proposal": 1,
       "parent": "home",
