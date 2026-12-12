@@ -86,6 +86,7 @@ Add the following to the twenty-minute path.
 ### State and public spheres
 
 - [The State as Revisable Public Functions](state_and_public_spheres.html)
+- [Separating Population from Power](population_and_power.html)
 - [Vital Commons](vital_commons.html)
 - [Freedom, Dissent, and Exit](freedom_and_dissent.html)
 - [Transition and Crisis Design](transition_and_crisis.html)
@@ -135,7 +136,7 @@ These pages include metaphor and personal philosophical origins. They do not pre
 2. Read the Japanese reference overview and maintained institutional chapters.
 3. Test finance, law, resource limits, geopolitics, emergencies, exclusion, and failure independently rather than relying only on Nagi's own FAQ.
 4. Use [Re-breathing and Public Continuity](rebreathing_and_public_continuity.html) to understand correction and public change.
-5. Consult the Japanese [external-resource ledger](../links.html) for comparison with official and research sources.
+5. Consult the [external resource ledger](links.html) for comparison with official and research sources.
 
 Nagi does not claim independent academic validation or a completed empirical social system. Archived AI evaluations, ritual records, handover notes, and superseded pages are not current doctrine or independent evidence.
 

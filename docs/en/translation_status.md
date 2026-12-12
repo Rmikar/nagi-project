@@ -51,6 +51,9 @@ The dates in the generated registry indicate review status; they are not proof o
 
 ## Other maintained English chapters
 
+- [Separating Population from Power](population_and_power.html) — a research hypothesis, not a settled answer
+- [External Resource Ledger](links.html) — comparison and criticism
+
 The complete generated registry, [English LLM guide](llms.txt), and [English full text](llms-full.txt) list every indexable English page with its current status. This page does not duplicate that list by hand.
 
 ## Historical and superseded pages
