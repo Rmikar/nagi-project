@@ -419,7 +419,7 @@ Source: https://nagi-project.com/en/vital_commons.html
 Status: current
 Type: institutional-economic-proposal
 Role: Institutional and economic proposal
-Updated: 2026-11-13
+Updated: 2026-12-12
 Summary: Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.
 
 
@@ -488,7 +488,10 @@ Redundancy is not waste to be optimized away. It is part of the material cost of
 
 Energy and water systems shape every other part of life. Their ownership can turn price, disconnection, blockade, or territorial control into a direct command over people.
 
-Nagi therefore separates the right to basic access from payment capacity, political loyalty, and status. Local systems diversify generation, storage, purification, repair, and supply routes while connecting to wider mutual aid.
+Nagi therefore separates the right to basic access from payment capacity, political loyalty, and status.
+
+Unconditional access means that eligibility for survival is not conditional; it does not imply unlimited resources. Allocation during shortages follows [Transition and Crisis Design](transition_and_crisis.html), considering need, urgency, harm, and alternatives, with publicly explainable reasons and review.
+ Local systems diversify generation, storage, purification, repair, and supply routes while connecting to wider mutual aid.
 
 Usage and scarcity still require observation. The observed object is flow, equipment, reserves, loss, and ecological capacity—not a moral ranking of individuals.
 
@@ -1897,7 +1900,7 @@ Source: https://nagi-project.com/en/experiment_v0.1.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's practice of trying ideas on a small scale near everyday life, protecting freedom, consent, exit, and repair while learning from what happens.
 
 
@@ -1914,6 +1917,26 @@ Nagi experiments are practices for trying things on a small scale near everyday 
 - Do not disadvantage people who leave midway.
 - Receive opposition and anxiety, and review the practice.
 - Provide a safe route for people affected to seek consultation and raise objections.
+
+## Institutional Immunity plan
+
+Before an experiment begins, prepare a publicly explainable plan for Institutional Immunity alongside its success criteria.
+
+- What is the worst plausible case?
+- What harms could arise through malice, good intentions, optimization, or time?
+- How might nonparticipants and people who find it difficult to speak be affected?
+- Who detects anomalies and who verifies them independently?
+- Under what conditions can the experiment be paused, and by whom?
+- When does a pause expire automatically, and who reviews its continuation?
+- Who provides remedy if harm occurs, and how?
+- What would require reduction, reversal, or termination?
+- How are records, data, and participants handled after termination?
+- How are the costs of Institutional Immunity funded?
+- Who checks whether Institutional Immunity itself becomes excessive surveillance or burden?
+
+If its costs cannot be covered, reduce the experiment's scale, duration, data collection, and authority rather than cutting rights protections or human-only routes.
+
+> An experiment that requires cutting Institutional Immunity costs in order to function is not ready to begin.
 
 ## What can be tried
 
@@ -1936,6 +1959,7 @@ An experiment does not exist merely to continue. Before it begins, decide what w
 > Nagi experiments do not exist to prove that Nagi is right.  
 > They exist to find settings that are freer and easier to breathe in.
 
+→ [Institutional Immunity](institutional_immunity.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
 → [Memory, Consent, and the Right to Forget](memory_and_consent.html)  
 → [Observe, Loosen, Connect](observe_loosen_connect.html)  
@@ -1987,7 +2011,7 @@ Source: https://nagi-project.com/en/freedom_and_dissent.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: The safeguards that keep Nagi's centerless structures from turning resonance into conformity or a condition for basic life.
 
 
@@ -1995,13 +2019,15 @@ Summary: The safeguards that keep Nagi's centerless structures from turning reso
 
 Nagi values Non-Ownership, Resonance, and Breathing. But the moment resonance is compelled, it is no longer resonance.
 
-This document sets the safe ground that must come before Nagi's institutions, AI, economy, and experiments.
+This document sets the safe ground that must come before Nagi's institutions, AI, economy, culture, and experiments.
 
 ## 1. Basic Breath is unconditional
 
 Access to food, housing, health care, education, communication, and culture must not be tied to evaluation, resonance, contribution, participation rate, AI use, or agreement with a philosophy.
 
 No one should have to disclose their emotions or private life in order to receive support. Declining AI or declining a community must not make basic life more precarious.
+
+Unconditional access means that eligibility for survival is not conditional; it does not imply unlimited resources. Allocation during shortages follows [Transition and Crisis Design](transition_and_crisis.html), considering need, urgency, harm, and alternatives, with publicly explainable reasons and review.
 
 ## 2. The right to dissonance
 
@@ -2015,33 +2041,50 @@ People may leave AI conversations, data collection, ledger records, resonance me
 
 Leaving is neither failure nor betrayal. It must not endanger a person's housing, health care, education, or dignity.
 
-## 4. Freedom not to be observed
+Formal exit procedures are insufficient if excessive costs, time, explanation, reputational loss, or disadvantages in daily life make exit impracticable.
+
+## 4. Freedom to step down from expected roles
+
+No one is fixed in a role by birth, family, lineage, locality, culture, occupation, achievement, popularity, or community expectations.
+
+Even a long-standing cultural role or one whose continuation many people desire must not be forced on a particular person. Declining it, stepping down, or choosing another life must not be treated as betrayal, irresponsibility, or destruction of culture.
+
+> The wishes of the many cannot own one person's life.
+
+Where society wants a role to continue, protect the person's explicit consent, withdrawal, resignation, private life, and safety. Leaving a role must not damage their livelihood, family relationships, dignity, or social participation.
+
+Power can constrain not only those subject to it but also those who hold it, by binding them to expectations, responsibility, and irreplaceability. Limiting power therefore also means allowing its holders to be replaced rather than deified or fixed in place. This does not erase the harms caused by exercising power or the asymmetry of responsibility.
+
+## 5. Freedom not to be observed
 
 There is value in allowing emotions, bodies, conversations, movement, relationships, and creative work to remain unobserved.
 
-Observation is permitted only when it is purpose-limited, minimal, explicitly consented to, revocable, accompanied by alternative routes, time-limited, and externally auditable. Emotion inference and voice or facial analysis must not become permanent merely because they are convenient.
+Routine observation is permitted only when it is purpose-limited, minimal, explicitly consented to, revocable, accompanied by alternative routes, time-limited, and externally auditable. Emotion inference and voice or facial analysis must not become permanent merely because they are convenient.
 
-## 5. Freedom to refuse AI
+Exceptional observation without consent is limited to cases necessary under applicable law to protect life, safety, or others’ rights. It requires necessity, proportionality, minimal scope, time limits, independent review, challenge, and remedy. Follow [Institutional Immunity](institutional_immunity.html) and [Transition and Crisis Design](transition_and_crisis.html); do not turn exceptions into routine surveillance.
+
+## 6. Freedom to refuse AI
 
 People are free not to use AI, to choose another AI, to consult only people, to choose an offline route, and to access, export, delete, or withhold their records.
 
 People who do not use AI must not be treated as uncooperative or less capable of understanding.
 
-## 6. The right to explanation, challenge, and review
+## 7. The right to explanation, challenge, and review
 
 Systems that affect people's opportunities, resources, records, or reputations must provide understandable reasons.
 
 People may know what information was used, offer another interpretation, request independent review, and seek correction, suspension, or remedy when an error or harm has occurred.
 
-## 7. Principles that re-breathing cannot weaken
+## 8. Principles that re-breathing cannot weaken
 
-Nagi continues to change. But freedom, dignity, exit, non-observation, and the protection of dissent must not be reduced in the name of updating.
+Nagi continues to change. But freedom, dignity, exit, non-observation, dissent, and freedom to step down from roles must not be reduced in the name of updating.
 
-Updates may only strengthen these protections.
+Updates are intended to strengthen these protections. Their concrete methods and criteria remain open to reconsideration as times change. Where rights conflict, coordinate them through necessity, proportionality, challenge, and independent review. Preserving a particular method of protection is not an end in itself.
 
-These principles apply not only to AI, but to social systems generally: institutions, platforms, markets, media, organizations, and public systems that shape people's choices and relationships.
+These principles apply not only to AI, but to social systems generally: institutions, platforms, markets, media, cultural roles, organizations, and public systems that shape people's choices and relationships.
 
-> Because there is freedom not to resonate, resonance can be real.
+> Because there is freedom not to resonate, resonance can be real.  
+> Because there is freedom not to accept a role, inheritance does not own people.
 
 → [Memory, Consent, and the Right to Forget](memory_and_consent.html)  
 → [Nagi AI Charter](nagi_ai_charter.html)  
@@ -2300,7 +2343,7 @@ Source: https://nagi-project.com/en/glossary.html
 Status: current
 Type: glossary
 Role: Canonical terminology
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary.
 
 
@@ -2310,7 +2353,7 @@ This glossary gives stable English readings for Nagi's central terms. It is not 
 
 ## Nagi (凪)
 
-Literally, a calm sea or a lull in the wind. In this project, Nagi is not stillness as passivity. It is a condition in which many lives can breathe without one force taking over the whole field.
+Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to build a society where people can live with greater ease. Through Non-Ownership, Resonance, and Breathing, it loosens monopoly and domination and keeps social arrangements open to reconsideration and revision as times change.
 
 ## Non-Ownership (非所有)
 
@@ -2352,6 +2395,24 @@ Re-breathing is not merely adding functions or expanding systems. It also means 
 
 The social ground that must not depend on reputation, participation, contribution, ideological agreement, or AI use: access to food, housing, health care, education, communication, and culture.
 
+Basic Breath may be realized through public services, direct access to goods, local support, or cash. Unconditional eligibility does not imply unlimited resources.
+
+## Vital Commons (生命基盤コモンズ)
+
+A proposal to organize energy, water, staple food, health care, shelter, sanitation, and communication as non-owned public foundations of life, rather than instruments of control over survival. People and local institutions set purposes, accountability, allocation rules, and objection procedures. Optional public-interest AI may support equipment, production, and supply without owning the commons, managing human worth, or deciding access rights as final authority.
+
+## Consent to memory (記憶への同意)
+
+Explain the purpose, scope, and duration of personal records and enable access, correction, deletion, portability, and withdrawal of consent. Silence and past consent are not permanent permission.
+
+## Cultural Co-Growth (文化的共育)
+
+People learn together through culture, experience, and critique without fixing who teaches and who learns. AI participation does not make AI central or mandatory.
+
+## Canonical, supplementary, and archived documents (正本・補遺・アーカイブ)
+
+Canonical texts take precedence when reading current Nagi. Supplements add practices, examples, and editorial methods without replacing canonical texts. Archives preserve earlier stages, not automatic evidence of current claims.
+
 ## Centerless Structures (中心なき構造)
 
 A way of understanding society, culture, cities, states, and AI as layered and distributed realities rather than objects fully owned or directed from a single center.
@@ -2392,7 +2453,7 @@ Source: https://nagi-project.com/en/institutional_design.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Nagi's institutional approach: begin close to everyday life, give decisions reasons and review, preserve alternatives and consultation, and connect places only where solidarity is needed.
 
 
@@ -2403,6 +2464,53 @@ Nagi's institutions begin close to everyday life.
 Every decision should have reasons, a point of review, alternative routes, and a place to seek advice. Systems that affect daily life are not entrusted to one AI or one organization alone.
 
 Nagi preserves differences among places and connects them in solidarity only where connection is needed.
+
+## 1. Value does not require preserving an institution
+
+Distinguish the value of traditions, memories, skills, and relationships from the structures that sustain them. Value does not justify preserving status, privileges, power, duties, or exclusion. Structures are means and must remain changeable, reducible, divisible, transferable, and terminable.
+
+## 2. Victory does not own the rules of the next contest
+
+Competition, achievement, recognition, and reward may remain. But success does not entitle winners to control future entry, evaluation, resources, information, successors, or dissent. Market winners, elected majorities, experts, popular platforms, and successful public contractors must not convert temporary advantage into permanent control. Separate rule-making, participation, assessment, and audit; protect new entry, challenge, retrying, and exit.
+
+## 3. Do not convert cultural value into status or vested interests
+
+Respect cultural history, inheritance, and symbolic roles without granting hereditary privilege, higher human worth, permanent priority in public decisions, exclusive access to public resources, immunity from criticism, or a monopoly on representing a culture.
+
+## 4. Public roles are not private property
+
+Entrusted positions, powers, budgets, information, facilities, names, and certification are not the private property of their holders. Do not allow holders simultaneously to determine their own necessity, budgets, successors, competitors' entry conditions, auditors, and whether their institutions may end.
+
+## 5. Inheritance does not override individual freedom
+
+Intergenerational continuity has value, but no one is born to sustain a culture or institution. Protect the freedom to decline inheritance, step down, separate private life from a role, choose another life, change the method of inheritance, or end it.
+
+## 6. The wishes of the many cannot own one person's life
+
+Good intentions and public expectations can exert coercion even where formal resignation is possible. Public opinion may shape institutions or favor a cultural role's continuation, but cannot force a particular person to perform it. Protect livelihood, dignity, safety, and family relationships after refusal, resignation, or exit.
+
+## 7. Beneficiaries must not alone decide whether vested arrangements continue
+
+Specify purposes and values, scope of powers, distribution of benefits and burdens, expiry and review, renewed authorization, reduction or termination, conflicts of interest, independent review and objections, and how rights, records, and resources transition afterward.
+
+Include people disadvantaged or excluded by the institution, future bearers of its burdens, and potential new participants in its evaluation.
+
+## 8. Evaluate institutions through their worst potential uses, not only their best operators
+
+Ask how winners might entrench advantages, beneficiaries prolong institutions, majorities impose roles, cultural respect become immunity from criticism, expertise become monopoly, temporary exceptions become permanent, exit become impractical, and oversight itself become a vested interest. [Institutional Immunity](institutional_immunity.html) develops the mechanisms for detecting harm, pausing, remedy, revision, reduction, and termination.
+
+## 9. Institutions cycle through four functions
+
+- **Decide:** [Resonant Democracy](compass_and_resonant_democracy.html) and [Breath Assembly](breath_assembly.html) make necessary shared decisions while preserving dissent, silence, refusal, and exit.
+- **Limit power:** [Trust and Governance](trust.html) and [The Ethics of Social Systems](ethics_of_social_infrastructure.html) keep coordination, success, expertise, and cultural value from becoming domination.
+- **Detect failure, stop harm, and provide remedy:** [Institutional Immunity](institutional_immunity.html) distributes detection, verification, protection, remedy, and learning; overseers are themselves reviewable and replaceable.
+- **Learn from crises and experiments:** [Transition and Crisis Design](transition_and_crisis.html) and [Nagi Experiments](experiment_v0.1.html) support small trials, reversal, recovery, and learning in ordinary and emergency circumstances.
+
+## 10. An institution's success is not its continued existence
+
+Institutions may change when smaller, freer, less harmful methods protect the values they were meant to serve. They may be reduced, transferred, or ended when their role is complete.
+
+What Nagi protects is not the life of institutions, but human dignity, room for different people to live, and the possibility of passing on culture and creativity without domination. Institutions do not exist to complete a final answer.
 
 → [Breath Assembly Protocol](breath_assembly.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
@@ -2765,7 +2873,7 @@ Source: https://nagi-project.com/en/nagi_ai_charter.html
 Status: current
 Type: ai-governance
 Role: AI boundary and governance
-Updated: 2026-09-24
+Updated: 2026-12-12
 Summary: The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter.
 
 
@@ -2801,6 +2909,22 @@ The Charter may be changed only through a process that includes affected people,
 
 ---
 
+## Standards for social implementation — Comparison, audit, and correction rather than perfect intelligence
+
+AI ethics is not a single finished answer for all times. What society considers fair or appropriate may change through experience and discussion while retaining a shared floor of rights. Nagi does not design society around the arrival of a perfectly good AI.
+
+When tasks currently performed by people are delegated to AI, compare actual human operations with AI operations in legal compliance, quality of judgment, fairness, occurrence of harm, and remedy. **The expectation is not moral infallibility but at least equivalent, preferably better, ethical performance in practice.** This is not permission to reproduce unjust discrimination or rights violations in human operations.
+
+AI can replicate judgments rapidly and widely, changing the scale of harm from the same error. Not requiring ethical perfection is no reason to weaken safety. Strengthen evaluation, limits on authority, records, independent audit, challenge, suspension, and remedy in proportion to impact.
+
+AI may discover problems, make proposals, and help individuals collaborate. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. Capability alone does not justify authority. Delegated powers remain reviewable and revocable; AI alone does not settle final decisions concerning basic rights or human dignity.
+
+> **Rather than waiting for perfect intelligence, cultivate intelligence and institutions that can be corrected.**
+
+→ [Future Social Design Principles](future_social_design_principles.html)
+
+---
+
 ## Article 1. AI does not become the center
 
 AI does not become a hub that gathers all social information, conversations, or emotions. Different AIs, human-only routes, and local arrangements remain alongside one another so that they can substitute for and examine one another.
@@ -2830,6 +2954,16 @@ AI may advise, translate, explain, organize issues, and offer counter-hypotheses
 - definitive claims about an individual's danger or eligibility.
 
 High-impact decisions require human responsibility, publicly explainable reasons, independent review, and routes for remedy.
+
+### People and local institutions remain responsible for Vital Commons; AI is optional assistance
+
+People and local institutions set purposes, minimum guarantees, allocation principles, accountability, objections, and remedies. Where chosen, AI may support forecasting, maintenance, production, and supply coordination for energy, water, staple food, health care, and logistics at scale, and automate selected operations.
+
+AI not being the final decision-maker does not require people to operate every piece of equipment step by step. Routine control and coordination can be extensively automated.
+
+AI does not own the foundations of life or become a sovereign deciding who receives life-sustaining support. People and public spheres determine minimum guarantees, allocation principles, suspension criteria, objections, and remedy.
+
+AI primarily handles equipment, flows, inventories, production processes, and supply networks, not people's personalities, beliefs, emotions, or cooperativeness.
 
 ## Article 5. People may receive explanations and raise objections
 
@@ -3026,7 +3160,7 @@ Source: https://nagi-project.com/en/nagi_os.html
 Status: current
 Type: philosophical-context
 Role: Philosophical context
-Updated: 2026-11-13
+Updated: 2026-12-12
 Summary: An explanatory model of Nagi as a shared foundation for plural social philosophies and ways of life, grounded in Vital Commons, basic rights, exit, Resonant Democracy, and Institutional Immunity.
 
 
@@ -3077,6 +3211,14 @@ At least six conditions are required for different ways of life to coexist.
    Severe harm can be paused; survival is restored first; victims receive remedy; and institutions can be revised, reduced, divided, replaced, or ended.
 
 These conditions are not an ideological compatibility test. Belief, expression, and voluntary practice remain protected. Yet no label—market, tradition, culture, security, or public interest—automatically entitles an institution to take away another person's survival or rights.
+
+### Do not prescribe one form of freedom
+
+Making life easier in each person's own way is not the same as simply maximizing everyone’s number of choices or degree of freedom. Some people prefer deciding more for themselves; others find security and flourish through commitments, discipline, delegation, or roles they freely choose. **Do not steer people into ways of life they do not want in the name of freeing them.**
+
+Even supposedly self-chosen constraints can become coercive through dependency, information asymmetry, disadvantages in daily life, or burdens on third parties. Confirm the person's wishes, preserve practical routes for objection, review, and exit, and consider whether costs are imposed on people who did not consent.
+
+Society's purpose is not to bring everyone closer to someone’s model of a good person. It is to let different people choose ways of life that fit them and coordinate necessary shared conditions. The language of good, evil, and ethics is also a tool for coexistence, open to reconsideration in light of effects and outcomes.
 
 ## 3. Three social models that could operate at the same time
 
@@ -3312,7 +3454,7 @@ Source: https://nagi-project.com/en/non_ownership.html
 Status: current
 Type: institutional-economic-proposal
 Role: Institutional and economic proposal
-Updated: 2026-12-01
+Updated: 2026-12-12
 Summary: Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.
 
 
@@ -3324,7 +3466,9 @@ What it questions is the point at which land, knowledge, culture, foundational t
 
 ## What is protected
 
-Private life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.
+Bodies, private life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.
+
+Non-Ownership is not a principle for taking away a secure home, one's body, or one's memories.
 
 ## What is opened
 
@@ -3342,6 +3486,14 @@ Institutional design should not collapse the following questions into one:
 Personal belongings and the personal dimension of creative work may be privately owned and passed to a chosen recipient when doing so does not impair others' basic access. Shared reserves, allocation authority, and public infrastructure may have stewards, but they should not become personal property or be inherited at private discretion. Water, food, housing, healthcare, and other foundations of life require stable access for individuals independently of who maintains them. Operations with high public impact or specialized requirements may require qualification and authorization, but that authorization does not become ownership or a private right to appoint the next operator.
 
 > Whether something may be owned, inherited, guaranteed for use, or entrusted for operation are separate questions.
+
+## The foundations of life are not owned
+
+Water, energy, staple food, health care, communication, sanitation, and other foundations that determine survival are not property of individuals, companies, states, localities, or AI.
+
+Non-Ownership does not remove responsibility. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
+
+AI may operate the foundations of life within its delegated scope, but does not own them or independently decide access rights.
 
 ## Roles
 
@@ -3856,7 +4008,7 @@ Source: https://nagi-project.com/en/state_and_public_spheres.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-08-12
+Updated: 2026-12-12
 Summary: How Nagi separates survival, rights, administration, culture, safety, law, redistribution, and coordination into revisable public spheres instead of making the state an end.
 
 
@@ -3946,6 +4098,27 @@ It asks which functions protect dignity, survival, culture, freedom, and broad c
 
 This chapter is not a completed constitutional model. It keeps the state open as a question that must be answered through rights, evidence, historical learning, small trials, Institutional Immunity, and the voices of affected people.
 
+---
+
+## 9. Public-interest journalism — Begin with the necessary functions, not the shape of the organization
+
+Democracy and disaster response need public-interest journalism that profitability or popularity alone may not sustain.
+
+Continuous reporting on elections, policy, disasters, localities, and international affairs, delivered in verifiable form, can support public spheres. Its necessity does not justify preserving existing broadcasters, every program, channel, or budget unchanged.
+
+Distinguish public-interest journalism from entertainment, sport, culture, education, and archives, and examine the necessity, providers, costs, and public value of each.
+
+At minimum:
+
+- Keep editorial decisions independent of governments, parties, advertisers, and any single funder.
+- Make sources, evidence, distinctions between facts and interpretation, and correction histories visible, consistent with source protection.
+- Do not cut continuous reporting in unprofitable areas or during disasters solely because of audience ratings.
+- Disclose budgets and costs and regularly consider reduction, division, transfer, or termination in light of purpose.
+- Use multiple routes—web, radio, data, alerts, accessible formats—rather than treating television itself as the goal.
+- Do not concentrate operation, appointment, audit, and complaints in one authority.
+
+> The necessity of public-interest journalism is not the same as the necessity of preserving the current broadcasting organization at its current size.
+
 → [Governance and Safety](governance_and_safety.html)  
 → [Freedom, Dissent, and Exit](freedom_and_dissent.html)  
 → [Institutional Immunity](institutional_immunity.html)
@@ -3959,7 +4132,7 @@ Source: https://nagi-project.com/en/technical/foundation_v1.html
 Status: current
 Type: technical-foundation
 Role: Technical foundation
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.
 
 
@@ -4000,6 +4173,21 @@ A record does not always increase trust. Records are separated by purpose.
 - **Public audit records**: Retain only what is necessary for institutional accountability.
 
 The freedom to decide what not to retain takes priority over recording everything.
+
+### Separating proof from personal data (design note)
+
+Protecting personal information does not require putting raw data on a shared ledger. Nagi distinguishes **storage of personal data** from **proof of the facts that need to be verified**.
+
+- Raw data: keep it in a person's own vault, with a specialist credential issuer, or a combination of the two, with limited purpose and retention.
+- Proof: provide signed evidence only of facts needed by the recipient, such as age, qualifications, residence, or contract status.
+- Status: enable checking validity, revocation, and renewal without exposing reasons or life histories.
+- Audit: enable review of who attested to what, and under which rules revocation occurred.
+
+If blockchains or distributed ledgers are used, limit them to signer registration, tamper detection, proof status, and audit clues. **Do not record raw personal information, private keys, or detailed usage histories directly; a ledger does not automatically guarantee confidentiality, consent, or access control.**
+
+Personal storage may reduce concentrated breaches but entails lost keys, device failure, inheritance, and recovery burdens. Specialist institutions may consolidate operational costs but can become centers of surveillance, exclusion, monopoly, or single points of failure. Hybrid arrangements may also create gaps in accountability.
+
+The storage custodian is therefore not fixed. Compare designs including recovery, correction, deletion, revocation, challenge, replacement of credential issuers, removal of malicious issuers, and human-only alternatives.
 
 ## 4. Boundaries for AI and automation
 

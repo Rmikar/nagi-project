@@ -2440,12 +2440,12 @@
     },
     {
       "source": "document:en-vital-commons",
-      "target": "document:en-institutional-immunity",
+      "target": "document:en-transition-and-crisis",
       "relation": "relatedTo"
     },
     {
       "source": "document:en-vital-commons",
-      "target": "document:en-transition-and-crisis",
+      "target": "document:en-institutional-immunity",
       "relation": "relatedTo"
     },
     {
@@ -4274,6 +4274,11 @@
     },
     {
       "source": "document:en-experiment-v0.1",
+      "target": "document:en-institutional-immunity",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-experiment-v0.1",
       "target": "document:en-transition-and-crisis",
       "relation": "relatedTo"
     },
@@ -4340,6 +4345,16 @@
     {
       "source": "document:en-freedom-and-dissent",
       "target": "document:en-governance-and-safety",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-freedom-and-dissent",
+      "target": "document:en-transition-and-crisis",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-freedom-and-dissent",
+      "target": "document:en-institutional-immunity",
       "relation": "relatedTo"
     },
     {
@@ -4529,7 +4544,27 @@
     },
     {
       "source": "document:en-institutional-design",
+      "target": "document:en-institutional-immunity",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-institutional-design",
+      "target": "document:en-compass-and-resonant-democracy",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-institutional-design",
       "target": "document:en-breath-assembly",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-institutional-design",
+      "target": "document:en-trust",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-institutional-design",
+      "target": "document:en-ethics-of-social-infrastructure",
       "relation": "relatedTo"
     },
     {
@@ -4539,7 +4574,7 @@
     },
     {
       "source": "document:en-institutional-design",
-      "target": "document:en-trust",
+      "target": "document:en-experiment-v0.1",
       "relation": "relatedTo"
     },
     {
@@ -4705,6 +4740,11 @@
     {
       "source": "document:en-nagi-ai-charter",
       "target": "document:en-ai-index",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-ai-charter",
+      "target": "document:en-future-social-design-principles",
       "relation": "relatedTo"
     },
     {
@@ -5903,6 +5943,11 @@
     {
       "source": "document:freedom-dissent-exit",
       "target": "document:state-public-spheres",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:freedom-dissent-exit",
+      "target": "document:transition-crisis",
       "relation": "relatedTo"
     },
     {

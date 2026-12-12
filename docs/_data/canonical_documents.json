@@ -1114,12 +1114,13 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's practice of trying ideas on a small scale near everyday life, protecting freedom, consent, exit, and repair while learning from what happens.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-governance-and-safety",
+        "en-institutional-immunity",
         "en-transition-and-crisis",
         "en-memory-and-consent",
         "en-observe-loosen-connect",
@@ -1131,9 +1132,9 @@
       "translation_of": "experiment",
       "translation": "experiment",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-07-13",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-free-competition",
@@ -1176,12 +1177,14 @@
       "role": "Governance and safeguards",
       "summary": "The safeguards that keep Nagi's centerless structures from turning resonance into conformity or a condition for basic life.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-governance-and-safety",
+        "en-transition-and-crisis",
+        "en-institutional-immunity",
         "en-memory-and-consent",
         "en-nagi-ai-charter",
         "en-ethics-of-social-infrastructure",
@@ -1192,9 +1195,9 @@
       "translation_of": "freedom-dissent-exit",
       "translation": "freedom-dissent-exit",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
-      "source_last_updated": "2026-11-25",
-      "translation_needs_review": true
+      "translation_last_reviewed": "2026-12-12",
+      "source_last_updated": "2026-12-12",
+      "translation_needs_review": false
     },
     {
       "id": "en-future-social-design-principles",
@@ -1303,7 +1306,7 @@
       "role": "Canonical terminology",
       "summary": "Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1316,9 +1319,9 @@
       "translation_of": "glossary",
       "translation": "glossary",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
-      "source_last_updated": "2026-08-13",
-      "translation_needs_review": true
+      "translation_last_reviewed": "2026-12-12",
+      "source_last_updated": "2026-12-12",
+      "translation_needs_review": false
     },
     {
       "id": "en-governance-and-safety",
@@ -1485,15 +1488,19 @@
       "role": "Governance and safeguards",
       "summary": "Nagi's institutional approach: begin close to everyday life, give decisions reasons and review, preserve alternatives and consultation, and connect places only where solidarity is needed.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-governance-and-safety",
+        "en-institutional-immunity",
+        "en-compass-and-resonant-democracy",
         "en-breath-assembly",
-        "en-transition-and-crisis",
         "en-trust",
+        "en-ethics-of-social-infrastructure",
+        "en-transition-and-crisis",
+        "en-experiment-v0.1",
         "institutional-design"
       ],
       "central_proposal": null,
@@ -1501,9 +1508,9 @@
       "translation_of": "institutional-design",
       "translation": "institutional-design",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-07-18",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-institutional-immunity",
@@ -1654,12 +1661,13 @@
       "role": "AI boundary and governance",
       "summary": "The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter.",
       "language": "en",
-      "last_updated": "2026-09-24",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
       "related": [
         "en-ai-index",
+        "en-future-social-design-principles",
         "en-ethics-of-social-infrastructure",
         "en-freedom-and-dissent",
         "en-technical-foundation-v1",
@@ -1670,9 +1678,9 @@
       "translation_of": "ai-charter",
       "translation": "ai-charter",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-09-24",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-10-30",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-nagi-ai-principles",
@@ -1746,7 +1754,7 @@
       "role": "Philosophical context",
       "summary": "An explanatory model of Nagi as a shared foundation for plural social philosophies and ways of life, grounded in Vital Commons, basic rights, exit, Resonant Democracy, and Institutional Immunity.",
       "language": "en",
-      "last_updated": "2026-11-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1838,7 +1846,7 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies.",
       "language": "en",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1853,7 +1861,7 @@
       "translation_of": "non-ownership",
       "translation": "non-ownership",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-01",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-12-01",
       "translation_needs_review": false
     },
@@ -2167,7 +2175,7 @@
       "role": "Governance and safeguards",
       "summary": "How Nagi separates survival, rights, administration, culture, safety, law, redistribution, and coordination into revisable public spheres instead of making the state an end.",
       "language": "en",
-      "last_updated": "2026-08-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2205,7 +2213,7 @@
       "role": "Technical foundation",
       "summary": "Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.",
       "language": "en",
-      "last_updated": "2026-07-12",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -2222,9 +2230,9 @@
       "translation_of": "technical-foundation",
       "translation": "technical-foundation",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-07-12",
+      "translation_last_reviewed": "2026-12-12",
       "source_last_updated": "2026-10-29",
-      "translation_needs_review": true
+      "translation_needs_review": false
     },
     {
       "id": "en-technical-tsumugi-network",
@@ -2437,7 +2445,7 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.",
       "language": "en",
-      "last_updated": "2026-11-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2452,8 +2460,8 @@
       ],
       "related": [
         "en-home",
-        "en-institutional-immunity",
         "en-transition-and-crisis",
+        "en-institutional-immunity",
         "en-future-social-philosophy",
         "en-governance-and-safety",
         "en-nagi-ai-charter"
@@ -2464,8 +2472,8 @@
       "translation": "vital-commons",
       "translation_status": "maintained translation",
       "translation_last_reviewed": "2026-08-13",
-      "source_last_updated": "2026-08-13",
-      "translation_needs_review": false
+      "source_last_updated": "2026-12-12",
+      "translation_needs_review": true
     },
     {
       "id": "social-infrastructure-ethics",
@@ -2661,7 +2669,7 @@
       "role": "統治・権利・安全設計",
       "summary": "凪の中心なき構造を守るため、異議、沈黙、拒否、非参加、離脱、役割から降りる自由を保障する原則。",
       "language": "ja",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2680,6 +2688,7 @@
         "institutional-immunity",
         "institutional-design",
         "state-public-spheres",
+        "transition-crisis",
         "breath-assembly",
         "social-infrastructure-ethics"
       ],
@@ -2836,7 +2845,7 @@
       "role": "現行用語の正本",
       "summary": "凪の未来社会思想で使う主要語の現行定義。非所有、共鳴、呼吸、基礎呼吸、共鳴民主主義、AIの任意性、再呼吸などを、人とAIが参照できる形で整理する。",
       "language": "ja",
-      "last_updated": "2026-08-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -4390,7 +4399,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "エネルギー、水、基礎食料、医療、住居、通信を、人と地域が責任を担い、任意の公共AIが補助し得る非所有の生命基盤とする制度構想。生存を労働・資本・国家への服従から切り離す。",
       "language": "ja",
-      "last_updated": "2026-08-13",
+      "last_updated": "2026-12-12",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
