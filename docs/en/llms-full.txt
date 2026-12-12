@@ -266,8 +266,8 @@ Nagi reduces monopoly, waste, excessive occupation, and non-basic mass consumpti
 
 When shortage remains, AI does not rank people by worth. Facts, criteria, responsibility, dissent, urgent review, and the burdens of the decision remain public and revisable.
 
-> **Non-Ownership is the political condition.**  
-> **Sufficient and renewable capacity in the foundations of life is the material condition.**
+> **Non-Ownership is the political condition of the proposed Vital Commons.**  
+> **Sufficient and renewable capacity in the foundations of life is its material condition.**
 
 ---
 
@@ -623,7 +623,7 @@ Source: https://nagi-project.com/en/vital_commons.html
 Status: current
 Type: institutional-economic-proposal
 Role: Institutional and economic proposal
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.
 
 
@@ -742,7 +742,7 @@ When Vital Commons function sufficiently independently of employment and markets
 
 Nagi does not abolish economic activity. It aims to end survival as leverage inside that activity.
 
-## 9. Human work moves from obligation toward culture
+## 9. Free human work from compulsion for survival
 
 Optional automation of selected foundational production does not make human activity unnecessary.
 
@@ -802,8 +802,8 @@ Non-Ownership cannot create food, energy, medicine, or habitable land that does 
 
 Nagi distinguishes two conditions:
 
-> **Non-Ownership is the political condition.**  
-> **Sufficient and renewable capacity in the foundations of life is the material condition.**
+> **Non-Ownership is the political condition of the proposed Vital Commons.**  
+> **Sufficient and renewable capacity in the foundations of life is its material condition.**
 
 Technology, repair, reuse, circulation, reserves, ecological restoration, and mutual aid can increase that capacity. Population, consumption, climate disruption, ecosystems, disaster, and material scarcity can reduce it.
 
@@ -916,7 +916,7 @@ Source: https://nagi-project.com/en/governance_and_safety.html
 Status: current
 Type: topic-index
 Role: Topic guide
-Updated: 2026-09-24
+Updated: 2026-12-13
 Summary: A guide to Resonant Democracy, dissent and exit, Institutional Immunity, crisis design, and limits on AI power so Vital Commons do not become a new form of domination.
 
 
@@ -972,7 +972,7 @@ Emergency powers need a stated purpose, limited scope, time limit, independent r
 
 Nagi governs AI conduct at the boundaries of law and rights rather than treating capability itself as the object of governance. Existing law is the starting point; mismatches are adjusted through concrete cases, legal interpretation, precedent, and targeted legislative change where necessary. See [Future Social Design Principles](future_social_design_principles.html).
 
-[The Nagi AI Charter](nagi_ai_charter.html) is not an AI-specific replacement for existing law. It is an additional internal discipline for Nagi when authority is delegated to AI. It limits AI to an optional, explainable collaborator and prevents AI from making final decisions about human worth, rights, sanctions, basic life, or life-saving care.
+[The Nagi AI Charter](nagi_ai_charter.html) is not an AI-specific replacement for existing law. It is an additional internal discipline for Nagi when authority is delegated to AI. It treats AI as an optional, explainable collaborator. AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
 
 The [Nagi AI Chapter](ai_index.html) leads to documents on memory, measurement, deliberation, technical foundations, plural AI systems, human routes, and manual continuity.
 
@@ -1213,7 +1213,7 @@ Source: https://nagi-project.com/en/ai_index.html
 Status: current
 Type: topic-index
 Role: Topic guide
-Updated: 2026-08-30
+Updated: 2026-12-13
 Summary: A reading guide to AI in Nagi: optional, distributed, explainable, and accountable support that does not score people or make final decisions about rights.
 
 
@@ -1241,7 +1241,7 @@ It is an optional and explainable collaborator that helps people and communities
 
 - AI use is voluntary.
 - AI does not score human worth or emotion.
-- AI does not make final decisions about basic life protections, rights, or sanctions.
+- AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
 - AI proposals include reasons, uncertainty, alternatives, and a route for challenge.
 - Memory is handled only with explicit and revocable consent.
 - Society does not become dependent on one AI or provider.
@@ -2425,7 +2425,7 @@ Source: https://nagi-project.com/en/future_social_design_principles.html
 Status: canonical
 Type: thematic-document
 Role: Thematic document
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning.
 
 
@@ -2436,7 +2436,7 @@ Nagi does not own a finished blueprint for future society.
 
 It places **Non-Ownership, Resonance, and Breathing** at its foundation. But when those principles are extended into institutions, technology, AI, and public life, another layer of judgment is needed so that good ideals do not reverse into new domination.
 
-This document does not add a fourth fundamental principle. It crosses Nagi's [Core](nagi_core.html), [future social philosophy](future_social_philosophy.html), [Freedom, Dissent, and Exit](freedom_and_dissent.html), [Institutional Immunity](institutional_immunity.html), and [AI Charter](nagi_ai_charter.html), and serves as **a design compass between foundational commitments and concrete institutions**.
+This document adds no new principle to the fundamental commitments or the three supporting principles. It crosses Nagi's [Core](nagi_core.html), [future social philosophy](future_social_philosophy.html), [Freedom, Dissent, and Exit](freedom_and_dissent.html), [Institutional Immunity](institutional_immunity.html), and [AI Charter](nagi_ai_charter.html), and serves as **a design compass between foundational commitments and concrete institutions**.
 
 What follows is normative and propositional, not a prediction that fixes the future. It is meant to be reread, corrected, and, if necessary, released in light of new experience, criticism, research, technology, and forms of existence we cannot yet anticipate.
 
@@ -2670,7 +2670,7 @@ Source: https://nagi-project.com/en/glossary.html
 Status: current
 Type: glossary
 Role: Canonical terminology
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary.
 
 
@@ -2684,7 +2684,27 @@ Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to
 
 ## Cycle of Greater Ease in Life (生きやすさの循環)
 
-A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity, and the cycle requires empirical verification.
+A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity. The cycle does not assume continually increasing capacity, and requires empirical verification.
+
+## Fundamental Commitments (根本理念)
+
+Nagi's current highest-order commitments: human dignity and kindness, opportunities for culture and creativity, treating the economy as a means, and continuing to reconsider society in pursuit of lasting ease in life. They guide its three principles and central proposals.
+
+## Three Supporting Principles (三原則)
+
+Non-Ownership, Resonance, and Breathing: principles for design and practice serving the fundamental commitments, rather than the commitments themselves or a fixed institutional blueprint.
+
+## Collective Capacity (社会的な余力)
+
+Time, human capacities, resources, technology, and other capacities society can use without undermining essential maintenance, reserves, or ecological recovery. These are not a single metric, nor merely burdens shifted onto others. Individuals choose how to use their own free time and energy.
+
+## Ethical Education (倫理教育)
+
+Learning that connects knowledge of the world's structures and cycles and the capacity to act upon them with judgments about what matters and what these capacities should serve. It does not seek agreement with a particular philosophy or score individual ethical worth.
+
+## Institutional Breath Index (IBI) (制度呼吸指標)
+
+A bundle of questions in Resonance Metrics for examining ease in life today and the conditions for preserving and reconsidering it in the future. It does not score people, produce a single composite score, or automatically determine resource allocation.
 
 ## Non-Ownership (非所有)
 
@@ -2764,7 +2784,15 @@ Such systems require visible purposes, explanations, contestability, refusal, ex
 
 ## Public AI (公共AI)
 
-AI designed as an accountable, optional, plural public helper—not as a central authority, human-value scorer, or final decision-maker over rights and life conditions.
+Accountable, optional, plural AI serving public purposes. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. It does not score people or settle final decisions about basic rights or survival protections on its own.
+
+## Optional use of AI (AIの任意性)
+
+People can choose whether to use AI. AI does not score human worth, personality, or emotions. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources. Human routes for consultation and challenge remain available.
+
+## Non-participation, dissent, silence, refusal, and exit (非参加・異議・沈黙・拒否・離脱)
+
+Do not presume consent to an institution or community. Protect people's ability to choose how they relate to it. Leaving must not cost basic life protections, dignity, or access to necessary records.
 
 ## Translation note
 
@@ -4417,7 +4445,7 @@ Source: https://nagi-project.com/en/technical/foundation_v1.html
 Status: current
 Type: technical-foundation
 Role: Technical foundation
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.
 
 
@@ -4478,7 +4506,7 @@ The storage custodian is therefore not fixed. Compare designs including recovery
 
 AI may help translate and summarize materials, support accessibility, organize issues, offer counter-hypotheses, and draft explanations.
 
-AI does not score human value or emotion, make final decisions about basic life or rights, or create long-term memory or emotion inference without consent.
+AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources. AI does not create long-term memory or infer emotions without consent.
 
 AI design follows [The Nagi AI Charter](../nagi_ai_charter.html), [Freedom, Dissent, and Exit](../freedom_and_dissent.html), [Memory, Consent, and the Right to Forget](../memory_and_consent.html), and [The Ethics of Social Systems](../ethics_of_social_infrastructure.html).
 

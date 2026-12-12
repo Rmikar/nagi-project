@@ -14,7 +14,7 @@
       "role": "領域別の案内",
       "summary": "凪におけるAIの位置づけを案内する章。AIは任意で、分散的で、説明と異議を支え、人の価値や権利を最終判断しない。",
       "language": "ja",
-      "last_updated": "2026-08-30",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -642,7 +642,7 @@
       "role": "Topic guide",
       "summary": "A reading guide to AI in Nagi: optional, distributed, explainable, and accountable support that does not score people or make final decisions about rights.",
       "language": "en",
-      "last_updated": "2026-08-30",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -664,8 +664,8 @@
       "translation_of": "ai-index",
       "translation": "ai-index",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-08-30",
-      "source_last_updated": "2026-08-30",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1222,7 +1222,7 @@
       "role": "Thematic document",
       "summary": "Nagi's higher-level principles for future institutions, AI, power, subjecthood, boundaries, prediction, and revisable public reasoning.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1258,8 +1258,8 @@
       "translation_of": "future-social-design-principles",
       "translation": "future-social-design-principles",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1321,7 +1321,7 @@
       "role": "Canonical terminology",
       "summary": "Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1334,8 +1334,8 @@
       "translation_of": "glossary",
       "translation": "glossary",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1349,7 +1349,7 @@
       "role": "Topic guide",
       "summary": "A guide to Resonant Democracy, dissent and exit, Institutional Immunity, crisis design, and limits on AI power so Vital Commons do not become a new form of domination.",
       "language": "en",
-      "last_updated": "2026-09-24",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -1376,8 +1376,8 @@
       "translation_of": "governance-and-safety",
       "translation": "governance-and-safety",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-09-24",
-      "source_last_updated": "2026-09-24",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -2243,7 +2243,7 @@
       "role": "Technical foundation",
       "summary": "Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -2260,8 +2260,8 @@
       "translation_of": "technical-foundation",
       "translation": "technical-foundation",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-10-29",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -2476,7 +2476,7 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2506,8 +2506,8 @@
       "translation_of": "vital-commons",
       "translation": "vital-commons",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -2747,7 +2747,7 @@
       "role": "主題別文書",
       "summary": "凪の非所有・共鳴・呼吸を、未来社会の制度、AI、権力、主体性へ展開するときの上位設計原則。存在を統治せず境界を調整し、予測を決定権に変えず、権力と答えを再検討可能に保つ。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2883,7 +2883,7 @@
       "role": "現行用語の正本",
       "summary": "凪の未来社会思想で使う主要語の現行定義。非所有、共鳴、呼吸、基礎呼吸、共鳴民主主義、AIの任意性、再呼吸などを、人とAIが参照できる形で整理する。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -2919,7 +2919,7 @@
       "role": "領域別の案内",
       "summary": "生命基盤コモンズを新しい支配へ反転させないために、共鳴民主主義、異議・沈黙・拒否・離脱、制度設計、制度免疫、危機と移行、AIの権限境界をつなぐ案内。",
       "language": "ja",
-      "last_updated": "2026-09-24",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -4200,7 +4200,7 @@
       "role": "技術設計",
       "summary": "中心なき構造としての凪を支える技術の基盤。選択可能性、最小データ、複数AI、説明、異議、監査を前提とする。",
       "language": "ja",
-      "last_updated": "2026-10-29",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -4448,7 +4448,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "エネルギー、水、基礎食料、医療、住居、通信を、人と地域が責任を担い、任意の公共AIが補助し得る非所有の生命基盤とする制度構想。生存を労働・資本・国家への服従から切り離す。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
