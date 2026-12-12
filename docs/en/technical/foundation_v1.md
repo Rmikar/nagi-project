@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Technical Foundations"
 description: "Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider."
 permalink: /en/technical/foundation_v1.html
@@ -48,6 +48,21 @@ A record does not always increase trust. Records are separated by purpose.
 - **Public audit records**: Retain only what is necessary for institutional accountability.
 
 The freedom to decide what not to retain takes priority over recording everything.
+
+### Separating proof from personal data (design note)
+
+Protecting personal information does not require putting raw data on a shared ledger. Nagi distinguishes **storage of personal data** from **proof of the facts that need to be verified**.
+
+- Raw data: keep it in a person's own vault, with a specialist credential issuer, or a combination of the two, with limited purpose and retention.
+- Proof: provide signed evidence only of facts needed by the recipient, such as age, qualifications, residence, or contract status.
+- Status: enable checking validity, revocation, and renewal without exposing reasons or life histories.
+- Audit: enable review of who attested to what, and under which rules revocation occurred.
+
+If blockchains or distributed ledgers are used, limit them to signer registration, tamper detection, proof status, and audit clues. **Do not record raw personal information, private keys, or detailed usage histories directly; a ledger does not automatically guarantee confidentiality, consent, or access control.**
+
+Personal storage may reduce concentrated breaches but entails lost keys, device failure, inheritance, and recovery burdens. Specialist institutions may consolidate operational costs but can become centers of surveillance, exclusion, monopoly, or single points of failure. Hybrid arrangements may also create gaps in accountability.
+
+The storage custodian is therefore not fixed. Compare designs including recovery, correction, deletion, revocation, challenge, replacement of credential issuers, removal of malicious issuers, and human-only alternatives.
 
 ## 4. Boundaries for AI and automation
 

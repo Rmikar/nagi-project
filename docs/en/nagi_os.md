@@ -6,7 +6,7 @@ short_title: "Nagi OS as a Metaphor"
 description: "An explanatory model of Nagi as a shared foundation for plural social philosophies and ways of life, grounded in Vital Commons, basic rights, exit, Resonant Democracy, and Institutional Immunity."
 permalink: /en/nagi_os.html
 status: current
-last_updated: 2026-11-13
+last_updated: 2026-12-12
 source_language: ja
 source_url: /nagi_os.html
 translation_status: "maintained translation"
@@ -74,6 +74,14 @@ At least six conditions are required for different ways of life to coexist.
    Severe harm can be paused; survival is restored first; victims receive remedy; and institutions can be revised, reduced, divided, replaced, or ended.
 
 These conditions are not an ideological compatibility test. Belief, expression, and voluntary practice remain protected. Yet no label—market, tradition, culture, security, or public interest—automatically entitles an institution to take away another person's survival or rights.
+
+### Do not prescribe one form of freedom
+
+Making life easier in each person's own way is not the same as simply maximizing everyone’s number of choices or degree of freedom. Some people prefer deciding more for themselves; others find security and flourish through commitments, discipline, delegation, or roles they freely choose. **Do not steer people into ways of life they do not want in the name of freeing them.**
+
+Even supposedly self-chosen constraints can become coercive through dependency, information asymmetry, disadvantages in daily life, or burdens on third parties. Confirm the person's wishes, preserve practical routes for objection, review, and exit, and consider whether costs are imposed on people who did not consent.
+
+Society's purpose is not to bring everyone closer to someone’s model of a good person. It is to let different people choose ways of life that fit them and coordinate necessary shared conditions. The language of good, evil, and ethics is also a tool for coexistence, open to reconsideration in light of effects and outcomes.
 
 ## 3. Three social models that could operate at the same time
 

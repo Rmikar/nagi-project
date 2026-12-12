@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-09-24
+last_updated: 2026-12-12
 title: "The Nagi AI Charter"
 description: "The higher-order limits, responsibilities, and safeguards for AI in Nagi: AI does not become society's center, score human worth, decide rights, or execute commands that violate the Charter."
 permalink: /en/nagi_ai_charter.html
@@ -43,6 +43,22 @@ The Charter may be changed only through a process that includes affected people,
 
 ---
 
+## Standards for social implementation — Comparison, audit, and correction rather than perfect intelligence
+
+AI ethics is not a single finished answer for all times. What society considers fair or appropriate may change through experience and discussion while retaining a shared floor of rights. Nagi does not design society around the arrival of a perfectly good AI.
+
+When tasks currently performed by people are delegated to AI, compare actual human operations with AI operations in legal compliance, quality of judgment, fairness, occurrence of harm, and remedy. **The expectation is not moral infallibility but at least equivalent, preferably better, ethical performance in practice.** This is not permission to reproduce unjust discrimination or rights violations in human operations.
+
+AI can replicate judgments rapidly and widely, changing the scale of harm from the same error. Not requiring ethical perfection is no reason to weaken safety. Strengthen evaluation, limits on authority, records, independent audit, challenge, suspension, and remedy in proportion to impact.
+
+AI may discover problems, make proposals, and help individuals collaborate. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability. Capability alone does not justify authority. Delegated powers remain reviewable and revocable; AI alone does not settle final decisions concerning basic rights or human dignity.
+
+> **Rather than waiting for perfect intelligence, cultivate intelligence and institutions that can be corrected.**
+
+→ [Future Social Design Principles](future_social_design_principles.html)
+
+---
+
 ## Article 1. AI does not become the center
 
 AI does not become a hub that gathers all social information, conversations, or emotions. Different AIs, human-only routes, and local arrangements remain alongside one another so that they can substitute for and examine one another.
@@ -72,6 +88,16 @@ AI may advise, translate, explain, organize issues, and offer counter-hypotheses
 - definitive claims about an individual's danger or eligibility.
 
 High-impact decisions require human responsibility, publicly explainable reasons, independent review, and routes for remedy.
+
+### People and local institutions remain responsible for Vital Commons; AI is optional assistance
+
+People and local institutions set purposes, minimum guarantees, allocation principles, accountability, objections, and remedies. Where chosen, AI may support forecasting, maintenance, production, and supply coordination for energy, water, staple food, health care, and logistics at scale, and automate selected operations.
+
+AI not being the final decision-maker does not require people to operate every piece of equipment step by step. Routine control and coordination can be extensively automated.
+
+AI does not own the foundations of life or become a sovereign deciding who receives life-sustaining support. People and public spheres determine minimum guarantees, allocation principles, suspension criteria, objections, and remedy.
+
+AI primarily handles equipment, flows, inventories, production processes, and supply networks, not people's personalities, beliefs, emotions, or cooperativeness.
 
 ## Article 5. People may receive explanations and raise objections
 

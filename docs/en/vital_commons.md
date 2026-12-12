@@ -7,7 +7,7 @@ short_title: "Vital Commons"
 description: "Nagi's proposal for the foundations of survival: people and local institutions remain responsible for non-owned Vital Commons, with public-interest AI available as an optional aid."
 permalink: /en/vital_commons.html
 status: current
-last_updated: 2026-11-13
+last_updated: 2026-12-12
 source_language: ja
 source_url: /vital_commons.html
 translation_status: "maintained translation"
@@ -88,7 +88,10 @@ Redundancy is not waste to be optimized away. It is part of the material cost of
 
 Energy and water systems shape every other part of life. Their ownership can turn price, disconnection, blockade, or territorial control into a direct command over people.
 
-Nagi therefore separates the right to basic access from payment capacity, political loyalty, and status. Local systems diversify generation, storage, purification, repair, and supply routes while connecting to wider mutual aid.
+Nagi therefore separates the right to basic access from payment capacity, political loyalty, and status.
+
+Unconditional access means that eligibility for survival is not conditional; it does not imply unlimited resources. Allocation during shortages follows [Transition and Crisis Design](transition_and_crisis.html), considering need, urgency, harm, and alternatives, with publicly explainable reasons and review.
+ Local systems diversify generation, storage, purification, repair, and supply routes while connecting to wider mutual aid.
 
 Usage and scarcity still require observation. The observed object is flow, equipment, reserves, loss, and ecological capacity—not a moral ranking of individuals.
 

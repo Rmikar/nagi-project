@@ -5,7 +5,7 @@
   "inLanguage": "ja",
   "name": "凪（Nagi Project）用語集",
   "url": "https://nagi-project.com/glossary.html",
-  "dateModified": "2026-08-13",
+  "dateModified": "2026-12-12",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "description": "凪の未来社会思想で用いる主要語の現行定義。人と機械が同じ参照先を使えるよう、権利、安全原則、誤解しやすい境界を含める。",
   "hasDefinedTerm": [
@@ -17,7 +17,7 @@
         "Nagi",
         "Nagi Project"
       ],
-      "description": "非所有・共鳴・呼吸を軸に、独占、支配、過剰な競争、監視、生活の切り捨てをほどく未来社会思想。完成した設計図ではなく、異議、実験、修復によって更新する羅針盤。",
+      "description": "凪は、持続的に人が生きやすい社会をつくるための羅針盤。非所有・共鳴・呼吸を軸に、独占や支配をほどき、時代とともに社会の仕組みを問い直し、更新していく未来社会思想である。",
       "inDefinedTermSet": "https://nagi-project.com/glossary.html"
     },
     {

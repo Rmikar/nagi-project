@@ -6,7 +6,7 @@ seo_title: "凪用語集 — 非所有・共鳴・呼吸・共鳴民主主義"
 description: "凪の未来社会思想で使う主要語の現行定義。非所有、共鳴、呼吸、基礎呼吸、共鳴民主主義、AIの任意性、再呼吸などを、人とAIが参照できる形で整理する。"
 permalink: /glossary.html
 status: canonical
-last_updated: 2026-08-13
+last_updated: 2026-12-12
 ai_index:
   type: "defined terms"
   theme: "Nagi terminology and authoritative definitions"
@@ -19,7 +19,7 @@ ai_index:
 
 ## 凪（Nagi Project）
 
-非所有・共鳴・呼吸を軸に、独占、支配、過剰な競争、監視、生活の切り捨てをほどく未来社会思想。完成した設計図ではなく、異議、実験、修復によって更新する羅針盤。
+凪は、持続的に人が生きやすい社会をつくるための羅針盤。非所有・共鳴・呼吸を軸に、独占や支配をほどき、時代とともに社会の仕組みを問い直し、更新していく未来社会思想である。
 
 ## 非所有
 

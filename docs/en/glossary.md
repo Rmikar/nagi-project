@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Nagi Glossary"
 description: "Core English terms for reading the Nagi Project without flattening its Japanese philosophical vocabulary."
 permalink: /en/glossary.html
@@ -16,7 +16,7 @@ This glossary gives stable English readings for Nagi's central terms. It is not 
 
 ## Nagi (凪)
 
-Literally, a calm sea or a lull in the wind. In this project, Nagi is not stillness as passivity. It is a condition in which many lives can breathe without one force taking over the whole field.
+Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to build a society where people can live with greater ease. Through Non-Ownership, Resonance, and Breathing, it loosens monopoly and domination and keeps social arrangements open to reconsideration and revision as times change.
 
 ## Non-Ownership (非所有)
 
@@ -57,6 +57,24 @@ Re-breathing is not merely adding functions or expanding systems. It also means 
 ## Basic Breath (基礎呼吸)
 
 The social ground that must not depend on reputation, participation, contribution, ideological agreement, or AI use: access to food, housing, health care, education, communication, and culture.
+
+Basic Breath may be realized through public services, direct access to goods, local support, or cash. Unconditional eligibility does not imply unlimited resources.
+
+## Vital Commons (生命基盤コモンズ)
+
+A proposal to organize energy, water, staple food, health care, shelter, sanitation, and communication as non-owned public foundations of life, rather than instruments of control over survival. People and local institutions set purposes, accountability, allocation rules, and objection procedures. Optional public-interest AI may support equipment, production, and supply without owning the commons, managing human worth, or deciding access rights as final authority.
+
+## Consent to memory (記憶への同意)
+
+Explain the purpose, scope, and duration of personal records and enable access, correction, deletion, portability, and withdrawal of consent. Silence and past consent are not permanent permission.
+
+## Cultural Co-Growth (文化的共育)
+
+People learn together through culture, experience, and critique without fixing who teaches and who learns. AI participation does not make AI central or mandatory.
+
+## Canonical, supplementary, and archived documents (正本・補遺・アーカイブ)
+
+Canonical texts take precedence when reading current Nagi. Supplements add practices, examples, and editorial methods without replacing canonical texts. Archives preserve earlier stages, not automatic evidence of current claims.
 
 ## Centerless Structures (中心なき構造)
 

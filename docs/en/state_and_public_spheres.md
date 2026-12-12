@@ -6,7 +6,7 @@ short_title: "State and Public Spheres"
 description: "How Nagi separates survival, rights, administration, culture, safety, law, redistribution, and coordination into revisable public spheres instead of making the state an end."
 permalink: /en/state_and_public_spheres.html
 status: current
-last_updated: 2026-08-12
+last_updated: 2026-12-12
 source_language: ja
 source_url: /state_and_public_spheres.html
 translation_status: "maintained translation"
@@ -105,6 +105,27 @@ It asks which functions protect dignity, survival, culture, freedom, and broad c
 > Do not let any name, border, victory, or institution own the future.
 
 This chapter is not a completed constitutional model. It keeps the state open as a question that must be answered through rights, evidence, historical learning, small trials, Institutional Immunity, and the voices of affected people.
+
+---
+
+## 9. Public-interest journalism — Begin with the necessary functions, not the shape of the organization
+
+Democracy and disaster response need public-interest journalism that profitability or popularity alone may not sustain.
+
+Continuous reporting on elections, policy, disasters, localities, and international affairs, delivered in verifiable form, can support public spheres. Its necessity does not justify preserving existing broadcasters, every program, channel, or budget unchanged.
+
+Distinguish public-interest journalism from entertainment, sport, culture, education, and archives, and examine the necessity, providers, costs, and public value of each.
+
+At minimum:
+
+- Keep editorial decisions independent of governments, parties, advertisers, and any single funder.
+- Make sources, evidence, distinctions between facts and interpretation, and correction histories visible, consistent with source protection.
+- Do not cut continuous reporting in unprofitable areas or during disasters solely because of audience ratings.
+- Disclose budgets and costs and regularly consider reduction, division, transfer, or termination in light of purpose.
+- Use multiple routes—web, radio, data, alerts, accessible formats—rather than treating television itself as the goal.
+- Do not concentrate operation, appointment, audit, and complaints in one authority.
+
+> The necessity of public-interest journalism is not the same as the necessity of preserving the current broadcasting organization at its current size.
 
 → [Governance and Safety](governance_and_safety.html)  
 → [Freedom, Dissent, and Exit](freedom_and_dissent.html)  

@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-12
 title: "Nagi Experiments"
 description: "Nagi's practice of trying ideas on a small scale near everyday life, protecting freedom, consent, exit, and repair while learning from what happens."
 permalink: /en/experiment_v0.1.html
 source_language: ja
 source_url: /experiment_v0.1.html
+translation_last_reviewed: 2026-12-12
 translation_status: "working translation"
 ---
 
@@ -24,6 +25,26 @@ Nagi experiments are practices for trying things on a small scale near everyday 
 - Do not disadvantage people who leave midway.
 - Receive opposition and anxiety, and review the practice.
 - Provide a safe route for people affected to seek consultation and raise objections.
+
+## Institutional Immunity plan
+
+Before an experiment begins, prepare a publicly explainable plan for Institutional Immunity alongside its success criteria.
+
+- What is the worst plausible case?
+- What harms could arise through malice, good intentions, optimization, or time?
+- How might nonparticipants and people who find it difficult to speak be affected?
+- Who detects anomalies and who verifies them independently?
+- Under what conditions can the experiment be paused, and by whom?
+- When does a pause expire automatically, and who reviews its continuation?
+- Who provides remedy if harm occurs, and how?
+- What would require reduction, reversal, or termination?
+- How are records, data, and participants handled after termination?
+- How are the costs of Institutional Immunity funded?
+- Who checks whether Institutional Immunity itself becomes excessive surveillance or burden?
+
+If its costs cannot be covered, reduce the experiment's scale, duration, data collection, and authority rather than cutting rights protections or human-only routes.
+
+> An experiment that requires cutting Institutional Immunity costs in order to function is not ready to begin.
 
 ## What can be tried
 
@@ -46,6 +67,7 @@ An experiment does not exist merely to continue. Before it begins, decide what w
 > Nagi experiments do not exist to prove that Nagi is right.  
 > They exist to find settings that are freer and easier to breathe in.
 
+→ [Institutional Immunity](institutional_immunity.html)  
 → [Transition and Crisis Design](transition_and_crisis.html)  
 → [Memory, Consent, and the Right to Forget](memory_and_consent.html)  
 → [Observe, Loosen, Connect](observe_loosen_connect.html)  

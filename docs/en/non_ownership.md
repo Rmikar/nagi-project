@@ -2,12 +2,13 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-01
+last_updated: 2026-12-12
 title: "Institutionalizing Non-Ownership"
 description: "Nagi's approach to non-ownership: protect personal life and creative personhood while loosening monopolies over land, knowledge, culture, nature, and foundational technologies."
 permalink: /en/non_ownership.html
 source_language: ja
 source_url: /non_ownership.html
+translation_last_reviewed: 2026-12-12
 translation_status: "working translation"
 ---
 
@@ -19,7 +20,9 @@ What it questions is the point at which land, knowledge, culture, foundational t
 
 ## What is protected
 
-Private life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.
+Bodies, private life, homes, memories, everyday belongings, and the personal dimension of creative work are protected around the individual's choice and security.
+
+Non-Ownership is not a principle for taking away a secure home, one's body, or one's memories.
 
 ## What is opened
 
@@ -37,6 +40,14 @@ Institutional design should not collapse the following questions into one:
 Personal belongings and the personal dimension of creative work may be privately owned and passed to a chosen recipient when doing so does not impair others' basic access. Shared reserves, allocation authority, and public infrastructure may have stewards, but they should not become personal property or be inherited at private discretion. Water, food, housing, healthcare, and other foundations of life require stable access for individuals independently of who maintains them. Operations with high public impact or specialized requirements may require qualification and authorization, but that authorization does not become ownership or a private right to appoint the next operator.
 
 > Whether something may be owned, inherited, guaranteed for use, or entrusted for operation are separate questions.
+
+## The foundations of life are not owned
+
+Water, energy, staple food, health care, communication, sanitation, and other foundations that determine survival are not property of individuals, companies, states, localities, or AI.
+
+Non-Ownership does not remove responsibility. Specify who maintains resources, the scope of use, what must be explained, and who provides remedy in case of failure. These roles do not confer power to stop survival or compel loyalty or payment.
+
+AI may operate the foundations of life within its delegated scope, but does not own them or independently decide access rights.
 
 ## Roles
 
