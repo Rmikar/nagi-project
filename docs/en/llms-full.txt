@@ -2901,7 +2901,7 @@ Source: https://nagi-project.com/en/institutional_design.html
 Status: current
 Type: governance-and-safeguards
 Role: Governance and safeguards
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi's institutional approach: begin close to everyday life, give decisions reasons and review, preserve alternatives and consultation, and connect places only where solidarity is needed.
 
 
@@ -2965,6 +2965,68 @@ What Nagi protects is not the life of institutions, but human dignity, room for 
 → [Trust and Governance](trust.html)  
 → [Japanese reference edition](../institutional_design.html)
 
+
+---
+
+## Institutional Immunity Profile
+### — How this chapter can fail and how to protect it
+
+An Institutional Immunity profile to prevent value, victory, achievement, inheritance, and public opinion from turning into status, privilege, vested interests, or compulsory roles.
+
+### What to protect
+
+- Recognition of value without ranking people
+- Future entry conditions, evaluation criteria, audit, and opportunities to try again
+- Freedom to refuse, resign from, and leave expected roles
+- Public roles and resources against private appropriation
+
+### Potential reversals
+
+### Malicious abuse
+
+Current winners or beneficiaries control evaluation criteria, conditions of participation, successors, and auditors to make their advantage permanent.
+
+### Harm through good intentions or optimization
+
+In the name of protecting culture, tradition, expertise, or public opinion, a particular person is forced into a role and dissent or exit is treated as irresponsible.
+
+### Structural erosion over time
+
+Temporary positions, exemptions, and priorities are repeatedly renewed, and beneficiaries themselves certify the necessity and continuation of the arrangement.
+
+### Early signs
+
+- The same body determines roles, successors, evaluation criteria, and audits.
+- Exceptional privileges or exemptions are renewed indefinitely.
+- Routes for new entrants, critics, and people who leave become narrower.
+- People refusing inheritance or a role suffer harm to reputation, livelihood, or family relationships.
+- Beneficiaries alone decide renewal or termination.
+
+### Protection and temporary pause
+
+Temporarily suspend parts of compulsory roles, restrictions on participation, priorities, exemptions, successor selection, or resource allocation that seriously affect rights or livelihoods, and submit them to review independent of beneficiaries.
+
+### Remedy, exit, and termination
+
+Guarantee exit from roles, review of positions, contracts, and resource allocations, cancellation of discriminatory participation conditions, and remedy for harm to reputation and livelihood. Division, transfer, expiry, and termination of institutions remain options.
+
+### Institutional Immunity costs
+
+- Conflict-of-interest disclosure and independent review
+- Compensation for participation by new entrants, people leaving, and future burden-bearers
+- Support for challenges and exit from roles
+- Testing renewal, expiry, and termination
+- Costs of division, transfer, and termination
+
+### Verification status
+
+At the stage of cross-cutting institutional principles. Potential abuses need to be tested in diverse contexts such as cultural inheritance, professions, public contracts, elections, markets, and platforms.
+
+### Open question
+
+How can the boundary between legitimate respect for value and its conversion into status, privilege, or vested interests be judged without undermining the freedom of those affected?
+
+→ [Institutional Immunity](https://nagi-project.com/en/institutional_immunity.html)
 
 ---
 
@@ -4599,7 +4661,7 @@ AI may help translate and summarize materials, support accessibility, organize i
 
 AI does not score people. Routine decisions and actions may be delegated within explicit purposes, scope, and accountability, but AI alone does not settle eligibility for basic life protections, restrictions of rights, sanctions, or final allocations of life-saving or scarce resources.
 
-AI does not create long-term memory or infer emotions without consent as routine practice. Exceptional observation on a legal basis follows the strict conditions in [Freedom, Dissent, and Exit](../freedom_and_dissent.html) and is not general permission for long-term memory or continuous surveillance.
+AI does not create long-term memory or infer emotions without consent. Exceptional observation on a legal basis follows the strict conditions in [Freedom, Dissent, and Exit](../freedom_and_dissent.html). Such an exception does not itself authorize long-term AI memory or emotion inference.
 
 AI design follows [The Nagi AI Charter](../nagi_ai_charter.html), [Freedom, Dissent, and Exit](../freedom_and_dissent.html), [Memory, Consent, and the Right to Forget](../memory_and_consent.html), and [The Ethics of Social Systems](../ethics_of_social_infrastructure.html).
 
@@ -4913,8 +4975,8 @@ Source: https://nagi-project.com/en/translation_status.html
 Status: current
 Type: thematic-document
 Role: Thematic document
-Updated: 2026-08-12
-Summary: How Nagi's English edition relates to the Japanese reference, which central chapters are aligned as of August 12, 2026, and how stale translations are identified and repaired.
+Updated: 2026-12-13
+Summary: How Nagi's English edition relates to the Japanese reference, how central chapters are maintained, and how stale translations are identified and repaired.
 
 
 # English Edition — Translation Status and Governance
@@ -4934,7 +4996,9 @@ It does not replace the Japanese edition or smooth away concepts that grew in Ja
 - Translation never weakens dignity, dissent, consent, exit, care, cultural continuity, or the non-ownership of people and the foundations of life.
 - Clarifications about AI, emotion, memory, spirituality, and material limits are stated explicitly rather than hidden.
 
-## Central chapters aligned on 2026-08-12
+## Central chapters and reading paths
+
+The dates in the generated registry indicate review status; they are not proof of sentence-by-sentence equivalence.
 
 - [English home](./)
 - [Nagi as a Future Social Philosophy](future_social_philosophy.html)
@@ -4949,6 +5013,9 @@ It does not replace the Japanese edition or smooth away concepts that grew in Ja
 - [Transition and Crisis Design](transition_and_crisis.html)
 - [The Nagi AI Charter](nagi_ai_charter.html)
 - [Reading Nagi](nagi_reading_guide.html)
+- [Education for a Future in Nagi](education.html)
+- [English FAQ](faq.html)
+- [Institutional Design and Practice](institutional_design.html)
 
 ## Other maintained English chapters
 

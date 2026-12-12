@@ -102,7 +102,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - docs/en/technical/foundation_v1.md — en/current: Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.
 - docs/en/technical/tsumugi_network.md — en/current: A technical design for Nagi's distributed AI gateways: people, communities, and organizations choose interoperable AI and human routes without creating a single social AI center.
 - docs/en/transition_and_crisis.md — en/current: Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change.
-- docs/en/translation_status.md — en/current: How Nagi's English edition relates to the Japanese reference, which central chapters are aligned as of August 12, 2026, and how stale translations are identified and repaired.
+- docs/en/translation_status.md — en/current: How Nagi's English edition relates to the Japanese reference, how central chapters are maintained, and how stale translations are identified and repaired.
 - docs/en/trust.md — en/current: Nagi's approach to governance: trust is not the monopoly of correctness, but visible reasons, dissent, review, remedy, and the real possibility of leaving.
 - docs/ethics_of_social_infrastructure.md — ja/canonical: 国家、企業、プラットフォーム、AI、メディアなど、人を束ねて行動や選択に影響を与える装置が、支配へ傾かず協働を支えるための倫理と制度を考える。
 - docs/experiment_v0.1.md — ja/current: 凪を生活の近くで小さく試し、自由・同意・離脱・修復を守りながら学ぶための実験章。

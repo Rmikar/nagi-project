@@ -5069,6 +5069,12 @@
       "relation": "translationPair"
     },
     {
+      "source": "document:en-institutional-design",
+      "target": "document:en-institutional-immunity",
+      "relation": "subjectToInstitutionalImmunity",
+      "profileLevel": "full"
+    },
+    {
       "source": "document:en-introducing-nagi",
       "target": "document:en-home",
       "relation": "relatedTo"
@@ -6015,7 +6021,17 @@
     },
     {
       "source": "document:en-translation-status",
-      "target": "document:home",
+      "target": "document:en-education",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-translation-status",
+      "target": "document:en-faq",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-translation-status",
+      "target": "document:en-institutional-design",
       "relation": "relatedTo"
     },
     {

@@ -73,7 +73,7 @@ Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Demo
 - [Technical Foundations](https://nagi-project.com/en/technical/foundation_v1.html): Technical boundaries for supporting Nagi without centralizing authority in an AI, score, ledger, data base, or provider.
 - [Tsumugi Network — A Plural Network of AI Gateways](https://nagi-project.com/en/technical/tsumugi_network.html): A technical design for Nagi's distributed AI gateways: people, communities, and organizations choose interoperable AI and human routes without creating a single social AI center.
 - [Transition and Crisis Design](https://nagi-project.com/en/transition_and_crisis.html): Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change.
-- [English Edition — Translation Status and Governance](https://nagi-project.com/en/translation_status.html): How Nagi's English edition relates to the Japanese reference, which central chapters are aligned as of August 12, 2026, and how stale translations are identified and repaired.
+- [English Edition — Translation Status and Governance](https://nagi-project.com/en/translation_status.html): How Nagi's English edition relates to the Japanese reference, how central chapters are maintained, and how stale translations are identified and repaired.
 - [Trust and Governance](https://nagi-project.com/en/trust.html): Nagi's approach to governance: trust is not the monopoly of correctness, but visible reasons, dissent, review, remedy, and the real possibility of leaving.
 
 ## Supplements
