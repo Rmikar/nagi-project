@@ -6,12 +6,12 @@ title: "Nagi Project — Rethinking Capitalism, Religion, and Social Systems"
 seo_title: "Rethinking Capitalism, Religion, and Social Systems"
 short_title: "Nagi Project"
 description: "A philosophy for those questioning capitalism, religion, and today's social systems. Nagi rethinks survival, coexistence, concentrated power, and shared responsibility."
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 permalink: /en/
 source_language: ja
 source_url: /
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - ethical education
   - resource priorities
@@ -70,6 +70,8 @@ Nagi seeks to free up time, human resources, funding, and technology across soci
 Give priority to using this collective capacity to cultivate the ethics that sustain the world’s cycles, as well as culture and creativity. Individuals remain free to choose how they use their own time and energy.
 
 The wisdom and creativity that emerge can inform the reconsideration of society and help people live with greater ease in turn. Nagi seeks a society that sustains this cycle.
+
+This cycle does not assume continually increasing collective capacity. As conditions change, consider what to protect, what to nurture, and how to share burdens.
 
 ---
 
@@ -139,6 +141,8 @@ Nagi gives priority to this learning in the allocation of educational time, peop
 It makes time for studying history and philosophy, for dialogue with people in different positions, and for encounters with local production, maintenance, and care. Schools themselves become places where learners can question the reasons for rules, try changes, and examine their effects together.
 
 Science and technology are also studied as ways to address the problems discovered through this learning. Alongside what a technology can do, we consider why to use it and whose lives it will change, and how.
+
+Making ethics the highest priority means connecting learning in science, technology, economics, history, and culture with judgments about what matters and what these capacities should serve. Give priority to resources for this learning, without prescribing a uniform maximum of classroom hours for any one subject.
 
 Education does not aim to make everyone conform to a single model of a good person. **It develops the capacity to consider and reconsider how our judgments affect other people and the future, while respecting different ways of life.**
 
@@ -238,6 +242,10 @@ Institutional Immunity distributes the ability to detect harm, investigate indep
 ## Material limits remain real
 
 Non-Ownership cannot create food, energy, medicine, or habitable land that does not exist.
+
+Nagi seeks to nurture the capacity needed to sustain life, without undermining ecological recovery, maintenance, or the capacity of future generations. Unconditional eligibility does not promise unlimited supply. A person does not lose eligibility because they decline work or participation; harmful appropriation, waste, and burden shifting are separate issues.
+
+The Japanese home uses Eden as a philosophical metaphor, not a claim about a single historical origin of ownership. One interpretation is that people secured and passed on scarce resources to protect survival, while those arrangements could also become instruments of domination. Nagi does not seek a return to a world before ownership; it asks how responsibility for resources can be separated from the power to control others' survival. See [Vital Commons](vital_commons.html) and the [Japanese reference edition](../#エデンの物質的条件).
 
 Nagi reduces monopoly, waste, excessive occupation, and non-basic mass consumption; grows repair, reuse, circulation, reserves, ecological recovery, and mutual aid; and keeps resource conditions visible before breakdown.
 

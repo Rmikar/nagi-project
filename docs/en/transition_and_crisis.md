@@ -2,14 +2,14 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Transition and Crisis Design"
 description: "Nagi's principles for moving gradually from present institutions while protecting people during disaster, violence, scarcity, discrimination, and social change."
 permalink: /en/transition_and_crisis.html
 source_language: ja
 source_url: /transition_and_crisis.html
 translation_status: "working translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 ---
 
 # Transition and Crisis Design
@@ -17,7 +17,7 @@ translation_last_reviewed: 2026-12-12
 
 Nagi does not speak only of a completed distant future. The societies where people already live contain employment, families, debt, illness, housing, regional inequality, war, disasters, discrimination, and violence.
 
-A rush toward the future must not leave behind people who are already in vulnerable positions. Transition into Nagi is not a revolution that destroys existing safeguards. It is a process of strengthening what protects life while gradually loosening monopoly and domination.
+A rush toward the future must not leave behind people who are already in vulnerable positions. Transition in the direction indicated by Nagi is not a revolution that destroys existing safeguards. It is a process of strengthening what protects life while gradually loosening monopoly and domination.
 
 ---
 
@@ -51,7 +51,9 @@ Nagi does not begin by replacing existing social security, labor protections, hu
 
 ---
 
-## 2. Four stages of transition
+## 2. Four illustrative stages of transition
+
+These are current proposals for transition, not a sequence every society must follow or a fixed destination.
 
 ### Stage 1: Try things close to life
 
@@ -83,7 +85,7 @@ This requires operational transparency, independent audit, local autonomy, parti
 
 Different regions, cultures, and institutions do not submit to one center. They learn from one another and connect only the parts that need to connect.
 
-Nagi's destination is not one world system. It is a **federated commons** in which diverse societies can help one another without being dominated.
+One current proposal is a **federated commons** in which diverse societies can help one another without being dominated. This is not a prescribed world system or fixed destination.
 
 ### Ensure that those building the transition do not become its casualties
 

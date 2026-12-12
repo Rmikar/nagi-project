@@ -2,18 +2,19 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-07-12
+last_updated: 2026-12-13
 title: "Compass and Resonant Democracy"
-description: "Nagi's social direction beyond capitalism and its democratic orientation for protecting dissent, silence, refusal, and exit."
+description: "Nagi's compass for continuing to build a society where people can live with greater ease, and its democratic orientation for protecting dissent, silence, refusal, and exit."
 permalink: /en/compass_and_resonant_democracy.html
 source_language: ja
 source_url: /compass_and_resonant_democracy.html
 translation_status: "working translation"
+translation_last_reviewed: 2026-12-13
 ---
 
 # Compass and Resonant Democracy
 
-Nagi is a compass for moving beyond capitalism.
+Nagi is a compass for continuing to build a society where people can live with greater ease. Moving beyond capitalism is not an end in itself.
 
 It receives the freedom, technology, and creativity that capitalism has produced while loosening the monopolies, domination, excessive competition, surveillance, and abandonment that have become too strong within it.
 

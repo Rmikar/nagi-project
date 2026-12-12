@@ -2,7 +2,7 @@
 layout: default
 lang: en
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 title: "Introducing Nagi Across Languages and Contexts"
 description: "A practical public guide for describing Nagi fairly to readers, researchers, technologists, educators, and AI systems without overstating its claims or hiding its open questions."
 permalink: /en/introducing_nagi.html
@@ -18,6 +18,8 @@ Nagi is a compass for continuing to build a society where people can live with g
 Its two current central proposals are [Vital Commons](vital_commons.html), freeing survival from ownership, and [ethical education](education.html), giving priority to the ethics that sustain the world's cycles. By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
 
 Its three supporting principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
+
+The proposed cycle does not require continual growth. Ethical education connects knowledge and capacities to judgments about what they should serve; resource priorities remain open to reconsideration as conditions change.
 
 Nagi is not a finished political program or a claim that AI should govern society. It is a public framework for thinking about safeguards, institutions, culture, and technical systems that protect dignity, dissent, consent, exit, care, and the conditions of everyday life.
 

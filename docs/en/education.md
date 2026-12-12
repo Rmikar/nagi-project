@@ -37,6 +37,8 @@ Connect learning in science, technology, economics, history, culture, and other 
 
 Ethical education cultivates the foundations of judgment needed to consider and reconsider how society works and to nurture a world where people can live with greater ease.
 
+Prioritizing ethical education means giving priority to educational resources for cultivating this judgment, not uniformly maximizing classroom hours for one subject.
+
 ## What learning centers on
 
 - **Ethics and philosophy.** Ask what matters and how to make judgments when freedom and safety, or fairness and individual circumstances, pull in different directions. Put reasons into words and reconsider judgments in light of the effects of an action and the experiences of those affected.

@@ -90,7 +90,28 @@ How these principles are carried into the design of institutions, platforms, mar
 
 ---
 
-## 3. The three principles arise from this view of the world
+## 3. Carry value forward without fixing structures of domination
+
+Nagi does not deny the value of culture, history, achievement, expertise, creativity, or inheritance. But it does not accept turning that value into status, privilege, monopoly, immunity from criticism, or permanent decision-making power.
+
+Recognizing value is not the same as preserving the institution that supported it in its existing form.
+
+> **Carry value forward.**  
+> **Reconsider structures.**
+
+Structures that turn value into domination must be open to change, reduction, division, transfer, or termination.
+
+Temporary success and roles held over a long period may deserve respect. Yet past value is not a permanent title to future rules or public resources.
+
+Nagi does not reject winning or receiving recognition. It seeks to prevent winners from setting the terms of subsequent competitions and entrenching their advantage.
+
+Culture and roles may be passed on. But people are not born for the sake of perpetuating a culture or role.
+
+[Institutional Design and Practice](institutional_design.html) develops this principle in institutional terms.
+
+---
+
+## 4. The three principles arise from this view of the world
 
 ### Non-Ownership
 
@@ -106,7 +127,21 @@ Breathing restores pause, recovery, circulation, and intergenerational time to a
 
 ---
 
-## 4. AI must not become a new center
+## 5. Reconsider the state in terms of its necessary functions
+
+Nagi does not begin with either preserving or abolishing the state as its aim.
+
+Rather than treating survival, rights, culture, local administration, safety, and coordination across regions as a single package, it asks what scope, responsibility, and conditions for ending are appropriate to each.
+
+Membership in a state must not be a condition of survival. The appropriate scale for local life and culture need not always be that of the state.
+
+Country names and historical communities may remain as symbols through which people refer to cultures. But such symbols must not become centers that own cultures, enclose people's rights, or prescribe the correct way to live.
+
+This unfinished account of the state is explored in [The State and Public Spheres](state_and_public_spheres.html).
+
+---
+
+## 6. AI must not become a new center
 
 AI is not a center for managing society from one point of view. It should be distributed, accountable, and capable of thinking alongside people without losing sight of relations among people, nature, culture, communities, and institutions.
 
@@ -116,7 +151,7 @@ AI, too, must not be monopolized. It must exist in forms open to public responsi
 
 ---
 
-## 5. The direction Nagi takes
+## 7. The direction Nagi takes
 
 Nagi is not a finished blueprint for society. It is not a philosophy for deciding everything about the future.
 
@@ -134,4 +169,5 @@ This is the entrance to Nagi. Continue with the declaration, Resonant Democracy,
 → [Nagi Declaration](declaration.html)  
 → [Compass and Resonant Democracy](compass_and_resonant_democracy.html)  
 → [Freedom, Dissent, and Exit](freedom_and_dissent.html)  
+→ [Institutional Design and Practice](institutional_design.html)  
 → [Japanese reference edition](../nagi_core.html)  

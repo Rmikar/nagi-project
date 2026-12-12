@@ -7,11 +7,11 @@ short_title: "Nagi in Five Minutes"
 description: "A five-minute introduction to Nagi: non-owned foundations of life, ethical education, priorities for resources, safeguards, and unresolved questions."
 permalink: /en/future_social_philosophy.html
 status: current
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 source_language: ja
 source_url: /future_social_philosophy.html
 translation_status: "maintained translation"
-translation_last_reviewed: 2026-12-12
+translation_last_reviewed: 2026-12-13
 keywords:
   - ethical education
   - resource priorities
@@ -66,6 +66,8 @@ We also study what domination in defense of interests or status has taken from p
 
 Educational resources prioritize history, philosophy, dialogue, and encounters with local production, maintenance, and care. Science and technology are learned alongside questions about their purposes and whose lives they change.
 
+Ethics provides a foundation for judgments about what this knowledge and these capacities should serve.
+
 ## Why both are necessary
 
 Even without ownership, those allocating resources or deciding on maintenance hold power. If they monopolize knowledge and authority, new domination and entrenched interests can emerge.
@@ -75,6 +77,8 @@ Nagi therefore combines institutional limits on power with the cultivation of ju
 Nagi seeks to use the collective capacity made available by securing survival and reducing maintenance burdens for ethical education, culture, and creativity. The wisdom that emerges can help society reconsider itself and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
 
 **Living with greater ease helps others live with greater ease.** The two central proposals support this cycle.
+
+This cycle does not assume continually increasing collective capacity. As conditions change, consider what to protect, what to nurture, and how to share burdens.
 
 Education does not make everyone conform to one model of a good person or require agreement with Nagi. Ethics itself remains open to revision in light of its effects, and learners' objections must be able to change educational institutions.
 
