@@ -15,7 +15,9 @@ Nagi is a compass for continuing to build a society where people can live with g
 1. **Free survival from ownership:** organize the foundations of life as non-owned Vital Commons.
 2. **Make the ethics that sustain the world’s cycles the highest priority in education.**
 
-Direct funding, people, technology, and learning time toward these two priorities. Material conditions and ethical judgment are intended to sustain each other: non-ownership alone does not prevent those allocating and maintaining resources from acquiring power over others.
+**Living with greater ease helps others live with greater ease.** By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy. Institutional safeguards are also needed: non-ownership alone does not prevent those allocating and maintaining resources from acquiring power over others.
+
+Change and progress are not inherently good; keeping or reversing arrangements are also options. Nagi's three principles and framework remain revisable. Future people may move beyond Nagi without the consent of its founders or stewards.
 
 Non-Ownership, Resonance, and Breathing are supporting principles. Resonant Democracy and Institutional Immunity are governance safeguards. AI is optional assistance, not the center or final authority. Nagi is an open proposal, not an empirically established system or a guarantee that these problems are solved. Distinguish its aims, hypotheses, evidence, and unresolved questions.
 
@@ -391,9 +393,11 @@ Even without ownership, those allocating resources or deciding on maintenance ho
 
 Nagi therefore combines institutional limits on power with the cultivation of judgment and shared norms that do not take domination for granted. Practices once accepted can become unacceptable as understanding of their harms spreads.
 
-Secure living conditions make unjust demands easier to refuse. Experience and learning can reinforce norms against holding survival hostage; those norms can help protect basic provision. **Material conditions and ethics are intended to sustain each other.**
+Nagi seeks to use the collective capacity made available by securing survival and reducing maintenance burdens for ethical education, culture, and creativity. The wisdom that emerges can help society reconsider itself and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
 
-Education does not make everyone conform to one model of a good person. Ethics itself remains open to revision in light of its effects, and learners' objections must be able to change educational institutions.
+**Living with greater ease helps others live with greater ease.** The two central proposals support this cycle.
+
+Education does not make everyone conform to one model of a good person or require agreement with Nagi. Ethics itself remains open to revision in light of its effects, and learners' objections must be able to change educational institutions.
 
 ## How everyday life could change
 
@@ -419,7 +423,7 @@ Non-Ownership does not create resources. Shortages of food, energy, equipment, o
 
 Nagi has no finished answers for funding, transition burdens, maintenance staffing, allocation during scarcity, regional inequality, or international cooperation. Whether prioritizing ethical education improves judgment and social sustainability also requires practice and evaluation.
 
-Try changes at a small scale without dismantling existing protections. Evaluate them with affected people; stop and revise them when they cause harm. **Nagi itself remains open to reconsideration as we continue building a society where people can live with greater ease.**
+Try changes at a small scale without dismantling existing protections. Evaluate them with affected people; stop and revise them when they cause harm. Change is not inherently good; keeping or reversing arrangements is also an option. If Nagi contributes to a better choice that moves beyond Nagi itself, that too is a success.
 
 ## Read further
 
@@ -1655,11 +1659,13 @@ Source: https://nagi-project.com/en/declaration.html
 Status: current
 Type: declaration
 Role: Public declaration
-Updated: 2026-07-12
+Updated: 2026-12-12
 Summary: A concise declaration of Nagi's principles of Non-Ownership, Resonance, Breathing, and accountable optional AI.
 
 
 # Nagi Declaration
+
+**Nagi is a compass for continuing to build a society where people can live with greater ease.** Living with greater ease helps others live with greater ease. To sustain that cycle, both social arrangements and Nagi itself remain open to reconsideration.
 
 Nagi does not see the world as an apparatus moving from a single center. The world emerges from layers of life, memory, land, culture, relationships, nature, and time.
 
@@ -2462,6 +2468,10 @@ This glossary gives stable English readings for Nagi's central terms. It is not 
 
 Literally, a calm sea or a lull in the wind. Nagi is a compass for continuing to build a society where people can live with greater ease. Through Non-Ownership, Resonance, and Breathing, it loosens monopoly and domination and keeps social arrangements open to reconsideration and revision as times change.
 
+## Cycle of Greater Ease in Life (生きやすさの循環)
+
+A proposed cycle in which the collective capacity made available by securing survival and reducing maintenance burdens supports ethical education, culture, and creativity; the wisdom that emerges helps people live with greater ease in turn. Individuals choose how to use their own capacity, and the cycle requires empirical verification.
+
 ## Non-Ownership (非所有)
 
 A principle against forms of ownership that turn land, knowledge, culture, nature, infrastructure, or human attention into instruments of domination.
@@ -2642,13 +2652,15 @@ Summary: A practical public guide for describing Nagi fairly to readers, researc
 
 Nagi is a compass for continuing to build a society where people can live with greater ease. It reconsiders social arrangements as times change, rather than fixing one ideal society.
 
-Its three principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
+Its two current central proposals are [Vital Commons](vital_commons.html), freeing survival from ownership, and [ethical education](education.html), giving priority to the ethics that sustain the world's cycles. By securing survival and reducing maintenance burdens, society seeks to free up collective capacity. Using that capacity for ethical education, culture, and creativity can cultivate the wisdom to reconsider society and help people live with greater ease in turn. Individuals remain free to choose how to use their own time and energy.
+
+Its three supporting principles are **Non-Ownership, Resonance, and Breathing**. Together they ask how people, culture, nature, institutions, and technology can live without taking one another's breath away.
 
 Nagi is not a finished political program or a claim that AI should govern society. It is a public framework for thinking about safeguards, institutions, culture, and technical systems that protect dignity, dissent, consent, exit, care, and the conditions of everyday life.
 
 ## A short introduction
 
-> Nagi is a philosophy for building social systems that can coordinate without dominating. It protects the freedom to dissent, leave, rest, and live without being scored or forced into AI-mediated participation. It treats culture, memory, public infrastructure, and technology as responsibilities to care for and pass on, rather than resources to monopolize.
+> Nagi is a compass for continuing to build a society where people can live with greater ease. Its current proposals secure basic life and prioritize ethical education so that collective capacity can nurture wisdom and creativity, and help people live with greater ease in turn. It protects dissent, exit, rest, and the freedom not to use AI. Its proposals, and Nagi itself, remain open to reconsideration.
 
 ## What to communicate clearly
 
@@ -2656,13 +2668,13 @@ Nagi is not a finished political program or a claim that AI should govern societ
 - **Resonance is not agreement, popularity, compliance, or a score.** It includes dissent, silence, refusal, and exit.
 - **Breathing is not passive calm.** It restores room for recovery, care, culture, and time across generations.
 - **AI is optional and accountable.** AI may translate, explain, organize, and support objections; it does not score people or make final decisions about rights and life conditions.
-- **Nagi is open to critique and ongoing revision.** Institutions and judgments of fairness can change with knowledge, technology, values, and social conditions. Its aim is to keep improving people's lives, not to preserve a fixed system. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
+- **Nagi is open to critique and ongoing revision.** Change is not inherently good; retaining or reversing arrangements may better serve people. Future people may move beyond Nagi without its founders' consent. Education does not require agreement with Nagi. Facts, interpretations, norms, proposals, metaphors, and unresolved questions remain distinct.
 
 ## For different readers
 
 ### Researchers and students
 
-Begin with [Nagi as a Future Social Philosophy](future_social_philosophy.html), [Vital Commons](vital_commons.html), and [Nagi Core](nagi_core.html). Read the [English Glossary](glossary.html) before treating Japanese terms as simple equivalents.
+Begin with [Nagi as a Future Social Philosophy](future_social_philosophy.html), [Vital Commons](vital_commons.html), [Education for a Future in Nagi](education.html), and [Nagi Core](nagi_core.html). Read the [English Glossary](glossary.html) before treating Japanese terms as simple equivalents.
 
 ### Technologists and AI practitioners
 
@@ -3437,7 +3449,7 @@ Source: https://nagi-project.com/en/nagi_reading_guide.html
 Status: current
 Type: reading-guide
 Role: Reading guide
-Updated: 2026-08-31
+Updated: 2026-12-12
 Summary: A reading guide for exploring alternatives to capitalism and future society through Nagi's Vital Commons, safeguards, culture, AI boundaries, and open questions.
 
 
@@ -3451,7 +3463,7 @@ The Japanese README and public home are the philosophical source of truth. The E
 
 As an entry point for exploring alternatives to capitalism and future society, read [Nagi as a Future Social Philosophy](future_social_philosophy.html).
 
-It introduces the highest commitments, Non-Ownership, Resonance, Breathing, Vital Commons, Resonant Democracy, Institutional Immunity, AI boundaries, nearby fields, strong objections, and unresolved questions. For the higher-level judgments that connect those commitments to institutions and technology, continue with [Future Social Design Principles — A Strong Floor and an Open Ceiling](future_social_design_principles.html).
+It introduces the fundamental commitments, the cycle of greater ease in life, the two central proposals of Vital Commons and ethical education, the three principles, Resonant Democracy, Institutional Immunity, AI boundaries, and unresolved questions. For the higher-level judgments that connect those commitments to institutions and technology, continue with [Future Social Design Principles — A Strong Floor and an Open Ceiling](future_social_design_principles.html).
 
 For how Nagi supports different social philosophies and ways of life without prescribing one final model, read [Nagi OS as a Metaphor](nagi_os.html).
 
@@ -3459,13 +3471,15 @@ If you already have a specific question, begin with the [English Glossary](gloss
 
 ## Twenty minutes — the core
 
-1. [Nagi Core](nagi_core.html) — highest commitments and centerless structures
-2. [Future Social Design Principles](future_social_design_principles.html) — strong floor and open ceiling; boundaries, prediction, subjecthood, power, and revisability
-3. [Nagi Declaration](declaration.html) — a short public declaration
-4. [Vital Commons](vital_commons.html) — the central institutional proposal
-5. [Compass and Resonant Democracy](compass_and_resonant_democracy.html) — political direction
-6. [Freedom, Dissent, and Exit](freedom_and_dissent.html) — the floor against conformity and domination
-7. [Memory, Consent, and the Right to Forget](memory_and_consent.html) — boundaries around records and personal memory
+1. [Nagi Core](nagi_core.html) — fundamental commitments and the cycle of greater ease in life
+2. [Vital Commons](vital_commons.html) — secure survival and free up collective capacity
+3. [Education for a Future in Nagi](education.html) — use collective capacity to cultivate the ethics that sustain the world's cycles
+4. [Future Social Design Principles](future_social_design_principles.html) — strong floor, open ceiling, and revisable judgments
+5. [Compass and Resonant Democracy](compass_and_resonant_democracy.html) — public decision-making
+6. [Freedom, Dissent, and Exit](freedom_and_dissent.html) — safeguards against conformity and domination
+7. [Institutional Immunity](institutional_immunity.html) — verification, remedy, revision, and termination
+
+The time estimate is for skimming the main points. Read the full chapters at your own pace. For a short declaration, see [Nagi Declaration](declaration.html).
 
 ## One hour — institutions and safety
 
@@ -3474,7 +3488,7 @@ Add the following to the twenty-minute path.
 1. [Governance and Safety](governance_and_safety.html) — map of political, rights, safety, and AI chapters
 2. [Institutional Design and Practice](institutional_design.html) — preserve value without fixing victory and inheritance into power
 3. [The Ethics of Social Systems](ethics_of_social_infrastructure.html) — keep coordinating systems from becoming domination
-4. [Institutional Immunity](institutional_immunity.html) — detect harm, pause damage, provide remedy, and end systems
+4. [Memory, Consent, and the Right to Forget](memory_and_consent.html) — boundaries around records and personal memory
 5. [The State as Revisable Public Functions](state_and_public_spheres.html) — unbundle survival, rights, culture, safety, and coordination
 6. [Transition and Crisis Design](transition_and_crisis.html) — preserve existing protections, test small, and prevent permanent emergency power
 
@@ -3694,7 +3708,7 @@ The world emerges from layered lives, memory, land, culture, relationships, and 
 
 Non-Ownership loosens monopoly. Resonance allows people to relate without erasing difference. Breathing returns recovery and circulation to social life.
 
-Nagi is not a completed answer. It is a compass for resisting the urge to fix the future too quickly.
+Nagi is a compass for continuing to build a society where people can live with greater ease. Neither good and evil nor change are ends in themselves; they are reconsidered in light of people's lives. See [Nagi Core](nagi_core.html) for the cycle of social renewal and the freedom to move beyond Nagi itself.
 
 → [Nagi Core](nagi_core.html)  
 → [The State as Revisable Public Functions](state_and_public_spheres.html)  

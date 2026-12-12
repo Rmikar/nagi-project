@@ -4654,12 +4654,17 @@
     },
     {
       "source": "document:en-introducing-nagi",
-      "target": "document:en-future-social-philosophy",
+      "target": "document:en-vital-commons",
       "relation": "relatedTo"
     },
     {
       "source": "document:en-introducing-nagi",
-      "target": "document:en-vital-commons",
+      "target": "document:en-education",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-introducing-nagi",
+      "target": "document:en-future-social-philosophy",
       "relation": "relatedTo"
     },
     {
@@ -4700,11 +4705,6 @@
     {
       "source": "document:en-introducing-nagi",
       "target": "document:en-culture",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-introducing-nagi",
-      "target": "document:en-education",
       "relation": "relatedTo"
     },
     {
@@ -5039,12 +5039,12 @@
     },
     {
       "source": "document:en-nagi-reading-guide",
-      "target": "document:en-declaration",
+      "target": "document:en-vital-commons",
       "relation": "relatedTo"
     },
     {
       "source": "document:en-nagi-reading-guide",
-      "target": "document:en-vital-commons",
+      "target": "document:en-education",
       "relation": "relatedTo"
     },
     {
@@ -5059,7 +5059,12 @@
     },
     {
       "source": "document:en-nagi-reading-guide",
-      "target": "document:en-memory-and-consent",
+      "target": "document:en-institutional-immunity",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:en-nagi-reading-guide",
+      "target": "document:en-declaration",
       "relation": "relatedTo"
     },
     {
@@ -5075,11 +5080,6 @@
     {
       "source": "document:en-nagi-reading-guide",
       "target": "document:en-ethics-of-social-infrastructure",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:en-nagi-reading-guide",
-      "target": "document:en-institutional-immunity",
       "relation": "relatedTo"
     },
     {
@@ -6823,7 +6823,12 @@
     },
     {
       "source": "document:reading-guide",
-      "target": "document:declaration",
+      "target": "document:vital-commons",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:reading-guide",
+      "target": "document:education",
       "relation": "relatedTo"
     },
     {
@@ -6838,12 +6843,12 @@
     },
     {
       "source": "document:reading-guide",
-      "target": "document:memory-consent",
+      "target": "document:institutional-immunity",
       "relation": "relatedTo"
     },
     {
       "source": "document:reading-guide",
-      "target": "document:institutional-design",
+      "target": "document:declaration",
       "relation": "relatedTo"
     },
     {
@@ -6853,17 +6858,12 @@
     },
     {
       "source": "document:reading-guide",
+      "target": "document:institutional-design",
+      "relation": "relatedTo"
+    },
+    {
+      "source": "document:reading-guide",
       "target": "document:social-infrastructure-ethics",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:reading-guide",
-      "target": "document:institutional-immunity",
-      "relation": "relatedTo"
-    },
-    {
-      "source": "document:reading-guide",
-      "target": "document:vital-commons",
       "relation": "relatedTo"
     },
     {
