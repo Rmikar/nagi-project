@@ -476,7 +476,7 @@ Use the collective capacity made available by securing the foundations of life t
 
 The cycle of greater ease in life does not assume that collective capacity will continually increase.
 
-When capacity grows, nurture possibilities. When it declines, protect dignity and freedom, share burdens, and preserve possibilities for the future.
+Even as the conditions facing society change, protect human dignity and freedom, and continue to nurture ease in people's lives and possibilities for the future through the means available at the time.
 
 **Cultivate a society that can continue to live without having to keep growing.**
 
@@ -786,7 +786,7 @@ Source: https://nagi-project.com/en/education.html
 Status: current
 Type: ethical-education-proposal
 Role: Central proposal: ethical education
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments.
 
 
@@ -801,6 +801,14 @@ Nagi is a compass for continuing to build a society where people can live with g
 Ethics is not about inheriting fixed notions of good and evil, but about continually cultivating the wisdom that enables people with different values to live together.
 
 Give priority to ethical education when allocating the collective capacity that [Vital Commons](vital_commons.html) seek to free up by securing survival and reducing maintenance burdens. By cultivating the ability to understand the world’s cycles and reconsider how society works, this capacity can help people live with greater ease in turn. This does not compel individuals to learn or contribute to society.
+
+Nagi prioritizes ethical education in order to connect knowledge of how the world works and the ability to act upon it with judgments about how people can live together.
+
+Understand the use of limited resources, relationships and structures of domination among people, humanity's relationship with nature, and the maintenance and continuity of society. Consider what matters within the conditions of the time.
+
+Connect learning in science, technology, economics, history, culture, and other fields with these questions.
+
+Ethical education cultivates the foundations of judgment needed to consider and reconsider how society works and to nurture a world where people can live with greater ease.
 
 ## What learning centers on
 
@@ -1401,7 +1409,7 @@ Source: https://nagi-project.com/en/breath_economy.html
 Status: current
 Type: institutional-economic-proposal
 Role: Institutional and economic proposal
-Updated: 2026-12-12
+Updated: 2026-12-13
 Summary: Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations.
 
 
@@ -1464,6 +1472,16 @@ Reducing burdens frees up collective capacity through science, technology, wisdo
 Merely shifting burdens onto other people, nature, or future generations does not count as reducing burdens.
 
 Nagi seeks to use the collective capacity thus made available to cultivate the ethics that sustain the world's cycles, as well as culture and creativity, so that people can live with greater ease in turn.
+
+## Resource allocation in light of changing conditions
+
+The resources, human capacities, time, technology, and state of the natural environment available to society change over time.
+
+Within these limits, consider what to prioritize and protect, what to nurture, and how to share burdens.
+
+Not everything desirable can necessarily be achieved at once. Without disregarding human dignity and freedom, seek compromises among different needs and values that are appropriate to the conditions of the time.
+
+Do not fix these judgments permanently; continue to reconsider them in light of ease in people's lives and the world's cycles.
 
 ## Two channels for public budgets
 

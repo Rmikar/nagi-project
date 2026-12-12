@@ -208,7 +208,7 @@
       "role": "生命基盤・経済の制度提案",
       "summary": "生存を所得や雇用への服従から切り離す基礎呼吸と生命基盤、文化と創造の自由な層、物・知・ケアの循環を示す凪の経済構想。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -576,7 +576,7 @@
       "role": "中心提案：倫理教育",
       "summary": "凪の第二の中心提案。世界の循環を支える倫理の育成へ教育資源を重点配分し、相互依存、支配の害、判断の見直しを学ぶ。",
       "language": "ja",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -742,7 +742,7 @@
       "role": "Institutional and economic proposal",
       "summary": "Nagi's economic orientation: not competition for ownership, but circulations that sustain life, culture, nature, care, and future generations.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [],
@@ -760,8 +760,8 @@
       "translation_of": "breath-economy",
       "translation": "breath-economy",
       "translation_status": "working translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
@@ -1024,7 +1024,7 @@
       "role": "Central proposal: ethical education",
       "summary": "Nagi’s second central proposal: prioritize ethical education and resources for understanding interdependence, questioning domination, and revising judgments.",
       "language": "en",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "indexable": true,
       "robots": "index, follow",
       "topics": [
@@ -1047,8 +1047,8 @@
       "translation_of": "education",
       "translation": "education",
       "translation_status": "maintained translation",
-      "translation_last_reviewed": "2026-12-12",
-      "source_last_updated": "2026-12-12",
+      "translation_last_reviewed": "2026-12-13",
+      "source_last_updated": "2026-12-13",
       "translation_needs_review": false
     },
     {
